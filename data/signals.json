@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T03:22:02.497533+00:00",
-  "market_risk": 0.047,
+  "generated_at": "2026-11-30T14:35:23.243500+00:00",
+  "market_risk": 0.05,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,59 +15,44 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.166,
-      "articles": 2,
-      "ai_articles": 2,
-      "headlines": [
-        {
-          "headline": "OpenAI Files Counterclaims Against Apple in Trade Secret Dispute",
-          "url": "https://newsfilter.io/articles/openai-countersues-apple-for-stealing-trade-secrets-0d87ce11b27055aa8258a54eec95e532",
-          "time": "2026-11-27T21:31:20Z",
-          "sentiment": -0.2,
-          "reason": "Trade secret litigation with OpenAI adds legal overhang, likely minor near-term impact."
-        },
-        {
-          "headline": "Apple Increases US Smartphone Market Share to 57% in Q3 2026",
-          "url": "https://telcomagazine.com/news/apple-hits-57-share-as-q3-us-smartphone-shipments-fall-9",
-          "time": "2026-11-27T20:02:02Z",
-          "sentiment": 0.5,
-          "reason": "US smartphone share gain to 57% supports revenue outlook"
-        }
-      ]
-    },
-    "MSFT": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Anthropic's Expansion in Enterprise AI Challenges Microsoft's Market Position",
-          "url": "https://www.varindia.com/news/microsoft-copilot-holds-ground-against-claude",
-          "time": "2026-11-28T01:01:26Z",
-          "sentiment": -0.2,
-          "reason": "Anthropic's enterprise push raises competitive pressure on Copilot"
-        }
-      ]
-    },
-    "NVDA": {
-      "score": -0.35,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "NVIDIA Faces New U.S. Export Controls and Regional Market Shifts",
-          "url": "https://world.storm.mg/articles/1184970",
-          "time": "2026-11-27T13:01:27Z",
-          "sentiment": -0.35,
-          "reason": "New export licensing requirements restrict AI chip sales in key regions"
-        }
-      ]
-    },
-    "AMZN": {
       "score": 0.0,
       "articles": 0,
       "ai_articles": 0,
       "headlines": []
+    },
+    "MSFT": {
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Amazon Unveils Productivity Apps to Compete with Microsoft Office",
+          "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
+          "time": "2026-11-30T11:31:10Z",
+          "sentiment": -0.15,
+          "reason": "AWS productivity apps pose competitive threat to Office"
+        }
+      ]
+    },
+    "NVDA": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
+    },
+    "AMZN": {
+      "score": 0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Amazon Unveils AWS Quick AI-Powered Productivity Suite",
+          "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
+          "time": "2026-11-30T11:31:29Z",
+          "sentiment": 0.15,
+          "reason": "New AWS AI productivity suite could support AWS growth narrative"
+        }
+      ]
     },
     "GOOGL": {
       "score": 0.0,
@@ -76,70 +61,85 @@
       "headlines": []
     },
     "META": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Meta Platforms in Talks with JERA for Tokyo-Area Data Centers",
-          "url": "https://www.marketscreener.com/news/anthropic-meta-others-tech-giants-in-talks-with-jera-to-build-tokyo-area-data-centers-ce7851d9de8df422",
-          "time": "2026-11-27T19:02:03Z",
-          "sentiment": 0.2,
-          "reason": "Reported talks on Tokyo data centers are unconfirmed and small relative to Meta's scale."
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "JPM": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "XOM": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "MU": {
-      "score": 0.6,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Micron Reports High Bandwidth Memory (HBM) Capacity Largely Booked for Upcoming Year",
-          "url": "https://www.moomoo.com/news/post/1005986341/where-is-the-memory-market-headed-analysts-debate-whether-dram",
-          "time": "2026-11-27T11:31:22Z",
-          "sentiment": 0.6,
-          "reason": "Next-year HBM capacity largely booked; strong demand visibility"
-        }
-      ]
-    },
-    "LRCX": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "TSLA": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "ASML": {
       "score": 0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Dutch Government to Request US Non-Enforcement of MATCH Act",
-          "url": "https://www.moomoo.com/ja/news/post/1005989189",
-          "time": "2026-11-27T14:01:24Z",
+          "headline": "Rothschild & Co Redburn Initiates Coverage of JPMorgan Chase",
+          "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-jpmorgan-at-buy-with-390-price-target-ce7851dedd81f021",
+          "time": "2026-11-30T11:31:51Z",
           "sentiment": 0.3,
-          "reason": "Dutch push to delay MATCH Act eases export restriction risk"
+          "reason": "Initiation with Buy rating and $390 target is modestly bullish"
         }
       ]
+    },
+    "XOM": {
+      "score": 0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "BNP Paribas Adjusts Price Target on Exxon Mobil",
+          "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-exxon-mobil-to-165-from-160-ce7851dedd80f72c",
+          "time": "2026-11-30T11:32:53Z",
+          "sentiment": 0.15,
+          "reason": "BNP Paribas modest price target increase, mildly bullish"
+        }
+      ]
+    },
+    "MU": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
+    },
+    "LRCX": {
+      "score": 0.4,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Morgan Stanley Adds Lam Research to High-Conviction Buy List",
+          "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
+          "time": "2026-11-30T12:31:25Z",
+          "sentiment": 0.4,
+          "reason": "Morgan Stanley high-conviction buy inclusion is a clear bullish endorsement"
+        }
+      ]
+    },
+    "TSLA": {
+      "score": 0.106,
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "CLSA Raises Tesla Price Target to $520",
+          "url": "https://www.moomoo.com/hans/news/post/1006143099/tesla-price-target-raised-to-520-00-share-from-400",
+          "time": "2026-11-30T14:31:20Z",
+          "sentiment": 0.3,
+          "reason": "CLSA raises price target from $400 to $520, a bullish analyst signal"
+        },
+        {
+          "headline": "Norway Wealth Fund to Vote Against Elon Musk's Compensation Package",
+          "url": "https://www.marketscreener.com/news/tesla-ceo-elon-musk-s-compensation-package-to-see-opposition-vote-by-norway-wealth-fund-ce7851dedc8df621",
+          "time": "2026-11-30T12:32:17Z",
+          "sentiment": -0.2,
+          "reason": "Norway Wealth Fund opposing Musk pay package is a governance concern, largely symbolic"
+        }
+      ]
+    },
+    "ASML": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "AMD": {
       "score": 0.0,
