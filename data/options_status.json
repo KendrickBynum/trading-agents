@@ -1,25 +1,26 @@
 {
-  "time": "2026-12-01T14:35:34.346883+00:00",
+  "time": "2026-12-01T15:35:28.719556+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-01T14:35:34.559063Z",
+      "book": "options",
       "symbol": "AAPL261218C00357500",
       "side": "sell",
-      "reason": "stop loss (-54%)",
-      "qty": 1,
-      "underlying": "AAPL",
-      "notional": 415.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "d74c4ad4-29d8-4a29-81d5-a6dabb325993",
-      "limit": 4.05,
-      "book": "options",
-      "time": "2026-12-01T14:35:34.346883+00:00"
+      "qty": 1.0,
+      "price": 4.15,
+      "notional": 415.0,
+      "reason": "stop loss (-54%)",
+      "underlying": "AAPL",
+      "realized_pl": -485.0
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 10,
+    "closed_trades": 11,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
@@ -28,9 +29,9 @@
         "total": 1218.0
       },
       "call": {
-        "n": 3,
-        "win_rate": 0.333,
-        "total": -530.0
+        "n": 4,
+        "win_rate": 0.25,
+        "total": -1015.0
       }
     }
   }
