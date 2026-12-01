@@ -1,10 +1,22 @@
 {
-  "time": "2026-12-01T09:59:14.359655+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-01T14:35:34.346883+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AAPL261218C00357500",
+      "side": "sell",
+      "reason": "stop loss (-54%)",
+      "qty": 1,
+      "underlying": "AAPL",
+      "notional": 415.0,
+      "status": "order placed",
+      "order_id": "d74c4ad4-29d8-4a29-81d5-a6dabb325993",
+      "limit": 4.05,
+      "book": "options",
+      "time": "2026-12-01T14:35:34.346883+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 10,

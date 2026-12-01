@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:59:11.975933+00:00",
+  "generated_at": "2026-12-01T14:35:23.193044+00:00",
   "market_risk": 0.047,
   "tickers": {
     "SPY": {
@@ -29,24 +29,37 @@
       ]
     },
     "MSFT": {
-      "score": -0.15,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Amazon Unveils Productivity Apps to Compete with Microsoft Office",
-          "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
-          "time": "2026-11-30T11:31:10Z",
-          "sentiment": -0.15,
-          "reason": "AWS productivity apps pose competitive threat to Office"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "NVDA": {
-      "score": 0.5,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.244,
+      "articles": 4,
+      "ai_articles": 4,
       "headlines": [
+        {
+          "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
+          "time": "2026-12-01T12:31:32Z",
+          "sentiment": 0.2,
+          "reason": "U.S. manufacturing expansion supports supply and policy goodwill"
+        },
+        {
+          "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+          "time": "2026-12-01T11:31:51Z",
+          "sentiment": 0.2,
+          "reason": "New AI agent infrastructure and software; incremental product news"
+        },
+        {
+          "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html",
+          "time": "2026-12-01T11:31:51Z",
+          "sentiment": 0.25,
+          "reason": "Space computing platform with SpaceX broadens AI infrastructure market"
+        },
         {
           "headline": "NVIDIA Announces Massive AI Infrastructure Buildout in Israel",
           "url": "https://www.moomoo.com/news/post/1006162635/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
@@ -57,16 +70,23 @@
       ]
     },
     "AMZN": {
-      "score": 0.15,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.076,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "Amazon Unveils AWS Quick AI-Powered Productivity Suite",
-          "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
-          "time": "2026-11-30T11:31:29Z",
+          "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
+          "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030",
+          "time": "2026-12-01T12:32:38Z",
+          "sentiment": -0.2,
+          "reason": "$13B convertible notes raise adds debt and dilution risk"
+        },
+        {
+          "headline": "PwC and AWS Announce Three-Year Strategic AI Collaboration",
+          "url": "https://cioinfluence.com/machine-learning/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration/",
+          "time": "2026-12-01T11:32:01Z",
           "sentiment": 0.15,
-          "reason": "New AWS AI productivity suite could support AWS growth narrative"
+          "reason": "AWS-PwC AI collaboration supports enterprise cloud demand"
         }
       ]
     },
@@ -77,36 +97,44 @@
       "headlines": []
     },
     "META": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "JPM": {
-      "score": 0.3,
+      "score": 0.5,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Rothschild & Co Redburn Initiates Coverage of JPMorgan Chase",
-          "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-jpmorgan-at-buy-with-390-price-target-ce7851dedd81f021",
-          "time": "2026-11-30T11:31:51Z",
-          "sentiment": 0.3,
-          "reason": "Initiation with Buy rating and $390 target is modestly bullish"
+          "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
+          "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d",
+          "time": "2026-12-01T11:32:31Z",
+          "sentiment": 0.5,
+          "reason": "Analyst upgrade to Outperform with $750 price target"
+        }
+      ]
+    },
+    "JPM": {
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Jefferies Adjusts Price Target on JPMorgan Chase",
+          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-360-from-365-ce7851dfda81ff2c",
+          "time": "2026-12-01T11:31:38Z",
+          "sentiment": -0.15,
+          "reason": "Jefferies trims price target by $5; modestly bearish signal"
         }
       ]
     },
     "XOM": {
-      "score": 0.15,
+      "score": -0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "BNP Paribas Adjusts Price Target on Exxon Mobil",
-          "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-exxon-mobil-to-165-from-160-ce7851dedd80f72c",
-          "time": "2026-11-30T11:32:53Z",
-          "sentiment": 0.15,
-          "reason": "BNP Paribas modest price target increase, mildly bullish"
+          "headline": "Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027",
+          "url": "https://uk.marketscreener.com/news/exxon-mobil-qatarenergy-s-golden-pass-lng-train-2-seen-delayed-to-q1-2027-ce7851dfda8ef52d",
+          "time": "2026-12-01T11:32:33Z",
+          "sentiment": -0.3,
+          "reason": "Golden Pass LNG Train 2 delay pushes out export revenue"
         }
       ]
     },
@@ -117,39 +145,16 @@
       "headlines": []
     },
     "LRCX": {
-      "score": 0.4,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Morgan Stanley Adds Lam Research to High-Conviction Buy List",
-          "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
-          "time": "2026-11-30T12:31:25Z",
-          "sentiment": 0.4,
-          "reason": "Morgan Stanley high-conviction buy inclusion is a clear bullish endorsement"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "TSLA": {
-      "score": 0.106,
-      "articles": 2,
-      "ai_articles": 2,
-      "headlines": [
-        {
-          "headline": "CLSA Raises Tesla Price Target to $520",
-          "url": "https://www.moomoo.com/hans/news/post/1006143099/tesla-price-target-raised-to-520-00-share-from-400",
-          "time": "2026-11-30T14:31:20Z",
-          "sentiment": 0.3,
-          "reason": "CLSA raises price target from $400 to $520, a bullish analyst signal"
-        },
-        {
-          "headline": "Norway Wealth Fund to Vote Against Elon Musk's Compensation Package",
-          "url": "https://www.marketscreener.com/news/tesla-ceo-elon-musk-s-compensation-package-to-see-opposition-vote-by-norway-wealth-fund-ce7851dedc8df621",
-          "time": "2026-11-30T12:32:17Z",
-          "sentiment": -0.2,
-          "reason": "Norway Wealth Fund opposing Musk pay package is a governance concern, largely symbolic"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "ASML": {
       "score": 0.0,
