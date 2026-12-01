@@ -1,93 +1,5 @@
 [
   {
-    "id": "133151097",
-    "created_at": "2026-11-30T16:31:14Z",
-    "headline": "ASML Reports Transactions Under Share Buyback Program",
-    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411858/0/en/asml-reports-transactions-under-its-current-share-buyback-program.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Routine buyback disclosure; no new information for price."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133128747",
-    "created_at": "2026-11-30T16:01:57Z",
-    "headline": "Apple Partners with Global News Publishers for Siri AI",
-    "url": "https://newsfilter.io/articles/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful-fdf04d1f26355b63a06bf4de40250729",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Publisher partnerships may modestly strengthen Siri AI offering."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133128746",
-    "created_at": "2026-11-30T16:01:57Z",
-    "headline": "Apple Launches New (RED) Collection for World AIDS Day",
-    "url": "https://www.streetinsider.com/news.php?id=27411192&classic=1",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Limited-edition charity product launch; negligible financial impact."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133128731",
-    "created_at": "2026-11-30T16:01:42Z",
-    "headline": "JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70256762-bodycote-plc-holding-s-in-company-008.htm",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "133128727",
-    "created_at": "2026-11-30T16:01:32Z",
-    "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
-    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "133128726",
-    "created_at": "2026-11-30T16:01:31Z",
-    "headline": "Serve Robotics Expands Collaboration with NVIDIA",
-    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411879/0/en/serve-robotics-advances-physical-ai-services-with-nvidia.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Small partner's collaboration; minimal effect on NVIDIA."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "133281939",
     "created_at": "2026-11-30T19:02:03Z",
     "headline": "JPMorgan Deploys $10 Billion Into UK Defense Firms",
@@ -385,6 +297,57 @@
         "sentiment": 0.1,
         "confidence": 0.15,
         "reason": "Partner-led Azure AI program; incremental, largely expected news"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "133939037",
+    "created_at": "2026-12-01T16:02:02Z",
+    "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
+    "url": "https://www.moomoo.com/stock/MSFT-US?chain_id=Name1K9-3FXPhg.1lgrhtg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FSMCZ-US%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor partner integration for Dynamics 365; immaterial to revenue outlook"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "133939035",
+    "created_at": "2026-12-01T16:02:01Z",
+    "headline": "Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe",
+    "url": "https://www.marketscreener.com/news/tesla-november-registrations-increase-in-france-sweden-denmark-fall-in-norway-ce7851dfda8df221",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.0,
+        "confidence": 0.3,
+        "reason": "Mixed European registrations; France gains offset Norway declines"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "133937618",
+    "created_at": "2026-12-01T16:01:27Z",
+    "headline": "Bernstein Maintains Buy Rating for Lam Research",
+    "url": "https://www.moomoo.com/hans/news/post/1006271267/bernstein-maintains-lam-research-lrcxus-with-buy-rating-maintains-target",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "LRCX",
+        "sentiment": 0.1,
+        "confidence": 0.25,
+        "reason": "Routine reaffirmed Buy rating; limited new information"
       }
     ],
     "scorer": "claude"
