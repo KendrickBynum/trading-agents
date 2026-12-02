@@ -1,42 +1,5 @@
 [
   {
-    "id": "134316624",
-    "created_at": "2026-12-01T20:01:34Z",
-    "headline": "Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements",
-    "url": "https://www.marketscreener.com/news/micron-ceo-still-sees-memory-crunch-lasting-through-2028-ce7851dfd18af527",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.6,
-        "confidence": 0.6,
-        "reason": "CEO says memory supply stays tight through 2028; new long-term agreements signed"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "134316623",
-    "created_at": "2026-12-01T20:01:32Z",
-    "headline": "J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool",
-    "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-debuts-insights-iq-an-ai-powered-tool-for-financial-advisors-302953537.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "134316622",
-    "created_at": "2026-12-01T20:01:32Z",
-    "headline": "OptiSigns Collaborates with Amazon for New Signage Display",
-    "url": "https://www.prnewswire.com/news-releases/optisigns-and-amazon-signage-announce-hardware-and-software-partnership-302954333.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "134839939",
     "created_at": "2026-12-02T11:32:17Z",
     "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
@@ -513,6 +476,91 @@
         "sentiment": 0.02,
         "confidence": 0.1,
         "reason": "Patent ranking is routine recognition with negligible trading impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "135304846",
+    "created_at": "2026-12-02T20:02:07Z",
+    "headline": "Amazon Implements Workforce Reductions",
+    "url": "https://www.manilatimes.net/2026/12/03/business/foreign-business/amazon-cuts-more-jobs-as-it-hosts-weeklong-show/2482325",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Routine job cuts across units; minor, likely priced in"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "135304845",
+    "created_at": "2026-12-02T20:02:07Z",
+    "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
+    "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.3,
+        "confidence": 0.35,
+        "reason": "Expanded AWS-OpenAI partnership supports AI cloud demand"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "135303546",
+    "created_at": "2026-12-02T20:01:50Z",
+    "headline": "Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+    "url": "https://www.marketscreener.com/news/meta-nearing-deal-to-rent-ai-chips-from-google-blackstone-venture-ce7851dcd189f52d",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "Reported talks to secure AI chip capacity; unconfirmed deal"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "135303538",
+    "created_at": "2026-12-02T20:01:24Z",
+    "headline": "Lunit FMS Now Available on Microsoft Marketplace",
+    "url": "https://en.prnasia.com/releases/global/lunit-fms-now-available-in-the-microsoft-marketplace-558987.shtml",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "Third-party healthcare AI listing on Azure marketplace; immaterial"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "135303537",
+    "created_at": "2026-12-02T20:01:21Z",
+    "headline": "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413857/0/en/alice-collaborates-with-nvidia-to-release-seven-open-evaluation-datasets-for-frontier-safety.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "Open safety datasets with NVIDIA collaboration; little price relevance"
       }
     ],
     "scorer": "claude"
