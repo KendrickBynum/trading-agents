@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:47:13.087347+00:00",
-  "market_risk": 0.082,
+  "generated_at": "2026-12-02T14:35:22.163139+00:00",
+  "market_risk": 0.075,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -43,9 +43,9 @@
       ]
     },
     "NVDA": {
-      "score": -0.448,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.5,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
@@ -53,20 +53,13 @@
           "time": "2026-12-02T11:32:17Z",
           "sentiment": -0.5,
           "reason": "DOJ subpoenas over alleged chip smuggling to China raise legal and export-risk concerns"
-        },
-        {
-          "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
-          "time": "2026-12-01T12:31:32Z",
-          "sentiment": 0.2,
-          "reason": "U.S. manufacturing expansion supports supply and policy goodwill"
         }
       ]
     },
     "AMZN": {
-      "score": 0.061,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.15,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership",
@@ -74,13 +67,6 @@
           "time": "2026-12-02T11:31:36Z",
           "sentiment": 0.15,
           "reason": "Expanded AWS partnership with major bank; incremental cloud revenue"
-        },
-        {
-          "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
-          "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030",
-          "time": "2026-12-01T12:32:38Z",
-          "sentiment": -0.2,
-          "reason": "$13B convertible notes raise adds debt and dilution risk"
         }
       ]
     },
@@ -152,10 +138,18 @@
       "headlines": []
     },
     "TSLA": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Tesla Reports Decline in China-Made EV Sales for November",
+          "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523",
+          "time": "2026-12-02T14:32:23Z",
+          "sentiment": -0.2,
+          "reason": "Modest 1.1% YoY decline in China-made EV sales"
+        }
+      ]
     },
     "ASML": {
       "score": 0.0,

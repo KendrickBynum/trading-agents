@@ -1,76 +1,5 @@
 [
   {
-    "id": "133815063",
-    "created_at": "2026-12-01T14:31:35Z",
-    "headline": "iVisa Partners with Amazon to Offer Travel Document Services",
-    "url": "https://www.globenewswire.com/news-release/2026/12/01/3413001/0/en/ivisa-collaborates-with-amazon-to-bring-visas-and-travel-documents-to-amazon-s-online-store.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.05,
-        "confidence": 0.2,
-        "reason": "Minor visa-services partnership; negligible revenue impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133782130",
-    "created_at": "2026-12-01T14:04:55Z",
-    "headline": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project",
-    "url": "https://juniorminingstocks.org/drilling-updates/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "133719770",
-    "created_at": "2026-12-01T12:32:38Z",
-    "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
-    "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": -0.2,
-        "confidence": 0.5,
-        "reason": "$13B convertible notes raise adds debt and dilution risk"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133719203",
-    "created_at": "2026-12-01T12:31:32Z",
-    "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
-    "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": 0.2,
-        "confidence": 0.35,
-        "reason": "U.S. manufacturing expansion supports supply and policy goodwill"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "133719196",
-    "created_at": "2026-12-01T12:31:27Z",
-    "headline": "JPMorgan Chase Launches Voluntary Investor Voting Program",
-    "url": "https://newsfilter.io/articles/jpmorganchase-launches-voluntary-investor-voting-program-0706c5695ef050c1bfb4c5baa9f810be",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "133939037",
     "created_at": "2026-12-01T16:02:02Z",
     "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
@@ -502,6 +431,67 @@
         "reason": "New AI hardware device launch; uncertain demand, minimal near-term impact"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "134936051",
+    "created_at": "2026-12-02T14:32:23Z",
+    "headline": "Tesla Reports Decline in China-Made EV Sales for November",
+    "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": -0.2,
+        "confidence": 0.4,
+        "reason": "Modest 1.1% YoY decline in China-made EV sales"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "134935048",
+    "created_at": "2026-12-02T14:31:31Z",
+    "headline": "Check Point Software Integrates Security Solutions with Amazon Bedrock AgentCore",
+    "url": "https://cioinfluence.com/security/check-point-announces-integration-with-amazon-bedrock-agentcore/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Routine third-party security integration with AWS; minimal impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "134935036",
+    "created_at": "2026-12-02T14:31:23Z",
+    "headline": "AU10TIX Expands Microsoft Entra Integration",
+    "url": "https://www.prnewswire.com/news-releases/au10tix-expands-microsoft-entra-integration-to-workforce-onboarding-and-step-up-verification-302954973.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.02,
+        "confidence": 0.1,
+        "reason": "Third-party identity partner expansion; routine, negligible impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "134861918",
+    "created_at": "2026-12-02T12:31:45Z",
+    "headline": "JPMorgan Chase Downgrades Moog Inc. to Neutral",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/moog-inc-jpmorgan-chase-senkt-seine-meinung-und-wechselt-zu-neutral-ce7851dcdd8cf42c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
     "scorer": "claude"
   }
 ]
