@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T20:35:22.734342+00:00",
-  "market_risk": 0.042,
+  "generated_at": "2026-12-02T11:47:13.087347+00:00",
+  "market_risk": 0.082,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,63 +15,72 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.3,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+          "url": "https://www.marketscreener.com/news/apple-wins-appeal-against-502-million-patent-fee-in-optis-dispute-ce7851dcda81f520",
+          "time": "2026-12-02T11:31:57Z",
+          "sentiment": 0.3,
+          "reason": "Overturned $502M patent award removes a legal overhang"
+        }
+      ]
     },
     "MSFT": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.4,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
+          "url": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276",
+          "time": "2026-12-02T01:01:21Z",
+          "sentiment": -0.4,
+          "reason": "Outage SLA credits will cut M365 revenue growth by 1-2 points"
+        }
+      ]
     },
     "NVDA": {
-      "score": 0.216,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": -0.448,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+          "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21",
+          "time": "2026-12-02T11:32:17Z",
+          "sentiment": -0.5,
+          "reason": "DOJ subpoenas over alleged chip smuggling to China raise legal and export-risk concerns"
+        },
         {
           "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
           "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
           "time": "2026-12-01T12:31:32Z",
           "sentiment": 0.2,
           "reason": "U.S. manufacturing expansion supports supply and policy goodwill"
-        },
-        {
-          "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
-          "time": "2026-12-01T11:31:51Z",
-          "sentiment": 0.2,
-          "reason": "New AI agent infrastructure and software; incremental product news"
-        },
-        {
-          "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html",
-          "time": "2026-12-01T11:31:51Z",
-          "sentiment": 0.25,
-          "reason": "Space computing platform with SpaceX broadens AI infrastructure market"
         }
       ]
     },
     "AMZN": {
-      "score": -0.076,
+      "score": 0.061,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership",
+          "url": "https://money.udn.com/money/story/12987/9915902",
+          "time": "2026-12-02T11:31:36Z",
+          "sentiment": 0.15,
+          "reason": "Expanded AWS partnership with major bank; incremental cloud revenue"
+        },
         {
           "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
           "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030",
           "time": "2026-12-01T12:32:38Z",
           "sentiment": -0.2,
           "reason": "$13B convertible notes raise adds debt and dilution risk"
-        },
-        {
-          "headline": "PwC and AWS Announce Three-Year Strategic AI Collaboration",
-          "url": "https://cioinfluence.com/machine-learning/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration/",
-          "time": "2026-12-01T11:32:01Z",
-          "sentiment": 0.15,
-          "reason": "AWS-PwC AI collaboration supports enterprise cloud demand"
         }
       ]
     },
@@ -82,44 +91,36 @@
       "headlines": []
     },
     "META": {
-      "score": 0.329,
+      "score": -0.132,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance",
+          "url": "https://www.marketscreener.com/news/india-gives-whatsapp-dec-31-deadline-to-comply-with-sim-binding-rules-ce7851dcdd89f525",
+          "time": "2026-12-02T11:32:09Z",
+          "sentiment": -0.2,
+          "reason": "Indian SIM-binding compliance deadline adds regulatory friction for WhatsApp"
+        },
         {
           "headline": "Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration",
           "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lgtro0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FNVDY-US%2Fcommunity%22%7D",
           "time": "2026-12-01T19:02:15Z",
           "sentiment": 0.15,
           "reason": "Strategic automaker partnership extends AI glasses distribution; modest positive"
-        },
-        {
-          "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
-          "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d",
-          "time": "2026-12-01T11:32:31Z",
-          "sentiment": 0.5,
-          "reason": "Analyst upgrade to Outperform with $750 price target"
         }
       ]
     },
     "JPM": {
-      "score": -0.15,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Jefferies Adjusts Price Target on JPMorgan Chase",
-          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-360-from-365-ce7851dfda81ff2c",
-          "time": "2026-12-01T11:31:38Z",
-          "sentiment": -0.15,
-          "reason": "Jefferies trims price target by $5; modestly bearish signal"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "XOM": {
-      "score": -0.014,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "ExxonMobil Seeking Expansion Deal With Iraq",
@@ -127,13 +128,6 @@
           "time": "2026-12-01T19:02:00Z",
           "sentiment": 0.2,
           "reason": "Reported Iraq expansion pursuit is positive but unconfirmed and long-horizon"
-        },
-        {
-          "headline": "Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027",
-          "url": "https://uk.marketscreener.com/news/exxon-mobil-qatarenergy-s-golden-pass-lng-train-2-seen-delayed-to-q1-2027-ce7851dfda8ef52d",
-          "time": "2026-12-01T11:32:33Z",
-          "sentiment": -0.3,
-          "reason": "Golden Pass LNG Train 2 delay pushes out export revenue"
         }
       ]
     },
@@ -170,10 +164,17 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.224,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html",
+          "time": "2026-12-02T11:31:30Z",
+          "sentiment": 0.2,
+          "reason": "Expanded rack-scale AI infrastructure partnership with HPE supports AMD data-center demand"
+        },
         {
           "headline": "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet",
           "url": "https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet",
