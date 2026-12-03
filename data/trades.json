@@ -817,5 +817,18 @@
     "status": "submitted",
     "order_id": "1b411d7e-9e7e-4e25-b0ba-f88e8ee66ac1",
     "book": "stock"
+  },
+  {
+    "time": "2026-12-03T15:36:52.901918Z",
+    "book": "options",
+    "symbol": "AMZN270115C00255000",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "552b2498-37b1-40ea-b1d8-cae1c69ece14",
+    "qty": 1.0,
+    "price": 14.2,
+    "notional": 1420.0,
+    "reason": "CALL AMZN $255 exp 2027-01-15 (43d, delta +0.58) on score +0.42; max loss $1,420",
+    "underlying": "AMZN"
   }
 ]

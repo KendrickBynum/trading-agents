@@ -1,28 +1,20 @@
 {
-  "time": "2026-12-03T15:35:28.706248+00:00",
+  "time": "2026-12-03T15:51:52.549447+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-03T15:36:52.901918Z",
+      "book": "options",
       "symbol": "AMZN270115C00255000",
       "side": "buy",
-      "qty": 1,
-      "limit": 14.2,
-      "underlying": "AMZN",
-      "notional": 1420.0,
-      "score": 0.425,
-      "factors": {
-        "trend": 0.469,
-        "levels": 0.788,
-        "flow": -0.147,
-        "pattern": 0.291,
-        "news": 0.59
-      },
-      "reason": "CALL AMZN $255 exp 2027-01-15 (43d, delta +0.58) on score +0.42; max loss $1,420",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "552b2498-37b1-40ea-b1d8-cae1c69ece14",
-      "book": "options",
-      "time": "2026-12-03T15:35:28.706248+00:00"
+      "qty": 1.0,
+      "price": 14.2,
+      "notional": 1420.0,
+      "reason": "CALL AMZN $255 exp 2027-01-15 (43d, delta +0.58) on score +0.42; max loss $1,420",
+      "underlying": "AMZN"
     }
   ],
   "options_level": 3,

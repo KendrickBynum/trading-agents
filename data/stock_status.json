@@ -1,31 +1,10 @@
 {
-  "time": "2026-12-03T15:35:24.350645+00:00",
+  "time": "2026-12-03T15:51:50.810445+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [
-    {
-      "time": "2026-12-03T15:35:24.350645+00:00",
-      "symbol": "AMZN",
-      "side": "buy",
-      "reason": "score +0.42 (4/5 agree: levels +0.79, news +0.59, trend +0.47, pattern +0.29); 12.0% trailing stop",
-      "score": 0.425,
-      "factors": {
-        "trend": 0.469,
-        "levels": 0.788,
-        "flow": -0.147,
-        "pattern": 0.291,
-        "news": 0.59
-      },
-      "news_score": 0.295,
-      "notional": 3871.2,
-      "trailing_stop": "12.0%",
-      "status": "submitted",
-      "order_id": "1b411d7e-9e7e-4e25-b0ba-f88e8ee66ac1",
-      "book": "stock"
-    }
-  ],
-  "buy_threshold": 0.413,
-  "exit_threshold": -0.304,
+  "last_actions": [],
+  "buy_threshold": 0.409,
+  "exit_threshold": -0.323,
   "trailing_stop_atr": 3.0,
   "trailing_stop_range": [
     0.04,

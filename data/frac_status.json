@@ -1,45 +1,45 @@
 {
-  "time": "2026-12-03T15:35:27.998441+00:00",
+  "time": "2026-12-03T15:51:51.544739+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [],
   "settings": {
-    "limit_atr": 0.25,
+    "limit_atr": 0.0,
     "stop_atr": 3.0,
-    "buy": 0.339
+    "buy": 0.324
   },
   "learned": {
-    "limit_atr": 0.25,
+    "limit_atr": 0.0,
     "stop_atr": 3.0,
-    "buy_threshold": 0.339,
+    "buy_threshold": 0.324,
     "adopted_learned": true,
-    "signals": 465,
+    "signals": 468,
     "best_on_train": {
-      "limit_atr": 0.25,
+      "limit_atr": 0.0,
       "stop_atr": 3.0,
-      "signals": 310,
-      "fill_rate": 0.574,
-      "avg_trade": 0.0117,
-      "win_rate": 0.551,
-      "per_signal": 0.00674
+      "signals": 312,
+      "fill_rate": 0.788,
+      "avg_trade": 0.0111,
+      "win_rate": 0.516,
+      "per_signal": 0.00876
     },
     "test_best": {
-      "signals": 155,
-      "fill_rate": 0.652,
-      "avg_trade": 0.0164,
-      "win_rate": 0.475,
-      "per_signal": 0.01065
+      "signals": 156,
+      "fill_rate": 0.75,
+      "avg_trade": -0.0033,
+      "win_rate": 0.427,
+      "per_signal": -0.00246
     },
     "test_default": {
-      "signals": 155,
-      "fill_rate": 0.652,
-      "avg_trade": 0.0103,
-      "win_rate": 0.436,
-      "per_signal": 0.00672
+      "signals": 156,
+      "fill_rate": 0.513,
+      "avg_trade": -0.0048,
+      "win_rate": 0.35,
+      "per_signal": -0.00249
     },
     "test_period": [
-      "2026-01-09",
-      "2026-11-10"
+      "2026-01-23",
+      "2026-11-09"
     ]
   }
 }
