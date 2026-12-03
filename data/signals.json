@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T20:35:21.510799+00:00",
-  "market_risk": 0.074,
+  "generated_at": "2026-12-03T14:35:24.992081+00:00",
+  "market_risk": 0.056,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,52 +15,73 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.187,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-          "url": "https://www.marketscreener.com/news/apple-wins-appeal-against-502-million-patent-fee-in-optis-dispute-ce7851dcda81f520",
-          "time": "2026-12-02T11:31:57Z",
-          "sentiment": 0.3,
-          "reason": "Overturned $502M patent award removes a legal overhang"
+          "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
+          "url": "https://glenbrook.com/payments-news/all-payments-news/",
+          "time": "2026-12-03T11:31:33Z",
+          "sentiment": -0.2,
+          "reason": "Denied appeal lets Apple Pay antitrust class action proceed"
+        },
+        {
+          "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
+          "url": "https://www.marketscreener.com/news/apple-stores-run-short-of-iphone-duo-screens-repair-parts-ce7851dcd08bfe23",
+          "time": "2026-12-03T01:01:41Z",
+          "sentiment": -0.15,
+          "reason": "Reported repair part shortages could hint at supply or demand issues"
         }
       ]
     },
     "MSFT": {
-      "score": -0.4,
+      "score": 0.15,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
-          "url": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276",
-          "time": "2026-12-02T01:01:21Z",
-          "sentiment": -0.4,
-          "reason": "Outage SLA credits will cut M365 revenue growth by 1-2 points"
+          "headline": "Snowflake Expands Partnership with Microsoft",
+          "url": "https://www.varindia.com/news/snowflake-expands-microsoft-partnership-with-multibillion-dollar-azure-commitment",
+          "time": "2026-12-03T11:32:07Z",
+          "sentiment": 0.15,
+          "reason": "Expanded multi-year Azure commitment from Snowflake supports cloud revenue"
         }
       ]
     },
     "NVDA": {
-      "score": -0.5,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.164,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
-          "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21",
-          "time": "2026-12-02T11:32:17Z",
-          "sentiment": -0.5,
-          "reason": "DOJ subpoenas over alleged chip smuggling to China raise legal and export-risk concerns"
+          "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+          "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d",
+          "time": "2026-12-03T13:01:49Z",
+          "sentiment": -0.15,
+          "reason": "Renewed scrutiny of past China-related restrictions; mostly old news"
+        },
+        {
+          "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
+          "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/",
+          "time": "2026-12-03T00:01:30Z",
+          "sentiment": -0.2,
+          "reason": "Congressional scrutiny of China AI chip sales adds export-restriction risk"
         }
       ]
     },
     "AMZN": {
-      "score": 0.261,
+      "score": 0.295,
       "articles": 3,
       "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
+          "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
+          "time": "2026-12-03T13:01:17Z",
+          "sentiment": 0.3,
+          "reason": "Expanded AI partnerships with OpenAI and Anthropic boost Bedrock demand"
+        },
         {
           "headline": "Amazon Web Services and OpenAI Expand Strategic Partnership",
           "url": "https://www.moomoo.com/stock/AMZN-US/news?chain_id=Name1K9-3FXPhg.1lfsf00&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fhant%2Fstock%2F01081-HK%2Fcompany%22%7D",
@@ -74,13 +95,6 @@
           "time": "2026-12-02T16:02:34Z",
           "sentiment": 0.25,
           "reason": "New AI inference chip and power efficiency gains could support AWS competitiveness"
-        },
-        {
-          "headline": "AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership",
-          "url": "https://money.udn.com/money/story/12987/9915902",
-          "time": "2026-12-02T11:31:36Z",
-          "sentiment": 0.15,
-          "reason": "Expanded AWS partnership with major bank; incremental cloud revenue"
         }
       ]
     },
@@ -91,23 +105,23 @@
       "headlines": []
     },
     "META": {
-      "score": 0.07,
+      "score": -0.218,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
+          "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426",
+          "time": "2026-12-03T11:31:47Z",
+          "sentiment": -0.3,
+          "reason": "EU DSA violation accusation raises regulatory fine risk"
+        },
         {
           "headline": "Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
           "url": "https://www.marketscreener.com/news/meta-nearing-deal-to-rent-ai-chips-from-google-blackstone-venture-ce7851dcd189f52d",
           "time": "2026-12-02T20:01:50Z",
           "sentiment": 0.2,
           "reason": "Reported talks to secure AI chip capacity; unconfirmed deal"
-        },
-        {
-          "headline": "India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance",
-          "url": "https://www.marketscreener.com/news/india-gives-whatsapp-dec-31-deadline-to-comply-with-sim-binding-rules-ce7851dcdd89f525",
-          "time": "2026-12-02T11:32:09Z",
-          "sentiment": -0.2,
-          "reason": "Indian SIM-binding compliance deadline adds regulatory friction for WhatsApp"
         }
       ]
     },
@@ -124,43 +138,80 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.5,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Goldman Sachs Upgrades Micron Technology to Buy From Neutral",
+          "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-micron-technology-to-buy-from-neutral-ce7851ddda88f021",
+          "time": "2026-12-03T11:31:58Z",
+          "sentiment": 0.5,
+          "reason": "Goldman upgrade to Buy may lift sentiment and attract buying"
+        }
+      ]
     },
     "LRCX": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.4,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Morgan Stanley Adjusts Price Target on Lam Research",
+          "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lam-research-to-248-from-339-ce7851ddda8ef524",
+          "time": "2026-12-03T11:32:40Z",
+          "sentiment": -0.4,
+          "reason": "Large Morgan Stanley price target cut, about 27% lower"
+        }
+      ]
     },
     "TSLA": {
-      "score": -0.253,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.038,
+      "articles": 4,
+      "ai_articles": 4,
       "headlines": [
+        {
+          "headline": "Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year",
+          "url": "https://www.finanzen.net/nachricht/aktien/deutscher-automarkt-waechst-im-november-um-4-4-prozent-16099994",
+          "time": "2026-12-03T13:01:26Z",
+          "sentiment": 0.25,
+          "reason": "Strong German registration growth, though off a likely low base"
+        },
+        {
+          "headline": "Tesla Scraps Plan for New AI Chip for Full Self-Driving",
+          "url": "https://ca.marketscreener.com/news/tesla-scraps-plan-for-new-ai-chip-to-power-full-self-driving-ce7851ddda89f52d",
+          "time": "2026-12-03T11:32:09Z",
+          "sentiment": -0.35,
+          "reason": "Reported cancellation of in-house FSD chip undermines autonomy roadmap"
+        },
+        {
+          "headline": "Tesla to Expand Cybercab Robotaxi Service to Miami",
+          "url": "https://www.morningstar.com/news/marketwatch/20261202161/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami",
+          "time": "2026-12-02T22:31:28Z",
+          "sentiment": 0.3,
+          "reason": "Robotaxi expansion to Miami is a modest, somewhat anticipated growth signal"
+        },
         {
           "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
           "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325",
           "time": "2026-12-02T16:02:16Z",
           "sentiment": -0.3,
           "reason": "Reported chipmaking equipment delivery delay to 2027 may hurt Tesla-SpaceX chip plans"
-        },
-        {
-          "headline": "Tesla Reports Decline in China-Made EV Sales for November",
-          "url": "https://www.marketscreener.com/news/tesla-s-china-made-ev-sales-decline-in-november-ce7851dcdc8cf523",
-          "time": "2026-12-02T14:32:23Z",
-          "sentiment": -0.2,
-          "reason": "Modest 1.1% YoY decline in China-made EV sales"
         }
       ]
     },
     "ASML": {
-      "score": -0.323,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.306,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Dutch Parliament Opposes US Bill Targeting ASML Exports to China",
+          "url": "https://www.marketscreener.com/news/asml-s-china-exports-at-risk-as-dutch-lawmakers-oppose-us-bill-ce7851ddda8ef427",
+          "time": "2026-12-03T13:01:56Z",
+          "sentiment": -0.3,
+          "reason": "Proposed US export restrictions to China; Dutch opposition is non-binding"
+        },
         {
           "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
           "url": "https://www.marketscreener.com/news/spacex-tesla-jv-delays-delivery-of-chipmaking-machine-from-asml-to-2027-ce7851dcdf8cf325",
@@ -178,9 +229,9 @@
       ]
     },
     "AMD": {
-      "score": 0.266,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.3,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "AMD CTO Discusses Supply Chain and 2027 Outlook",
@@ -188,13 +239,6 @@
           "time": "2026-12-02T16:01:50Z",
           "sentiment": 0.3,
           "reason": "Secured memory, substrate, and packaging supply supports growth through 2027"
-        },
-        {
-          "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
-          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html",
-          "time": "2026-12-02T11:31:30Z",
-          "sentiment": 0.2,
-          "reason": "Expanded rack-scale AI infrastructure partnership with HPE supports AMD data-center demand"
         }
       ]
     }
