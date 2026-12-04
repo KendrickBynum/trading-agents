@@ -1,32 +1,5 @@
 [
   {
-    "id": "136183377",
-    "created_at": "2026-12-03T19:02:21Z",
-    "headline": "JPMorgan Chase Halts Bond Sale for Qualtrics",
-    "url": "https://www.marketscreener.com/news/jpmorgan-chase-halts-bond-sale-for-qualtrics-ce7851ddde88f52d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Halted Qualtrics bond sale may signal minor deal-financing setback; limited impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136181804",
-    "created_at": "2026-12-03T19:01:50Z",
-    "headline": "Wells Fargo Adjusts Price Target on Exxon Mobil to $188",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-exxon-mobil-to-188-from-189-ce7851dddf80f324",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "136276102",
     "created_at": "2026-12-03T20:01:53Z",
     "headline": "AlphaSense Secures $700 Million Funding Led by JPMorgan Chase",
@@ -424,6 +397,67 @@
         "reason": "Rejected concessions suggest China export restrictions on ASML stay tight or tighten"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "137113267",
+    "created_at": "2026-12-04T19:02:33Z",
+    "headline": "Tesla Rolls Out Assisted Driving Features in China",
+    "url": "https://www.marketscreener.com/news/tesla-to-roll-out-assisted-driving-features-for-eligible-models-in-china-ce7851d2da8cf32d",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.3,
+        "confidence": 0.45,
+        "reason": "China rollout of assisted driving expands Tesla's software revenue opportunity"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "137113266",
+    "created_at": "2026-12-04T19:02:33Z",
+    "headline": "France to Support Approval of Tesla Assisted Driving in EU",
+    "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/france-says-will-back-teslas-assisted-driving-tech-for-eu/2483840",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.4,
+        "confidence": 0.5,
+        "reason": "French support improves odds of EU approval for Tesla assisted driving"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "137111997",
+    "created_at": "2026-12-04T19:01:31Z",
+    "headline": "Videowise Partners with Meta for Live Shopping Ads",
+    "url": "https://www.einpresswire.com/article/960294503/videowise-partners-with-meta-to-help-brands-run-live-shopping-streams-as-ads",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor third-party ad partnership; negligible impact on Meta"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "137111993",
+    "created_at": "2026-12-04T19:01:27Z",
+    "headline": "JPMorgan Chase Files Voting Rights Notification for LANXESS AG",
+    "url": "https://www.eqs-news.com/news/voting-rights/jpmorgan-chase-co-wilmington-delaware-united-states-of-america-usa/4051eaaf-111f-4d9a-b5c2-283726a5d313_en",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [],
     "scorer": "claude"
   }
 ]
