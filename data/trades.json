@@ -830,5 +830,17 @@
     "notional": 1420.0,
     "reason": "CALL AMZN $255 exp 2027-01-15 (43d, delta +0.58) on score +0.42; max loss $1,420",
     "underlying": "AMZN"
+  },
+  {
+    "symbol": "TSLA",
+    "side": "sell",
+    "reason": "max hold reached (10 days)",
+    "qty": 10.5251,
+    "notional": 4312.37,
+    "realized_pl": 286.63,
+    "status": "submitted",
+    "order_id": "80505d73-df0e-4e07-bbaa-9c5ce2eef6b0",
+    "book": "frac",
+    "time": "2026-12-04T15:35:27.184077+00:00"
   }
 ]
