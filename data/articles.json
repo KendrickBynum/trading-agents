@@ -1,259 +1,5 @@
 [
   {
-    "id": "135830740",
-    "created_at": "2026-12-03T14:32:34Z",
-    "headline": "Apple Announces Winners of the 2026 App Store Awards",
-    "url": "https://www.barchart.com/press-releases/9120501/apple-reveals-the-winners-of-the-2026-app-store-awards",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "135829526",
-    "created_at": "2026-12-03T14:31:28Z",
-    "headline": "Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261203cg11092/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "135762347",
-    "created_at": "2026-12-03T13:01:56Z",
-    "headline": "Dutch Parliament Opposes US Bill Targeting ASML Exports to China",
-    "url": "https://www.marketscreener.com/news/asml-s-china-exports-at-risk-as-dutch-lawmakers-oppose-us-bill-ce7851ddda8ef427",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Proposed US export restrictions to China; Dutch opposition is non-binding"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135762858",
-    "created_at": "2026-12-03T13:01:49Z",
-    "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
-    "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.15,
-        "confidence": 0.3,
-        "reason": "Renewed scrutiny of past China-related restrictions; mostly old news"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135762330",
-    "created_at": "2026-12-03T13:01:26Z",
-    "headline": "Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year",
-    "url": "https://www.finanzen.net/nachricht/aktien/deutscher-automarkt-waechst-im-november-um-4-4-prozent-16099994",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.25,
-        "confidence": 0.4,
-        "reason": "Strong German registration growth, though off a likely low base"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135762327",
-    "created_at": "2026-12-03T13:01:17Z",
-    "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
-    "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.3,
-        "confidence": 0.4,
-        "reason": "Expanded AI partnerships with OpenAI and Anthropic boost Bedrock demand"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135762326",
-    "created_at": "2026-12-03T13:01:15Z",
-    "headline": "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
-    "url": "https://technologymagazine.com/news/how-cgi-is-strengthening-nhs-data-access-with-microsoft",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "135747636",
-    "created_at": "2026-12-03T12:31:34Z",
-    "headline": "JPMorgan Chase & Co. Discloses Crossing 5% Voting Rights Threshold in Tate & Lyle PLC",
-    "url": "https://www.investegate.co.uk/announcement/rns/tate-lyle--tate/holding-s-in-company/9907303",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724732",
-    "created_at": "2026-12-03T11:32:40Z",
-    "headline": "Morgan Stanley Adjusts Price Target on Lam Research",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lam-research-to-248-from-339-ce7851ddda8ef524",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "LRCX",
-        "sentiment": -0.4,
-        "confidence": 0.45,
-        "reason": "Large Morgan Stanley price target cut, about 27% lower"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724731",
-    "created_at": "2026-12-03T11:32:33Z",
-    "headline": "Piper Sandler Adjusts Price Target on Exxon Mobil to $194 From $185",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-exxon-mobil-to-194-from-185-ce7851ddda8cff22",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "XOM",
-        "sentiment": 0.1,
-        "confidence": 0.3,
-        "reason": "Modest analyst price target increase; limited near-term impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724716",
-    "created_at": "2026-12-03T11:32:09Z",
-    "headline": "Tesla Scraps Plan for New AI Chip for Full Self-Driving",
-    "url": "https://ca.marketscreener.com/news/tesla-scraps-plan-for-new-ai-chip-to-power-full-self-driving-ce7851ddda89f52d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": -0.35,
-        "confidence": 0.5,
-        "reason": "Reported cancellation of in-house FSD chip undermines autonomy roadmap"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724715",
-    "created_at": "2026-12-03T11:32:07Z",
-    "headline": "Snowflake Expands Partnership with Microsoft",
-    "url": "https://www.varindia.com/news/snowflake-expands-microsoft-partnership-with-multibillion-dollar-azure-commitment",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": 0.15,
-        "confidence": 0.3,
-        "reason": "Expanded multi-year Azure commitment from Snowflake supports cloud revenue"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724349",
-    "created_at": "2026-12-03T11:31:58Z",
-    "headline": "Goldman Sachs Upgrades Micron Technology to Buy From Neutral",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-micron-technology-to-buy-from-neutral-ce7851ddda88f021",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.5,
-        "confidence": 0.6,
-        "reason": "Goldman upgrade to Buy may lift sentiment and attract buying"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724346",
-    "created_at": "2026-12-03T11:31:54Z",
-    "headline": "VNG Reportedly Consults JPMorgan Chase for Potential $300 Million IPO",
-    "url": "https://www.marketscreener.com/news/vng-sounds-out-goldman-sachs-jpmorgan-chase-ubs-for-us-300-million-ipo-ce7851ddda8bf12d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": 0.1,
-        "confidence": 0.15,
-        "reason": "Possible IPO underwriting mandate; small fee revenue, minor impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724339",
-    "created_at": "2026-12-03T11:31:47Z",
-    "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
-    "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "EU DSA violation accusation raises regulatory fine risk"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724331",
-    "created_at": "2026-12-03T11:31:33Z",
-    "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
-    "url": "https://glenbrook.com/payments-news/all-payments-news/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": -0.2,
-        "confidence": 0.3,
-        "reason": "Denied appeal lets Apple Pay antitrust class action proceed"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "135724330",
-    "created_at": "2026-12-03T11:31:33Z",
-    "headline": "Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
-    "url": "https://www.morningstar.com/news/marketwatch/20261203131/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "136183377",
     "created_at": "2026-12-03T19:02:21Z",
     "headline": "JPMorgan Chase Halts Bond Sale for Qualtrics",
@@ -454,6 +200,196 @@
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "136836367",
+    "created_at": "2026-12-04T14:32:14Z",
+    "headline": "New Street Research Adjusts Micron Technology Price Target",
+    "url": "https://www.marketscreener.com/news/new-street-research-adjusts-micron-technology-pt-to-1-360-from-1-350-ce7851d2dd8afe2c",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "Small price target raise; routine analyst update."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136835448",
+    "created_at": "2026-12-04T14:31:28Z",
+    "headline": "Tesla UK Car Registrations Increase 37.5% in November 2026",
+    "url": "https://www.moomoo.com/news/post/1006700028/tesla-s-uk-car-registrations-surge-37-5-while-ford",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "UK registrations up 37.5%, but UK is a small market."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136811735",
+    "created_at": "2026-12-04T14:02:26Z",
+    "headline": "Deutsche Bank Research Adjusts ASML Price Target",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-research-cuts-asml-pt-keeps-buy-rating-ce7851d2dd89f42c",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "ASML",
+        "sentiment": -0.2,
+        "confidence": 0.3,
+        "reason": "Price target cut, though Buy rating maintained."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136778845",
+    "created_at": "2026-12-04T13:01:27Z",
+    "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/analyse-jp-morgan-chase-co-bewertet-roche-aktie-mit-neutral-in-neuer-analyse-1036820731",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "136765842",
+    "created_at": "2026-12-04T12:31:27Z",
+    "headline": "Amazon UK Country Manager John Boumphrey to Step Down",
+    "url": "https://www.retailtechinnovationhub.com/home/2026/12/4/amazon-uk-head-honcho-john-boumphrey-to-step-down-and-leave-online-giant-in-january",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "136765841",
+    "created_at": "2026-12-04T12:31:27Z",
+    "headline": "Amazon Signs 120-Launch Contract with Blue Origin",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.2,
+        "confidence": 0.4,
+        "reason": "120-launch Blue Origin deal expands satellite deployment capacity."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136765838",
+    "created_at": "2026-12-04T12:31:16Z",
+    "headline": "Elon Musk Targets Global Autonomous Driving Availability by 2027",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gibt-nach-musk-stellt-weltweites-autonomes-fahren-bis-ende-2027-in-aussicht-1036823760",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.1,
+        "confidence": 0.3,
+        "reason": "Global FSD target by 2027; Musk timelines often slip."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136747087",
+    "created_at": "2026-12-04T11:32:24Z",
+    "headline": "Amazon Removes AI Chatbot Toys Over Child Safety Concerns",
+    "url": "https://www.varindia.com/news/amazon-removes-ai-chatbot-toys-over-child-safety-concerns",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Removal of AI toys over child safety; minor reputational issue."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136747081",
+    "created_at": "2026-12-04T11:32:14Z",
+    "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-jpmorgan-chase-to-367-from-377-ce7851d2db8ef023",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Morgan Stanley cuts price target from $377 to $367."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136746756",
+    "created_at": "2026-12-04T11:31:23Z",
+    "headline": "Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target",
+    "url": "https://www.moomoo.com/hant/news/post/1006686075",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "Barclays reaffirms Overweight with $880 target."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136746755",
+    "created_at": "2026-12-04T11:31:20Z",
+    "headline": "Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out",
+    "url": "https://www.moomoo.com/hant/news/post/1006693823/tesla-updates-driver-assistance-options-on-china-website-signaling-imminent",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.3,
+        "confidence": 0.4,
+        "reason": "Signals imminent FSD rollout preparations in China."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "136746754",
+    "created_at": "2026-12-04T11:31:19Z",
+    "headline": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
+    "url": "https://www.moomoo.com/news/post/1006691289/nvidia-ceo-huang-may-be-referred-to-department-of-justice",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Warren seeks DOJ referral of Huang over alleged false testimony."
+      }
+    ],
     "scorer": "claude"
   }
 ]
