@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:02:15.202560+00:00",
-  "market_risk": 0.045,
+  "generated_at": "2026-12-04T08:56:03.343978+00:00",
+  "market_risk": 0.047,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,9 +15,9 @@
       "headlines": []
     },
     "AAPL": {
-      "score": -0.187,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Apple Denied Appeal in Apple Pay Antitrust Class Action",
@@ -25,13 +25,6 @@
           "time": "2026-12-03T11:31:33Z",
           "sentiment": -0.2,
           "reason": "Denied appeal lets Apple Pay antitrust class action proceed"
-        },
-        {
-          "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
-          "url": "https://www.marketscreener.com/news/apple-stores-run-short-of-iphone-duo-screens-repair-parts-ce7851dcd08bfe23",
-          "time": "2026-12-03T01:01:41Z",
-          "sentiment": -0.15,
-          "reason": "Reported repair part shortages could hint at supply or demand issues"
         }
       ]
     },
@@ -50,31 +43,38 @@
       ]
     },
     "NVDA": {
-      "score": -0.164,
+      "score": 0.181,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "NVIDIA CEO Comments on New Chip Export Rules",
+          "url": "https://www.moomoo.com/news/post/1006590681/nvidia-ceo-huang-says-trump-s-new-chip-export-rules",
+          "time": "2026-12-03T21:31:25Z",
+          "sentiment": 0.3,
+          "reason": "CEO calls new export rules positive for the chip industry"
+        },
         {
           "headline": "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
           "url": "https://www.marketscreener.com/news/nvidia-agreed-to-keep-key-technology-out-of-the-us-to-secure-china-s-mellanox-deal-approval-ce7851ddda89f42d",
           "time": "2026-12-03T13:01:49Z",
           "sentiment": -0.15,
           "reason": "Renewed scrutiny of past China-related restrictions; mostly old news"
-        },
-        {
-          "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
-          "url": "https://michaelwest.com.au/nvidia-boss-surprises-with-appearance-at-conference/",
-          "time": "2026-12-03T00:01:30Z",
-          "sentiment": -0.2,
-          "reason": "Congressional scrutiny of China AI chip sales adds export-restriction risk"
         }
       ]
     },
     "AMZN": {
-      "score": 0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.212,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "3M and Amazon Web Services Announce Strategic AI Collaboration",
+          "url": "https://www.prnewswire.com/news-releases/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai-302957339.html",
+          "time": "2026-12-04T01:01:26Z",
+          "sentiment": 0.15,
+          "reason": "Enterprise AI partnership with 3M, but a modest, likely priced-in win"
+        },
         {
           "headline": "AWS Expands AI Partnerships with OpenAI and Anthropic",
           "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
@@ -91,10 +91,17 @@
       "headlines": []
     },
     "META": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.071,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Meta CTO Discusses Hardware Strategy and AI Integration",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/",
+          "time": "2026-12-04T03:01:33Z",
+          "sentiment": 0.2,
+          "reason": "Possible revival of shelved hardware projects tied to new AI assistant"
+        },
         {
           "headline": "EU Accuses Meta of Breaching Digital Services Act Over Scam Ads",
           "url": "https://www.marketscreener.com/news/eu-says-meta-breached-digital-services-act-over-scam-ads-on-facebook-instagram-ce7851ddda8ff426",
@@ -145,10 +152,17 @@
       ]
     },
     "TSLA": {
-      "score": -0.021,
+      "score": -0.122,
       "articles": 3,
       "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "CalPERS Votes Against Elon Musk's Compensation Package",
+          "url": "https://www.marketscreener.com/news/tesla-shareholder-california-public-employees-retirement-system-votes-against-musk-s-pay-package-ce7851ddde8af327",
+          "time": "2026-12-03T21:31:45Z",
+          "sentiment": -0.2,
+          "reason": "Pension fund opposes Musk pay package; shareholder votes are non-binding"
+        },
         {
           "headline": "Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year",
           "url": "https://www.finanzen.net/nachricht/aktien/deutscher-automarkt-waechst-im-november-um-4-4-prozent-16099994",
@@ -162,13 +176,6 @@
           "time": "2026-12-03T11:32:09Z",
           "sentiment": -0.35,
           "reason": "Reported cancellation of in-house FSD chip undermines autonomy roadmap"
-        },
-        {
-          "headline": "Tesla to Expand Cybercab Robotaxi Service to Miami",
-          "url": "https://www.morningstar.com/news/marketwatch/20261202161/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami",
-          "time": "2026-12-02T22:31:28Z",
-          "sentiment": 0.3,
-          "reason": "Robotaxi expansion to Miami is a modest, somewhat anticipated growth signal"
         }
       ]
     },
