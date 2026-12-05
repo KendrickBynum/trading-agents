@@ -1,23 +1,23 @@
 {
-  "last_run": "2026-12-04T21:28:41.599776+00:00",
+  "last_run": "2026-12-05T02:56:44.821930+00:00",
   "paper": true,
   "market_open": false,
   "next_open": "2026-12-07T09:30:00-05:00",
-  "equity": 98253.57,
+  "equity": 98206.69,
   "cash": 83559.63,
-  "day_pnl": -391.47,
-  "day_pnl_pct": -0.00397,
+  "day_pnl": -438.35,
+  "day_pnl_pct": -0.00444,
   "starting_equity": 100000.0,
-  "total_pnl": -1746.43,
-  "total_pnl_pct": -0.01746,
+  "total_pnl": -1793.31,
+  "total_pnl_pct": -0.01793,
   "halts": [
     "Market closed"
   ],
   "alerts": [],
   "last_actions": [],
-  "market_risk": 0.07,
-  "signals_at": "2026-12-04T21:28:37.534370+00:00",
-  "analysis_at": "2026-12-04T21:28:37.951799+00:00",
+  "market_risk": 0.067,
+  "signals_at": "2026-12-05T02:56:37.965499+00:00",
+  "analysis_at": "2026-12-05T02:56:42.600014+00:00",
   "buy_threshold": 0.409,
   "exit_threshold": -0.323,
   "trailing_stop_atr": 3.0,
@@ -29,11 +29,11 @@
   "books": {
     "stock": {
       "capital": 65000.0,
-      "value": 11068.94,
+      "value": 11022.06,
       "realized": -1764.91,
-      "unrealized": -167.45,
-      "pnl": -1932.36,
-      "pnl_pct": -0.02973,
+      "unrealized": -214.33,
+      "pnl": -1979.24,
+      "pnl_pct": -0.03045,
       "open": 2,
       "closed_trades": 9,
       "win_rate": 0.111,
@@ -141,10 +141,10 @@
       "book": "stock",
       "qty": 21.0,
       "avg_entry": 350.673333,
-      "price": 345.61,
-      "value": 7257.81,
-      "pl": -106.329993,
-      "pl_pct": -0.01444,
+      "price": 344.86,
+      "value": 7242.06,
+      "pl": -122.079993,
+      "pl_pct": -0.01658,
       "opened": "2026-12-01T20:35:27.854936+00:00",
       "stop_price": 329.8631715,
       "high_water": 352.305,
@@ -156,10 +156,10 @@
       "book": "stock",
       "qty": 15.0,
       "avg_entry": 258.15,
-      "price": 254.0751,
-      "value": 3811.1265,
-      "pl": -61.1235,
-      "pl_pct": -0.01579,
+      "price": 251.9997,
+      "value": 3779.9955,
+      "pl": -92.2545,
+      "pl_pct": -0.02382,
       "opened": "2026-12-03T15:35:24.350645+00:00",
       "stop_price": 229.6404,
       "high_water": 260.955,
@@ -184,7 +184,7 @@
       "option_type": "call",
       "strike": 255.0,
       "expiry": "2027-01-15",
-      "dte": 42
+      "dte": 41
     },
     {
       "symbol": "JPM261218P00325000",
@@ -204,7 +204,7 @@
       "option_type": "put",
       "strike": 325.0,
       "expiry": "2026-12-18",
-      "dte": 14
+      "dte": 13
     },
     {
       "symbol": "XOM270115P00165000",
@@ -224,7 +224,7 @@
       "option_type": "put",
       "strike": 165.0,
       "expiry": "2027-01-15",
-      "dte": 42
+      "dte": 41
     }
   ]
 }
