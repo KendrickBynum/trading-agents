@@ -855,5 +855,25 @@
     "notional": 975.0,
     "reason": "CALL AAPL $350 exp 2026-12-31 (24d, delta +0.55) on score +0.42; max loss $995",
     "underlying": "AAPL"
+  },
+  {
+    "time": "2026-12-07T16:35:26.368652+00:00",
+    "symbol": "TSLA",
+    "side": "buy",
+    "reason": "score +0.42 (4/5 agree: levels +0.96, news +0.66, flow +0.54, trend +0.33); 15.0% trailing stop",
+    "score": 0.422,
+    "factors": {
+      "trend": 0.326,
+      "levels": 0.957,
+      "flow": 0.54,
+      "pattern": -0.329,
+      "news": 0.66
+    },
+    "news_score": 0.33,
+    "notional": 2944.24,
+    "trailing_stop": "15.0%",
+    "status": "submitted",
+    "order_id": "6f2b7f31-cd08-4ece-bab3-2ee248632351",
+    "book": "stock"
   }
 ]
