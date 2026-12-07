@@ -1,29 +1,8 @@
 {
-  "time": "2026-12-07T16:35:26.368652+00:00",
+  "time": "2026-12-07T17:35:24.273907+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [
-    {
-      "time": "2026-12-07T16:35:26.368652+00:00",
-      "symbol": "TSLA",
-      "side": "buy",
-      "reason": "score +0.42 (4/5 agree: levels +0.96, news +0.66, flow +0.54, trend +0.33); 15.0% trailing stop",
-      "score": 0.422,
-      "factors": {
-        "trend": 0.326,
-        "levels": 0.957,
-        "flow": 0.54,
-        "pattern": -0.329,
-        "news": 0.66
-      },
-      "news_score": 0.33,
-      "notional": 2944.24,
-      "trailing_stop": "15.0%",
-      "status": "submitted",
-      "order_id": "6f2b7f31-cd08-4ece-bab3-2ee248632351",
-      "book": "stock"
-    }
-  ],
+  "last_actions": [],
   "buy_threshold": 0.409,
   "exit_threshold": -0.323,
   "trailing_stop_atr": 3.0,
