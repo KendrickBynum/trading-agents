@@ -1,336 +1,251 @@
 [
   {
-    "id": "136681692",
-    "created_at": "2026-12-04T03:01:33Z",
-    "headline": "Meta CTO Discusses Hardware Strategy and AI Integration",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Possible revival of shelved hardware projects tied to new AI assistant"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136836367",
-    "created_at": "2026-12-04T14:32:14Z",
-    "headline": "New Street Research Adjusts Micron Technology Price Target",
-    "url": "https://www.marketscreener.com/news/new-street-research-adjusts-micron-technology-pt-to-1-360-from-1-350-ce7851d2dd8afe2c",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Small price target raise; routine analyst update."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136835448",
-    "created_at": "2026-12-04T14:31:28Z",
-    "headline": "Tesla UK Car Registrations Increase 37.5% in November 2026",
-    "url": "https://www.moomoo.com/news/post/1006700028/tesla-s-uk-car-registrations-surge-37-5-while-ford",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.15,
-        "confidence": 0.3,
-        "reason": "UK registrations up 37.5%, but UK is a small market."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136811735",
-    "created_at": "2026-12-04T14:02:26Z",
-    "headline": "Deutsche Bank Research Adjusts ASML Price Target",
-    "url": "https://www.marketscreener.com/news/deutsche-bank-research-cuts-asml-pt-keeps-buy-rating-ce7851d2dd89f42c",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": -0.2,
-        "confidence": 0.3,
-        "reason": "Price target cut, though Buy rating maintained."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136778845",
-    "created_at": "2026-12-04T13:01:27Z",
-    "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/analyse-jp-morgan-chase-co-bewertet-roche-aktie-mit-neutral-in-neuer-analyse-1036820731",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "136765842",
-    "created_at": "2026-12-04T12:31:27Z",
-    "headline": "Amazon UK Country Manager John Boumphrey to Step Down",
-    "url": "https://www.retailtechinnovationhub.com/home/2026/12/4/amazon-uk-head-honcho-john-boumphrey-to-step-down-and-leave-online-giant-in-january",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "136765841",
-    "created_at": "2026-12-04T12:31:27Z",
-    "headline": "Amazon Signs 120-Launch Contract with Blue Origin",
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.2,
-        "confidence": 0.4,
-        "reason": "120-launch Blue Origin deal expands satellite deployment capacity."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136765838",
-    "created_at": "2026-12-04T12:31:16Z",
-    "headline": "Elon Musk Targets Global Autonomous Driving Availability by 2027",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gibt-nach-musk-stellt-weltweites-autonomes-fahren-bis-ende-2027-in-aussicht-1036823760",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.1,
-        "confidence": 0.3,
-        "reason": "Global FSD target by 2027; Musk timelines often slip."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136747087",
-    "created_at": "2026-12-04T11:32:24Z",
-    "headline": "Amazon Removes AI Chatbot Toys Over Child Safety Concerns",
-    "url": "https://www.varindia.com/news/amazon-removes-ai-chatbot-toys-over-child-safety-concerns",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Removal of AI toys over child safety; minor reputational issue."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136747081",
-    "created_at": "2026-12-04T11:32:14Z",
-    "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-jpmorgan-chase-to-367-from-377-ce7851d2db8ef023",
+    "id": "138290451",
+    "created_at": "2026-12-07T14:31:46Z",
+    "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
+    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/",
     "source": "fiscal.ai",
     "market_risk": 0.1,
     "impacts": [
       {
         "ticker": "JPM",
-        "sentiment": -0.15,
-        "confidence": 0.3,
-        "reason": "Morgan Stanley cuts price target from $377 to $367."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136746756",
-    "created_at": "2026-12-04T11:31:23Z",
-    "headline": "Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target",
-    "url": "https://www.moomoo.com/hant/news/post/1006686075",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Barclays reaffirms Overweight with $880 target."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "136746755",
-    "created_at": "2026-12-04T11:31:20Z",
-    "headline": "Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out",
-    "url": "https://www.moomoo.com/hant/news/post/1006693823/tesla-updates-driver-assistance-options-on-china-website-signaling-imminent",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.3,
+        "sentiment": -0.3,
         "confidence": 0.4,
-        "reason": "Signals imminent FSD rollout preparations in China."
+        "reason": "Regulatory scrutiny over AI agent liability clauses could bring legal and reputational costs"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "136746754",
-    "created_at": "2026-12-04T11:31:19Z",
-    "headline": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
-    "url": "https://www.moomoo.com/news/post/1006691289/nvidia-ceo-huang-may-be-referred-to-department-of-justice",
+    "id": "138241529",
+    "created_at": "2026-12-07T13:01:34Z",
+    "headline": "Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE",
+    "url": "https://www.newswirenz.co.nz/media-releases.html?id=1063484&headline=space42-and-amazon-leo-establish-low-earth-orbit-broadband-services-in-the-uae",
     "source": "fiscal.ai",
-    "market_risk": 0.1,
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Modest UAE broadband partnership; services not until 2027, limited near-term impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138241528",
+    "created_at": "2026-12-07T13:01:34Z",
+    "headline": "Amazon Participates in Blue Origin's $10 Billion Series A Funding Round",
+    "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor strategic investment in Blue Origin; small direct effect on Amazon"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138231585",
+    "created_at": "2026-12-07T12:31:38Z",
+    "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
+    "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.2,
+        "confidence": 0.35,
+        "reason": "New AI infrastructure and governance tools may support AWS demand"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138231582",
+    "created_at": "2026-12-07T12:31:32Z",
+    "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
+    "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
     "impacts": [
       {
         "ticker": "NVDA",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Warren seeks DOJ referral of Huang over alleged false testimony."
+        "sentiment": -0.1,
+        "confidence": 0.25,
+        "reason": "Congressional testimony could raise regulatory headline risk, outcome uncertain"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "136918808",
-    "created_at": "2026-12-04T16:01:38Z",
-    "headline": "ExxonMobil Joins EcoDesignBlade Project for Sustainable Wind Turbine Blades",
-    "url": "https://news.europawire.eu/rwe-and-nordex-launch-four-year-trial-to-make-wind-turbine-blades-recyclable-at-industrial-scale/2026/12/04/16/30/06/191780/",
+    "id": "138231581",
+    "created_at": "2026-12-07T12:31:30Z",
+    "headline": "JPMorgan Chase Discloses Increased Voting Rights in Evotec SE",
+    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036828103",
     "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "XOM",
-        "sentiment": 0.03,
-        "confidence": 0.1,
-        "reason": "Routine sustainability project participation; minimal expected price impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "137045553",
-    "created_at": "2026-12-04T18:02:18Z",
-    "headline": "Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML",
-    "url": "https://www.marketscreener.com/news/asml-s-china-business-in-focus-as-netherlands-rejects-washington-s-latest-export-curb-concessions-ce7851d2dc8afe27",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Rejected concessions suggest China export restrictions on ASML stay tight or tighten"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "137113267",
-    "created_at": "2026-12-04T19:02:33Z",
-    "headline": "Tesla Rolls Out Assisted Driving Features in China",
-    "url": "https://www.marketscreener.com/news/tesla-to-roll-out-assisted-driving-features-for-eligible-models-in-china-ce7851d2da8cf32d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.3,
-        "confidence": 0.45,
-        "reason": "China rollout of assisted driving expands Tesla's software revenue opportunity"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "137113266",
-    "created_at": "2026-12-04T19:02:33Z",
-    "headline": "France to Support Approval of Tesla Assisted Driving in EU",
-    "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/france-says-will-back-teslas-assisted-driving-tech-for-eu/2483840",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.4,
-        "confidence": 0.5,
-        "reason": "French support improves odds of EU approval for Tesla assisted driving"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "137111997",
-    "created_at": "2026-12-04T19:01:31Z",
-    "headline": "Videowise Partners with Meta for Live Shopping Ads",
-    "url": "https://www.einpresswire.com/article/960294503/videowise-partners-with-meta-to-help-brands-run-live-shopping-streams-as-ads",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Minor third-party ad partnership; negligible impact on Meta"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "137111993",
-    "created_at": "2026-12-04T19:01:27Z",
-    "headline": "JPMorgan Chase Files Voting Rights Notification for LANXESS AG",
-    "url": "https://www.eqs-news.com/news/voting-rights/jpmorgan-chase-co-wilmington-delaware-united-states-of-america-usa/4051eaaf-111f-4d9a-b5c2-283726a5d313_en",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
+    "market_risk": 0.0,
     "impacts": [],
     "scorer": "claude"
   },
   {
-    "id": "137186791",
-    "created_at": "2026-12-04T20:01:30Z",
-    "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
-    "url": "https://www.finanzen.at/nachrichten/aktien/apple-iphone-18-18e-rumored-to-share-a20-chipset-and-9gb-ram-1036826056",
+    "id": "138218530",
+    "created_at": "2026-12-07T11:32:54Z",
+    "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
+    "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.3,
+        "confidence": 0.4,
+        "reason": "Jefferies raises price target to $435 from $375, a bullish analyst signal"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138218517",
+    "created_at": "2026-12-07T11:32:05Z",
+    "headline": "Meta to Launch Anti-Grooming Measures on Facebook and Instagram in the UK",
+    "url": "https://www.marketscreener.com/news/meta-to-launch-anti-grooming-measures-on-facebook-instagram-in-uk-ce7851d3db88f224",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.0,
+        "confidence": 0.1,
+        "reason": "Routine child-safety measures in UK; little expected price effect"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138218313",
+    "created_at": "2026-12-07T11:31:53Z",
+    "headline": "Apple Explores Potential App Store for AI Agents",
+    "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
         "ticker": "AAPL",
-        "sentiment": -0.4,
-        "confidence": 0.5,
-        "reason": "Reported iPhone 18 production delay and rising costs may pressure near-term sentiment and margins"
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Reported internal talks on AI agent App Store; speculative and early-stage"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "137509455",
-    "created_at": "2026-12-05T00:01:35Z",
-    "headline": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
-    "url": "https://www.moomoo.com/news/post/1006736864/market-chatter-jpmorgan-in-talks-to-sell-barclays-paris-office",
+    "id": "138218306",
+    "created_at": "2026-12-07T11:31:35Z",
+    "headline": "JPMorgan Chase Withdraws Major Holdings Notification for Bodycote Plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70319815-bodycote-plc-holding-s-in-company-disregard-008.htm",
     "source": "fiscal.ai",
-    "market_risk": 0.02,
+    "market_risk": 0.0,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "138218305",
+    "created_at": "2026-12-07T11:31:35Z",
+    "headline": "JPMorgan Chase Strategic Investment Group Participates in Blue Origin Funding Round",
+    "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "138218299",
+    "created_at": "2026-12-07T11:31:24Z",
+    "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+    "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": -0.6,
+        "confidence": 0.6,
+        "reason": "Bernstein downgrade and steep price target cut from $1300 to $760"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138218298",
+    "created_at": "2026-12-07T11:31:23Z",
+    "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
+    "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": -0.2,
+        "confidence": 0.3,
+        "reason": "Exchange Server vulnerability advisory; patching is routine but may spark brief concern"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138167781",
+    "created_at": "2026-12-07T02:01:36Z",
+    "headline": "Bank of America Reaffirms Buy Rating on Amazon",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "Analyst buy reiteration citing AI strength; largely expected, modest effect"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138167777",
+    "created_at": "2026-12-07T02:01:26Z",
+    "headline": "JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity",
+    "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
     "impacts": [
       {
         "ticker": "JPM",
-        "sentiment": 0.02,
-        "confidence": 0.1,
-        "reason": "Routine real estate sale talks; immaterial to JPMorgan's valuation"
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Dimon commentary on cybersecurity costs; opinion with little direct price impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138167774",
+    "created_at": "2026-12-07T02:01:23Z",
+    "headline": "Tesla Expands Robotaxi Service Area in Austin",
+    "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.4,
+        "confidence": 0.4,
+        "reason": "56% robotaxi coverage expansion is a positive operational milestone"
       }
     ],
     "scorer": "claude"

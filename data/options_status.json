@@ -1,10 +1,29 @@
 {
-  "time": "2026-12-05T02:56:44.574117+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-07T14:35:40.410163+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AAPL261231C00350000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 9.95,
+      "underlying": "AAPL",
+      "notional": 995.0,
+      "score": 0.421,
+      "factors": {
+        "trend": 0.488,
+        "levels": 0.806,
+        "flow": 0.05,
+        "pattern": 0.344
+      },
+      "reason": "CALL AAPL $350 exp 2026-12-31 (24d, delta +0.55) on score +0.42; max loss $995",
+      "status": "order placed",
+      "order_id": "14d83e17-46c5-480f-9c55-af18daf5b640",
+      "book": "options",
+      "time": "2026-12-07T14:35:40.410163+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 11,

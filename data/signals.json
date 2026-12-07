@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:56:37.965499+00:00",
-  "market_risk": 0.067,
+  "generated_at": "2026-12-07T14:35:26.353856+00:00",
+  "market_risk": 0.043,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,50 +15,57 @@
       "headlines": []
     },
     "AAPL": {
-      "score": -0.4,
+      "score": 0.15,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
-          "url": "https://www.finanzen.at/nachrichten/aktien/apple-iphone-18-18e-rumored-to-share-a20-chipset-and-9gb-ram-1036826056",
-          "time": "2026-12-04T20:01:30Z",
-          "sentiment": -0.4,
-          "reason": "Reported iPhone 18 production delay and rising costs may pressure near-term sentiment and margins"
+          "headline": "Apple Explores Potential App Store for AI Agents",
+          "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27",
+          "time": "2026-12-07T11:31:53Z",
+          "sentiment": 0.15,
+          "reason": "Reported internal talks on AI agent App Store; speculative and early-stage"
         }
       ]
     },
     "MSFT": {
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
+          "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft",
+          "time": "2026-12-07T11:31:23Z",
+          "sentiment": -0.2,
+          "reason": "Exchange Server vulnerability advisory; patching is routine but may spark brief concern"
+        }
+      ]
+    },
+    "NVDA": {
       "score": 0.0,
       "articles": 0,
       "ai_articles": 0,
       "headlines": []
     },
-    "NVDA": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
-          "url": "https://www.moomoo.com/news/post/1006691289/nvidia-ceo-huang-may-be-referred-to-department-of-justice",
-          "time": "2026-12-04T11:31:19Z",
-          "sentiment": -0.3,
-          "reason": "Warren seeks DOJ referral of Huang over alleged false testimony."
-        }
-      ]
-    },
     "AMZN": {
       "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "Amazon Signs 120-Launch Contract with Blue Origin",
-          "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company",
-          "time": "2026-12-04T12:31:27Z",
+          "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
+          "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index",
+          "time": "2026-12-07T12:31:38Z",
           "sentiment": 0.2,
-          "reason": "120-launch Blue Origin deal expands satellite deployment capacity."
+          "reason": "New AI infrastructure and governance tools may support AWS demand"
+        },
+        {
+          "headline": "Bank of America Reaffirms Buy Rating on Amazon",
+          "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
+          "time": "2026-12-07T02:01:36Z",
+          "sentiment": 0.2,
+          "reason": "Analyst buy reiteration citing AI strength; largely expected, modest effect"
         }
       ]
     },
@@ -69,37 +76,22 @@
       "headlines": []
     },
     "META": {
-      "score": 0.2,
-      "articles": 2,
-      "ai_articles": 2,
-      "headlines": [
-        {
-          "headline": "Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target",
-          "url": "https://www.moomoo.com/hant/news/post/1006686075",
-          "time": "2026-12-04T11:31:23Z",
-          "sentiment": 0.2,
-          "reason": "Barclays reaffirms Overweight with $880 target."
-        },
-        {
-          "headline": "Meta CTO Discusses Hardware Strategy and AI Integration",
-          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/",
-          "time": "2026-12-04T03:01:33Z",
-          "sentiment": 0.2,
-          "reason": "Possible revival of shelved hardware projects tied to new AI assistant"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "JPM": {
-      "score": -0.15,
+      "score": -0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
-          "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-jpmorgan-chase-to-367-from-377-ce7851d2db8ef023",
-          "time": "2026-12-04T11:32:14Z",
-          "sentiment": -0.15,
-          "reason": "Morgan Stanley cuts price target from $377 to $367."
+          "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/",
+          "time": "2026-12-07T14:31:46Z",
+          "sentiment": -0.3,
+          "reason": "Regulatory scrutiny over AI agent liability clauses could bring legal and reputational costs"
         }
       ]
     },
@@ -110,16 +102,16 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.2,
+      "score": -0.6,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "New Street Research Adjusts Micron Technology Price Target",
-          "url": "https://www.marketscreener.com/news/new-street-research-adjusts-micron-technology-pt-to-1-360-from-1-350-ce7851d2dd8afe2c",
-          "time": "2026-12-04T14:32:14Z",
-          "sentiment": 0.2,
-          "reason": "Small price target raise; routine analyst update."
+          "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+          "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip",
+          "time": "2026-12-07T11:31:24Z",
+          "sentiment": -0.6,
+          "reason": "Bernstein downgrade and steep price target cut from $1300 to $760"
         }
       ]
     },
@@ -130,60 +122,31 @@
       "headlines": []
     },
     "TSLA": {
-      "score": 0.314,
-      "articles": 4,
-      "ai_articles": 4,
-      "headlines": [
-        {
-          "headline": "Tesla Rolls Out Assisted Driving Features in China",
-          "url": "https://www.marketscreener.com/news/tesla-to-roll-out-assisted-driving-features-for-eligible-models-in-china-ce7851d2da8cf32d",
-          "time": "2026-12-04T19:02:33Z",
-          "sentiment": 0.3,
-          "reason": "China rollout of assisted driving expands Tesla's software revenue opportunity"
-        },
-        {
-          "headline": "France to Support Approval of Tesla Assisted Driving in EU",
-          "url": "https://www.manilatimes.net/2026/12/04/world/americas-emea/france-says-will-back-teslas-assisted-driving-tech-for-eu/2483840",
-          "time": "2026-12-04T19:02:33Z",
-          "sentiment": 0.4,
-          "reason": "French support improves odds of EU approval for Tesla assisted driving"
-        },
-        {
-          "headline": "Tesla UK Car Registrations Increase 37.5% in November 2026",
-          "url": "https://www.moomoo.com/news/post/1006700028/tesla-s-uk-car-registrations-surge-37-5-while-ford",
-          "time": "2026-12-04T14:31:28Z",
-          "sentiment": 0.15,
-          "reason": "UK registrations up 37.5%, but UK is a small market."
-        },
-        {
-          "headline": "Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out",
-          "url": "https://www.moomoo.com/hant/news/post/1006693823/tesla-updates-driver-assistance-options-on-china-website-signaling-imminent",
-          "time": "2026-12-04T11:31:20Z",
-          "sentiment": 0.3,
-          "reason": "Signals imminent FSD rollout preparations in China."
-        }
-      ]
-    },
-    "ASML": {
-      "score": -0.265,
+      "score": 0.33,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
         {
-          "headline": "Netherlands Rejects Washington's Latest Export-Curb Concessions Regarding ASML",
-          "url": "https://www.marketscreener.com/news/asml-s-china-business-in-focus-as-netherlands-rejects-washington-s-latest-export-curb-concessions-ce7851d2dc8afe27",
-          "time": "2026-12-04T18:02:18Z",
-          "sentiment": -0.3,
-          "reason": "Rejected concessions suggest China export restrictions on ASML stay tight or tighten"
+          "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
+          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026",
+          "time": "2026-12-07T11:32:54Z",
+          "sentiment": 0.3,
+          "reason": "Jefferies raises price target to $435 from $375, a bullish analyst signal"
         },
         {
-          "headline": "Deutsche Bank Research Adjusts ASML Price Target",
-          "url": "https://www.marketscreener.com/news/deutsche-bank-research-cuts-asml-pt-keeps-buy-rating-ce7851d2dd89f42c",
-          "time": "2026-12-04T14:02:26Z",
-          "sentiment": -0.2,
-          "reason": "Price target cut, though Buy rating maintained."
+          "headline": "Tesla Expands Robotaxi Service Area in Austin",
+          "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+          "time": "2026-12-07T02:01:23Z",
+          "sentiment": 0.4,
+          "reason": "56% robotaxi coverage expansion is a positive operational milestone"
         }
       ]
+    },
+    "ASML": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "AMD": {
       "score": 0.0,
