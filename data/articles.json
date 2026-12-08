@@ -1,32 +1,5 @@
 [
   {
-    "id": "138368424",
-    "created_at": "2026-12-07T16:02:19Z",
-    "headline": "New Street Research Adjusts Price Target on Lam Research",
-    "url": "https://www.marketscreener.com/news/new-street-research-adjusts-price-target-on-lam-research-to-270-from-255-ce7851d3dd8dfe25",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "LRCX",
-        "sentiment": 0.3,
-        "confidence": 0.4,
-        "reason": "Analyst raised price target $255 to $270; modest bullish signal"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138367525",
-    "created_at": "2026-12-07T16:01:27Z",
-    "headline": "J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261207ny13589/jp-morgan-releases-2027-alternative-investments-outlook-highlighting-selectivity-and-expertise-as-private-and-public-markets-converge",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "138549191",
     "created_at": "2026-12-07T19:02:09Z",
     "headline": "JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
@@ -507,6 +480,74 @@
         "sentiment": -0.2,
         "confidence": 0.4,
         "reason": "EU gatekeeper status adds Azure compliance burden and regulatory scrutiny"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139270875",
+    "created_at": "2026-12-08T16:32:39Z",
+    "headline": "Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions",
+    "url": "https://www.marketscreener.com/news/dutch-trade-minister-heads-to-us-to-oppose-bill-further-tightening-asml-export-to-china-ce7850dada81f427",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "ASML",
+        "sentiment": -0.2,
+        "confidence": 0.4,
+        "reason": "Proposed US export restrictions to China could hurt ASML sales; lobbying outcome uncertain"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139231124",
+    "created_at": "2026-12-08T16:01:52Z",
+    "headline": "Reco Announces Integration with NVIDIA OpenShell",
+    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417345/0/en/reco-builds-agent-runtime-security-integration-for-nvidia-openshell.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor third-party security integration; negligible direct financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139231118",
+    "created_at": "2026-12-08T16:01:49Z",
+    "headline": "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
+    "url": "https://af.net/zh/realtime/microsoft-urges-congress-to-pass-5-point-ai-safety-law-by-mid-2027/",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.0,
+        "confidence": 0.2,
+        "reason": "Policy white paper advocacy; routine with no clear near-term financial effect"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139231113",
+    "created_at": "2026-12-08T16:01:37Z",
+    "headline": "Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects",
+    "url": "https://bigstocks.com/release/58182",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Transparency pledge on data centers; minimal near-term price relevance"
       }
     ],
     "scorer": "claude"

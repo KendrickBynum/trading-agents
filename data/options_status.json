@@ -1,31 +1,32 @@
 {
-  "time": "2026-12-08T15:35:33.889166+00:00",
+  "time": "2026-12-08T16:35:43.155493+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-08T15:35:34.795202749Z",
+      "book": "options",
       "symbol": "JPM261218P00325000",
       "side": "sell",
-      "reason": "take profit (+57%)",
-      "qty": 1,
-      "underlying": "JPM",
-      "notional": 1425.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "3dc34fb3-6e89-4a85-95d0-2b97d55b52cd",
-      "limit": 14.25,
-      "book": "options",
-      "time": "2026-12-08T15:35:33.889166+00:00"
+      "qty": 1.0,
+      "price": 14.25,
+      "notional": 1425.0,
+      "reason": "take profit (+57%)",
+      "underlying": "JPM",
+      "realized_pl": 520.0
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 11,
+    "closed_trades": 12,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
-        "n": 7,
-        "win_rate": 0.571,
-        "total": 1218.0
+        "n": 8,
+        "win_rate": 0.625,
+        "total": 1738.0
       },
       "call": {
         "n": 4,
