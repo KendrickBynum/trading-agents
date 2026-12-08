@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:09:33.299499+00:00",
-  "market_risk": 0.041,
+  "generated_at": "2026-12-08T14:35:23.813349+00:00",
+  "market_risk": 0.043,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,9 +15,9 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.188,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
@@ -25,13 +25,6 @@
           "time": "2026-12-07T21:32:33Z",
           "sentiment": 0.2,
           "reason": "Analyst price target raise is mildly bullish but often priced in."
-        },
-        {
-          "headline": "Apple Explores Potential App Store for AI Agents",
-          "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27",
-          "time": "2026-12-07T11:31:53Z",
-          "sentiment": 0.15,
-          "reason": "Reported internal talks on AI agent App Store; speculative and early-stage"
         }
       ]
     },
@@ -41,11 +34,11 @@
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
-          "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft",
-          "time": "2026-12-07T11:31:23Z",
+          "headline": "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
+          "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
+          "time": "2026-12-08T11:31:28Z",
           "sentiment": -0.2,
-          "reason": "Exchange Server vulnerability advisory; patching is routine but may spark brief concern"
+          "reason": "EU gatekeeper status adds Azure compliance burden and regulatory scrutiny"
         }
       ]
     },
@@ -64,16 +57,16 @@
       ]
     },
     "AMZN": {
-      "score": 0.2,
+      "score": -0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
-          "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index",
-          "time": "2026-12-07T12:31:38Z",
-          "sentiment": 0.2,
-          "reason": "New AI infrastructure and governance tools may support AWS demand"
+          "headline": "EU Designates Amazon Cloud Services as Gatekeeper Under Digital Markets Act",
+          "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
+          "time": "2026-12-08T11:31:49Z",
+          "sentiment": -0.2,
+          "reason": "EU gatekeeper status adds AWS compliance burden and regulatory scrutiny"
         }
       ]
     },
@@ -90,9 +83,9 @@
       "headlines": []
     },
     "JPM": {
-      "score": -0.002,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
@@ -100,13 +93,6 @@
           "time": "2026-12-07T19:02:09Z",
           "sentiment": 0.2,
           "reason": "Exploring AI agent card-payment integrations could expand payment revenue, though it is early-stage"
-        },
-        {
-          "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
-          "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/",
-          "time": "2026-12-07T14:31:46Z",
-          "sentiment": -0.3,
-          "reason": "Regulatory scrutiny over AI agent liability clauses could bring legal and reputational costs"
         }
       ]
     },
@@ -117,16 +103,16 @@
       "headlines": []
     },
     "MU": {
-      "score": -0.6,
+      "score": 0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
-          "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip",
-          "time": "2026-12-07T11:31:24Z",
-          "sentiment": -0.6,
-          "reason": "Bernstein downgrade and steep price target cut from $1300 to $760"
+          "headline": "Micron Exits 'Crucial' Consumer Business",
+          "url": "https://www.varindia.com/news/Micron-exits-%E2%80%98Crucial%E2%80%99-consumer-business-as-AI-memory-demand-grows",
+          "time": "2026-12-08T12:31:59Z",
+          "sentiment": 0.3,
+          "reason": "Exiting consumer business to prioritize higher-margin AI memory demand"
         }
       ]
     },
@@ -145,16 +131,23 @@
       ]
     },
     "TSLA": {
-      "score": 0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.052,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
-          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026",
-          "time": "2026-12-07T11:32:54Z",
-          "sentiment": 0.3,
-          "reason": "Jefferies raises price target to $435 from $375, a bullish analyst signal"
+          "headline": "Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China",
+          "url": "https://www.barchart.com/story/news/9184350/half-a-green-light-for-tesla-in-china-is-still-an-important-milestone",
+          "time": "2026-12-08T14:31:42Z",
+          "sentiment": 0.4,
+          "reason": "Partial China ADAS approval opens a key market for Tesla's features"
+        },
+        {
+          "headline": "BNP Paribas Downgrades Tesla to Underperform",
+          "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-tesla-to-underperform-from-neutral-price-target-is-268-ce7850dad888f421",
+          "time": "2026-12-08T12:31:51Z",
+          "sentiment": -0.5,
+          "reason": "BNP downgrade to Underperform with $268 target signals downside"
         }
       ]
     },
@@ -165,10 +158,18 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "AMD Expands into Physical AI with Robotec Deal",
+          "url": "https://www.sakustocks.com/stocks/amd",
+          "time": "2026-12-08T12:31:37Z",
+          "sentiment": 0.2,
+          "reason": "Strategic physical AI partnership with Robotec; incremental growth option"
+        }
+      ]
     }
   },
   "scorer": "claude",
