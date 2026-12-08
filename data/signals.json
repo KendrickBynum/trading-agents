@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T20:35:22.261235+00:00",
-  "market_risk": 0.044,
+  "generated_at": "2026-12-08T02:58:09.268478+00:00",
+  "market_risk": 0.042,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,10 +15,17 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.15,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.188,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
+          "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-apple-to-373-from-350-ce7851d3da8af027",
+          "time": "2026-12-07T21:32:33Z",
+          "sentiment": 0.2,
+          "reason": "Analyst price target raise is mildly bullish but often priced in."
+        },
         {
           "headline": "Apple Explores Potential App Store for AI Agents",
           "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27",
@@ -43,15 +50,23 @@
       ]
     },
     "NVDA": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.6,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html",
+          "time": "2026-12-07T21:31:23Z",
+          "sentiment": -0.6,
+          "reason": "Late filing with material weaknesses signals accounting and control problems."
+        }
+      ]
     },
     "AMZN": {
       "score": 0.2,
-      "articles": 2,
-      "ai_articles": 2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
@@ -59,13 +74,6 @@
           "time": "2026-12-07T12:31:38Z",
           "sentiment": 0.2,
           "reason": "New AI infrastructure and governance tools may support AWS demand"
-        },
-        {
-          "headline": "Bank of America Reaffirms Buy Rating on Amazon",
-          "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
-          "time": "2026-12-07T02:01:36Z",
-          "sentiment": 0.2,
-          "reason": "Analyst buy reiteration citing AI strength; largely expected, modest effect"
         }
       ]
     },
@@ -137,9 +145,9 @@
       ]
     },
     "TSLA": {
-      "score": 0.33,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.3,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
@@ -147,13 +155,6 @@
           "time": "2026-12-07T11:32:54Z",
           "sentiment": 0.3,
           "reason": "Jefferies raises price target to $435 from $375, a bullish analyst signal"
-        },
-        {
-          "headline": "Tesla Expands Robotaxi Service Area in Austin",
-          "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
-          "time": "2026-12-07T02:01:23Z",
-          "sentiment": 0.4,
-          "reason": "56% robotaxi coverage expansion is a positive operational milestone"
         }
       ]
     },

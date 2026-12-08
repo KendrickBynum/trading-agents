@@ -200,57 +200,6 @@
     "scorer": "claude"
   },
   {
-    "id": "138167781",
-    "created_at": "2026-12-07T02:01:36Z",
-    "headline": "Bank of America Reaffirms Buy Rating on Amazon",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Analyst buy reiteration citing AI strength; largely expected, modest effect"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138167777",
-    "created_at": "2026-12-07T02:01:26Z",
-    "headline": "JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity",
-    "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Dimon commentary on cybersecurity costs; opinion with little direct price impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138167774",
-    "created_at": "2026-12-07T02:01:23Z",
-    "headline": "Tesla Expands Robotaxi Service Area in Austin",
-    "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.4,
-        "confidence": 0.4,
-        "reason": "56% robotaxi coverage expansion is a positive operational milestone"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "138368424",
     "created_at": "2026-12-07T16:02:19Z",
     "headline": "New Street Research Adjusts Price Target on Lam Research",
@@ -351,6 +300,74 @@
         "sentiment": 0.1,
         "confidence": 0.2,
         "reason": "Regional expansion of AI agent is incremental, likely already expected"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138931810",
+    "created_at": "2026-12-08T01:03:03Z",
+    "headline": "Meta Integrates Muse AI with ALL Accor Booking Platform",
+    "url": "https://www.moomoo.com/stock/META-US?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fdadacai-101774928%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.05,
+        "confidence": 0.2,
+        "reason": "Minor AI travel-booking integration; unlikely to move the stock."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138803878",
+    "created_at": "2026-12-07T22:31:38Z",
+    "headline": "JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/jpmorganchase-elects-former-speaker-paul-ryan-to-its-board-1036830574",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.0,
+        "confidence": 0.1,
+        "reason": "Routine board appointment with no financial implications."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138729546",
+    "created_at": "2026-12-07T21:32:33Z",
+    "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-apple-to-373-from-350-ce7851d3da8af027",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": 0.2,
+        "confidence": 0.4,
+        "reason": "Analyst price target raise is mildly bullish but often priced in."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "138728270",
+    "created_at": "2026-12-07T21:31:23Z",
+    "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.6,
+        "confidence": 0.7,
+        "reason": "Late filing with material weaknesses signals accounting and control problems."
       }
     ],
     "scorer": "claude"
