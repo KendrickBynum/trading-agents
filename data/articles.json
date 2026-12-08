@@ -1,66 +1,5 @@
 [
   {
-    "id": "138549191",
-    "created_at": "2026-12-07T19:02:09Z",
-    "headline": "JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
-    "url": "https://www.marketscreener.com/news/jpmorgan-in-talks-with-ai-firms-on-direct-card-payment-integrations-ce7851d3dc8ff722",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": 0.2,
-        "confidence": 0.4,
-        "reason": "Exploring AI agent card-payment integrations could expand payment revenue, though it is early-stage"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138548027",
-    "created_at": "2026-12-07T19:01:25Z",
-    "headline": "Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI",
-    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416450/0/en/trivago-brings-comprehensive-hotel-price-comparison-to-muse-from-meta.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.1,
-        "confidence": 0.25,
-        "reason": "Hotel price partnership adds modest utility to Meta's Muse AI assistant; limited financial impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138548026",
-    "created_at": "2026-12-07T19:01:25Z",
-    "headline": "Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation",
-    "url": "https://www.prnewswire.com/news-releases/linux-foundation-announces-intent-to-launch-velox-foundation-302959293.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "138548024",
-    "created_at": "2026-12-07T19:01:24Z",
-    "headline": "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
-    "url": "https://www.securitymagazine.com/articles/102770-is-microsofts-api-ready-for-post-quantum-computing",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Security test gap in Graph API is minor reputational risk, unlikely to move the stock"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "138619321",
     "created_at": "2026-12-07T20:01:51Z",
     "headline": "Meta Launches Muse AI Agent in the European Union",
@@ -550,6 +489,84 @@
         "reason": "Transparency pledge on data centers; minimal near-term price relevance"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139483427",
+    "created_at": "2026-12-08T19:02:06Z",
+    "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
+    "url": "https://www.marketscreener.com/news/three-defendants-charged-by-doj-with-conspiring-to-divert-nvidia-technology-to-china-in-superseding-ce7850dadd8df12c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.2,
+        "confidence": 0.4,
+        "reason": "Export-control enforcement case could add regulatory risk to China sales"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139481905",
+    "created_at": "2026-12-08T19:01:56Z",
+    "headline": "JPMorgan Chase Investigates Alleged Dark Web Data Leak",
+    "url": "https://www.marketscreener.com/news/jpmorgan-probes-alleged-dark-web-data-leak-finds-no-evidence-of-breach-ce7850dadd8dfe23",
+    "source": "fiscal.ai",
+    "market_risk": 0.03,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": -0.05,
+        "confidence": 0.15,
+        "reason": "Unverified dark web leak claim; company reports no evidence found"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139481867",
+    "created_at": "2026-12-08T19:01:34Z",
+    "headline": "Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone",
+    "url": "https://www.manilatimes.net/2026/12/09/business/foreign-business/tesla-shanghai-plant-rolls-out-5-millionth-ev/2486127",
+    "source": "fiscal.ai",
+    "market_risk": 0.03,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Shanghai 5M-vehicle milestone signals strong manufacturing output"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139481866",
+    "created_at": "2026-12-08T19:01:34Z",
+    "headline": "Departure of Tesla's Battery Production Chief",
+    "url": "https://www.newsnow.com/us/Business/Automotive/US+Manufacturers/Tesla",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Departure of battery production head may signal operational disruption"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139481863",
+    "created_at": "2026-12-08T19:01:24Z",
+    "headline": "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
+    "url": "https://appleosophy.com/wire/t9qox0t/",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [],
     "scorer": "claude"
   }
 ]
