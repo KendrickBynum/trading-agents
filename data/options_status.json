@@ -1,8 +1,22 @@
 {
-  "time": "2026-12-09T18:35:24.029231+00:00",
+  "time": "2026-12-09T19:35:28.731121+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AMZN270115C00255000",
+      "side": "sell",
+      "reason": "signals turned against the call (-0.11)",
+      "qty": 1,
+      "underlying": "AMZN",
+      "notional": 1210.0,
+      "status": "order placed",
+      "order_id": "db5c39a7-59e2-4542-8e80-ccf46c27302b",
+      "limit": 11.95,
+      "book": "options",
+      "time": "2026-12-09T19:35:28.731121+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 12,
