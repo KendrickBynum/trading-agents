@@ -17,57 +17,6 @@
     "scorer": "claude"
   },
   {
-    "id": "138803878",
-    "created_at": "2026-12-07T22:31:38Z",
-    "headline": "JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/jpmorganchase-elects-former-speaker-paul-ryan-to-its-board-1036830574",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Routine board appointment with no financial implications."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138729546",
-    "created_at": "2026-12-07T21:32:33Z",
-    "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-apple-to-373-from-350-ce7851d3da8af027",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.2,
-        "confidence": 0.4,
-        "reason": "Analyst price target raise is mildly bullish but often priced in."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "138728270",
-    "created_at": "2026-12-07T21:31:23Z",
-    "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
-    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416767/0/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-as-company-discloses-material-weaknesses-and-delays-form-10-q-filing-amid-securities-class-action.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.6,
-        "confidence": 0.7,
-        "reason": "Late filing with material weaknesses signals accounting and control problems."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "138936122",
     "created_at": "2026-12-08T03:02:14Z",
     "headline": "Meta to Implement New Online Safety Measures for Teenagers in the UK",
@@ -565,6 +514,135 @@
         "sentiment": 0.05,
         "confidence": 0.1,
         "reason": "Minor regional financing program; immaterial to global revenue"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "140004184",
+    "created_at": "2026-12-09T00:01:44Z",
+    "headline": "Amazon Tests New Delivery Robots in Austin, Texas",
+    "url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.2,
+        "reason": "Minor operational pilot; unlikely to move the stock materially"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "140004183",
+    "created_at": "2026-12-09T00:01:41Z",
+    "headline": "Tesla Announces 2026 Holiday Update Featuring FSD v15 and Grok Integration",
+    "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Software update with FSD v15 may modestly support sentiment"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139831743",
+    "created_at": "2026-12-08T22:32:13Z",
+    "headline": "JPMorgan Chase Declares Quarterly Dividend",
+    "url": "https://www.marketscreener.com/news/jpmorgan-chase-keeps-quarterly-dividend-at-1-65-a-share-payable-jan-31-to-holders-of-record-jan-ce7850dadc8cf127",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.05,
+        "confidence": 0.2,
+        "reason": "Routine dividend declaration, largely expected"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139829878",
+    "created_at": "2026-12-08T22:31:38Z",
+    "headline": "Meta Introduces Muse Ember 1.1 AI Model",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.2,
+        "confidence": 0.35,
+        "reason": "AI model efficiency and cost gains are a modest positive"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139829869",
+    "created_at": "2026-12-08T22:31:29Z",
+    "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
+    "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.5,
+        "reason": "Government investigations create regulatory overhang and uncertainty"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139829865",
+    "created_at": "2026-12-08T22:31:24Z",
+    "headline": "AMD Announces Executive Appointments and Organizational Changes",
+    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMD",
+        "sentiment": 0.0,
+        "confidence": 0.2,
+        "reason": "Routine executive changes; no clear price impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "139829863",
+    "created_at": "2026-12-08T22:31:18Z",
+    "headline": "Fortinet to Host Investor Webcast on OT Security with ExxonMobil",
+    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417769/0/en/fortinet-to-host-ot-security-deep-dive-webcast-for-investors.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "139727905",
+    "created_at": "2026-12-08T21:31:39Z",
+    "headline": "Tesla Reputation Shows Recovery in Western Europe",
+    "url": "https://www.prnewswire.co.uk/news-releases/reputation-and-trust-analytics-study-exceptionally-strong-reputation-for-nationwide--teslas-reputation-on-the-rise-across-western-europe-302960684.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Reputation recovery in Europe is a minor positive signal"
       }
     ],
     "scorer": "claude"
