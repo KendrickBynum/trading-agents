@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T05:55:44.846960+00:00",
-  "market_risk": 0.041,
+  "generated_at": "2026-12-09T14:35:22.915249+00:00",
+  "market_risk": 0.076,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -21,16 +21,16 @@
       "headlines": []
     },
     "MSFT": {
-      "score": -0.2,
+      "score": 0.15,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
-          "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
-          "time": "2026-12-08T11:31:28Z",
-          "sentiment": -0.2,
-          "reason": "EU gatekeeper status adds Azure compliance burden and regulatory scrutiny"
+          "headline": "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
+          "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
+          "time": "2026-12-09T12:31:52Z",
+          "sentiment": 0.15,
+          "reason": "Reported AI agent consortium with Nvidia and OpenAI; mildly positive"
         }
       ]
     },
@@ -56,16 +56,16 @@
       ]
     },
     "AMZN": {
-      "score": -0.2,
+      "score": 0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "EU Designates Amazon Cloud Services as Gatekeeper Under Digital Markets Act",
-          "url": "https://www.eureporter.co/computing/2026/12/08/brussels-takes-aim-at-amazon-and-microsofts-cloud-dominance-labelling-them-as-gatekeepers/",
-          "time": "2026-12-08T11:31:49Z",
-          "sentiment": -0.2,
-          "reason": "EU gatekeeper status adds AWS compliance burden and regulatory scrutiny"
+          "headline": "Stifel Initiates Coverage on Amazon with Buy Rating",
+          "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
+          "time": "2026-12-09T11:32:34Z",
+          "sentiment": 0.2,
+          "reason": "Stifel initiates Buy with $325 target; modestly positive"
         }
       ]
     },
@@ -76,10 +76,17 @@
       "headlines": []
     },
     "META": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.112,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+          "url": "https://www.marketscreener.com/news/meta-platforms-loses-eu-court-challenge-to-ban-on-behavioral-advertising-ce7850dad180f726",
+          "time": "2026-12-09T11:32:03Z",
+          "sentiment": -0.2,
+          "reason": "EU court upholds limits on behavioral ad data use; ongoing regulatory pressure"
+        },
         {
           "headline": "Meta Introduces Muse Ember 1.1 AI Model",
           "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
@@ -110,29 +117,44 @@
       ]
     },
     "MU": {
-      "score": 0.3,
+      "score": -0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Micron Exits 'Crucial' Consumer Business",
-          "url": "https://www.varindia.com/news/Micron-exits-%E2%80%98Crucial%E2%80%99-consumer-business-as-AI-memory-demand-grows",
-          "time": "2026-12-08T12:31:59Z",
-          "sentiment": 0.3,
-          "reason": "Exiting consumer business to prioritize higher-margin AI memory demand"
+          "headline": "RBC Cuts Price Target on Micron Technology to $1,000 From $1,500",
+          "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-micron-technology-to-1-000-from-1-500-keeps-outperform-rating-ce7850dad08efe2c",
+          "time": "2026-12-09T12:32:26Z",
+          "sentiment": -0.2,
+          "reason": "Large target cut to $1,000 while keeping Outperform; sentiment softening"
         }
       ]
     },
     "LRCX": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.183,
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "Needham Adjusts Price Target on Lam Research to $230 From $290, Maintains Buy Rating",
+          "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-lam-research-to-230-from-290-maintains-buy-rating-ce7850dad08ef221",
+          "time": "2026-12-09T12:32:32Z",
+          "sentiment": -0.2,
+          "reason": "Target cut of roughly 21%, though Buy rating maintained"
+        },
+        {
+          "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372",
+          "time": "2026-12-09T10:01:30Z",
+          "sentiment": -0.15,
+          "reason": "Potential export controls on chip equipment could hit peer sales"
+        }
+      ]
     },
     "TSLA": {
-      "score": 0.019,
-      "articles": 5,
-      "ai_articles": 5,
+      "score": 0.065,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
         {
           "headline": "Tesla Announces 2026 Holiday Update Featuring FSD v15 and Grok Integration",
@@ -154,28 +176,21 @@
           "time": "2026-12-08T19:01:34Z",
           "sentiment": -0.15,
           "reason": "Departure of battery production head may signal operational disruption"
-        },
-        {
-          "headline": "Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China",
-          "url": "https://www.barchart.com/story/news/9184350/half-a-green-light-for-tesla-in-china-is-still-an-important-milestone",
-          "time": "2026-12-08T14:31:42Z",
-          "sentiment": 0.4,
-          "reason": "Partial China ADAS approval opens a key market for Tesla's features"
-        },
-        {
-          "headline": "BNP Paribas Downgrades Tesla to Underperform",
-          "url": "https://www.marketscreener.com/news/bnp-paribas-downgrades-tesla-to-underperform-from-neutral-price-target-is-268-ce7850dad888f421",
-          "time": "2026-12-08T12:31:51Z",
-          "sentiment": -0.5,
-          "reason": "BNP downgrade to Underperform with $268 target signals downside"
         }
       ]
     },
     "ASML": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.282,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372",
+          "time": "2026-12-09T10:01:30Z",
+          "sentiment": -0.3,
+          "reason": "Possible new US export restrictions threaten ASML's China equipment sales"
+        },
         {
           "headline": "Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions",
           "url": "https://www.marketscreener.com/news/dutch-trade-minister-heads-to-us-to-oppose-bill-further-tightening-asml-export-to-china-ce7850dada81f427",
@@ -186,18 +201,10 @@
       ]
     },
     "AMD": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "AMD Expands into Physical AI with Robotec Deal",
-          "url": "https://www.sakustocks.com/stocks/amd",
-          "time": "2026-12-08T12:31:37Z",
-          "sentiment": 0.2,
-          "reason": "Strategic physical AI partnership with Robotec; incremental growth option"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     }
   },
   "scorer": "claude",
