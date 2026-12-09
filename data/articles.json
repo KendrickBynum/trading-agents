@@ -1,73 +1,5 @@
 [
   {
-    "id": "139270875",
-    "created_at": "2026-12-08T16:32:39Z",
-    "headline": "Dutch Trade Minister Travels to US to Oppose Bill Tightening ASML Export Restrictions",
-    "url": "https://www.marketscreener.com/news/dutch-trade-minister-heads-to-us-to-oppose-bill-further-tightening-asml-export-to-china-ce7850dada81f427",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": -0.2,
-        "confidence": 0.4,
-        "reason": "Proposed US export restrictions to China could hurt ASML sales; lobbying outcome uncertain"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "139231124",
-    "created_at": "2026-12-08T16:01:52Z",
-    "headline": "Reco Announces Integration with NVIDIA OpenShell",
-    "url": "https://www.globenewswire.com/news-release/2026/12/08/3417345/0/en/reco-builds-agent-runtime-security-integration-for-nvidia-openshell.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Minor third-party security integration; negligible direct financial impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "139231118",
-    "created_at": "2026-12-08T16:01:49Z",
-    "headline": "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
-    "url": "https://af.net/zh/realtime/microsoft-urges-congress-to-pass-5-point-ai-safety-law-by-mid-2027/",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": 0.0,
-        "confidence": 0.2,
-        "reason": "Policy white paper advocacy; routine with no clear near-term financial effect"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "139231113",
-    "created_at": "2026-12-08T16:01:37Z",
-    "headline": "Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects",
-    "url": "https://bigstocks.com/release/58182",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Transparency pledge on data centers; minimal near-term price relevance"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "139483427",
     "created_at": "2026-12-08T19:02:06Z",
     "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
@@ -588,6 +520,67 @@
         "sentiment": -0.15,
         "confidence": 0.25,
         "reason": "Potential export controls on chip equipment could hit peer sales"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "140367330",
+    "created_at": "2026-12-09T16:02:42Z",
+    "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
+    "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.3,
+        "confidence": 0.5,
+        "reason": "UK regulator probe into WhatsApp AI access restrictions adds regulatory risk"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "140367329",
+    "created_at": "2026-12-09T16:02:42Z",
+    "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
+    "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.02,
+        "confidence": 0.1,
+        "reason": "Third-party app for Ray-Ban glasses is minor, routine news"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "140365984",
+    "created_at": "2026-12-09T16:01:34Z",
+    "headline": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
+    "url": "https://www.investegate.co.uk/announcement/eqs/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/holding-s-in-company/9916595",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "140365980",
+    "created_at": "2026-12-09T16:01:26Z",
+    "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
+    "url": "https://www.prnewswire.com/news-releases/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks-302962002.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "IBM partnership on agentic AI modernization is mildly positive for AWS"
       }
     ],
     "scorer": "claude"
