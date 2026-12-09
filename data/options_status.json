@@ -1,25 +1,26 @@
 {
-  "time": "2026-12-09T19:35:28.731121+00:00",
+  "time": "2026-12-09T20:35:31.663597+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-09T19:35:29.573137909Z",
+      "book": "options",
       "symbol": "AMZN270115C00255000",
       "side": "sell",
-      "reason": "signals turned against the call (-0.11)",
-      "qty": 1,
-      "underlying": "AMZN",
-      "notional": 1210.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "db5c39a7-59e2-4542-8e80-ccf46c27302b",
-      "limit": 11.95,
-      "book": "options",
-      "time": "2026-12-09T19:35:28.731121+00:00"
+      "qty": 1.0,
+      "price": 12.1,
+      "notional": 1210.0,
+      "reason": "signals turned against the call (-0.11)",
+      "underlying": "AMZN",
+      "realized_pl": -210.0
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 12,
+    "closed_trades": 13,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
@@ -28,9 +29,9 @@
         "total": 1738.0
       },
       "call": {
-        "n": 4,
-        "win_rate": 0.25,
-        "total": -1015.0
+        "n": 5,
+        "win_rate": 0.2,
+        "total": -1225.0
       }
     }
   }
