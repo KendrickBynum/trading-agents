@@ -1,66 +1,5 @@
 [
   {
-    "id": "140367330",
-    "created_at": "2026-12-09T16:02:42Z",
-    "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
-    "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.3,
-        "confidence": 0.5,
-        "reason": "UK regulator probe into WhatsApp AI access restrictions adds regulatory risk"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "140367329",
-    "created_at": "2026-12-09T16:02:42Z",
-    "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
-    "url": "https://www.fidelity.com/news/article/technology/202612090300ACCESSWRNAPR_____1549722",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.02,
-        "confidence": 0.1,
-        "reason": "Third-party app for Ray-Ban glasses is minor, routine news"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "140365984",
-    "created_at": "2026-12-09T16:01:34Z",
-    "headline": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
-    "url": "https://www.investegate.co.uk/announcement/eqs/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/holding-s-in-company/9916595",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "140365980",
-    "created_at": "2026-12-09T16:01:26Z",
-    "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
-    "url": "https://www.prnewswire.com/news-releases/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks-302962002.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "IBM partnership on agentic AI modernization is mildly positive for AWS"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "140627121",
     "created_at": "2026-12-09T19:03:09Z",
     "headline": "Micron Technology Share Repurchase Restrictions Expire",
@@ -432,6 +371,77 @@
         "sentiment": 0.05,
         "confidence": 0.1,
         "reason": "Sustainability consortium membership, routine with negligible price impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "141389285",
+    "created_at": "2026-12-10T16:02:14Z",
+    "headline": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
+    "url": "https://www.marketscreener.com/news/jpmorgan-chase-to-build-london-hq-in-canary-wharf-ce7850d8d88cf721",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "141388216",
+    "created_at": "2026-12-10T16:01:35Z",
+    "headline": "Apple Pay Support Returns to Walmart App and Website",
+    "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": 0.1,
+        "confidence": 0.15,
+        "reason": "Apple Pay restored at Walmart; minor payments-acceptance positive"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "141388213",
+    "created_at": "2026-12-10T16:01:31Z",
+    "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "141388211",
+    "created_at": "2026-12-10T16:01:27Z",
+    "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+    "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": -0.2,
+        "confidence": 0.3,
+        "reason": "Critical IIS RCE vulnerability; patches released, limited financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "141388210",
+    "created_at": "2026-12-10T16:01:23Z",
+    "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
+    "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "Routine litigation settlement with a supplier; negligible impact"
       }
     ],
     "scorer": "claude"

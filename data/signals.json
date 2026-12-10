@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T15:35:20.386239+00:00",
-  "market_risk": 0.035,
+  "generated_at": "2026-12-10T16:35:28.450436+00:00",
+  "market_risk": 0.039,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -21,10 +21,18 @@
       "headlines": []
     },
     "MSFT": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+          "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
+          "time": "2026-12-10T16:01:27Z",
+          "sentiment": -0.2,
+          "reason": "Critical IIS RCE vulnerability; patches released, limited financial impact"
+        }
+      ]
     },
     "NVDA": {
       "score": -0.35,
@@ -75,9 +83,9 @@
       "headlines": []
     },
     "META": {
-      "score": -0.185,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations",
@@ -85,13 +93,6 @@
           "time": "2026-12-10T11:32:39Z",
           "sentiment": -0.15,
           "reason": "EU top court rejects Meta appeals in antitrust information-request case"
-        },
-        {
-          "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
-          "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
-          "time": "2026-12-09T16:02:42Z",
-          "sentiment": -0.3,
-          "reason": "UK regulator probe into WhatsApp AI access restrictions adds regulatory risk"
         }
       ]
     },

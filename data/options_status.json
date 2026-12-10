@@ -1,8 +1,29 @@
 {
-  "time": "2026-12-10T15:35:23.399782+00:00",
+  "time": "2026-12-10T16:35:35.626874+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "GOOGL261231P00280000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 12.3,
+      "underlying": "GOOGL",
+      "notional": 1230.0,
+      "score": -0.539,
+      "factors": {
+        "trend": -0.766,
+        "levels": -0.906,
+        "flow": -0.466,
+        "pattern": -0.09
+      },
+      "reason": "PUT GOOGL $280 exp 2026-12-31 (21d, delta -0.56) on score -0.54; max loss $1,230",
+      "status": "order placed",
+      "order_id": "243786e8-0a3c-460e-aab5-c896e065587d",
+      "book": "options",
+      "time": "2026-12-10T16:35:35.626874+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 13,
