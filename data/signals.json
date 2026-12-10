@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T20:35:24.580493+00:00",
-  "market_risk": 0.063,
+  "generated_at": "2026-12-10T04:07:55.646955+00:00",
+  "market_risk": 0.061,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -35,16 +35,16 @@
       ]
     },
     "NVDA": {
-      "score": -0.3,
+      "score": -0.5,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "NVIDIA Cooperating with Law Enforcement and US Government",
-          "url": "https://www.moomoo.com/news/post/1007020795/nvidia-says-it-s-cooperating-with-law-enforcement-us-government",
-          "time": "2026-12-08T22:31:29Z",
-          "sentiment": -0.3,
-          "reason": "Government investigations create regulatory overhang and uncertainty"
+          "headline": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
+          "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
+          "time": "2026-12-09T22:31:37Z",
+          "sentiment": -0.5,
+          "reason": "Disclosed material weaknesses in financial reporting and governance concerns"
         }
       ]
     },
@@ -69,9 +69,9 @@
       "headlines": []
     },
     "META": {
-      "score": -0.223,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": -0.265,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
           "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
@@ -86,13 +86,6 @@
           "time": "2026-12-09T11:32:03Z",
           "sentiment": -0.2,
           "reason": "EU court upholds limits on behavioral ad data use; ongoing regulatory pressure"
-        },
-        {
-          "headline": "Meta Introduces Muse Ember 1.1 AI Model",
-          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
-          "time": "2026-12-08T22:31:38Z",
-          "sentiment": 0.2,
-          "reason": "AI model efficiency and cost gains are a modest positive"
         }
       ]
     },
@@ -103,24 +96,23 @@
       "headlines": []
     },
     "XOM": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
-          "url": "https://www.marketscreener.com/news/exxon-mobil-takes-over-roraima-block-off-guyana-ce7850dadf88ff23",
-          "time": "2026-12-09T01:01:55Z",
-          "sentiment": 0.2,
-          "reason": "Takeover of Guyana Roraima block adds offshore production asset"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "MU": {
-      "score": 0.144,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.34,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron",
+          "url": "https://news.futunn.com/hk/post/1006950396/micron-s-stock-is-bouncing-back-from-a-bruising-selloff",
+          "time": "2026-12-10T03:01:29Z",
+          "sentiment": 0.5,
+          "reason": "Analyst sees DRAM upcycle lasting 4-5 quarters on AI demand"
+        },
         {
           "headline": "Micron Technology Share Repurchase Restrictions Expire",
           "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1lhj28g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FByteDance-Ecosystem-BK1266%22%7D",
@@ -159,9 +151,9 @@
       ]
     },
     "TSLA": {
-      "score": 0.376,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.4,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
@@ -169,13 +161,6 @@
           "time": "2026-12-09T20:02:35Z",
           "sentiment": 0.4,
           "reason": "Possible EU approval of FSD is a positive regulatory signal, not final"
-        },
-        {
-          "headline": "Tesla Announces 2026 Holiday Update Featuring FSD v15 and Grok Integration",
-          "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
-          "time": "2026-12-09T00:01:41Z",
-          "sentiment": 0.15,
-          "reason": "Software update with FSD v15 may modestly support sentiment"
         }
       ]
     },
@@ -194,10 +179,18 @@
       ]
     },
     "AMD": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
+          "url": "https://www.moomoo.com/news/post/1007181763/fei-fei-li-assumes-new-role-appointed-as-amd-vice",
+          "time": "2026-12-10T03:01:33Z",
+          "sentiment": 0.2,
+          "reason": "Prominent AI researcher hired as chief scientist; modest long-term positive"
+        }
+      ]
     }
   },
   "scorer": "claude",
