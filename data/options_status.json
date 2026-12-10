@@ -1,27 +1,20 @@
 {
-  "time": "2026-12-10T17:35:26.589058+00:00",
+  "time": "2026-12-10T18:35:25.294612+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "symbol": "GOOGL270108P00280000",
-      "side": "buy",
+      "symbol": "AAPL261231C00350000",
+      "side": "sell",
+      "reason": "signals turned against the call (-0.11)",
       "qty": 1,
-      "limit": 14.45,
-      "underlying": "GOOGL",
-      "notional": 1445.0,
-      "score": -0.532,
-      "factors": {
-        "trend": -0.774,
-        "levels": -0.86,
-        "flow": -0.474,
-        "pattern": -0.087
-      },
-      "reason": "PUT GOOGL $280 exp 2027-01-08 (29d, delta -0.56) on score -0.53; max loss $1,445",
+      "underlying": "AAPL",
+      "notional": 520.0,
       "status": "order placed",
-      "order_id": "5cf40847-e13d-4fbc-a1f5-ea29153c8d00",
+      "order_id": "63fe1dcd-bb15-436e-86ef-f70a52f82eda",
+      "limit": 5.3,
       "book": "options",
-      "time": "2026-12-10T17:35:26.589058+00:00"
+      "time": "2026-12-10T18:35:25.294612+00:00"
     }
   ],
   "options_level": 3,
