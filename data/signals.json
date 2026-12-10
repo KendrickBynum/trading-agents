@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:35:22.718955+00:00",
-  "market_risk": 0.039,
+  "generated_at": "2026-12-10T19:35:25.385935+00:00",
+  "market_risk": 0.041,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -64,9 +64,16 @@
     },
     "AMZN": {
       "score": -0.15,
-      "articles": 1,
-      "ai_articles": 1,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "New York City Council to Vote on Delivery Protection Act Affecting Amazon",
+          "url": "https://www.commondreams.org/news/amazon-jobs-nyc-drivers",
+          "time": "2026-12-10T19:01:31Z",
+          "sentiment": -0.15,
+          "reason": "Pending local regulation on delivery partners; limited immediate earnings effect"
+        },
         {
           "headline": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
           "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
@@ -109,9 +116,9 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.118,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": 0.078,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
           "headline": "Citigroup Adjusts Price Target on Micron Technology",
@@ -126,13 +133,6 @@
           "time": "2026-12-10T03:01:29Z",
           "sentiment": 0.5,
           "reason": "Analyst sees DRAM upcycle lasting 4-5 quarters on AI demand"
-        },
-        {
-          "headline": "Micron Technology Share Repurchase Restrictions Expire",
-          "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1lhj28g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FByteDance-Ecosystem-BK1266%22%7D",
-          "time": "2026-12-09T19:03:09Z",
-          "sentiment": 0.3,
-          "reason": "Expiry of buyback restrictions lets Micron execute its $35.16B repurchase"
         }
       ]
     },

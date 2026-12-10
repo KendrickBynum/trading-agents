@@ -1,39 +1,5 @@
 [
   {
-    "id": "140627121",
-    "created_at": "2026-12-09T19:03:09Z",
-    "headline": "Micron Technology Share Repurchase Restrictions Expire",
-    "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1lhj28g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A109%2C%22f%22%3A%22www.moomoo.com%2Fsectors%2FByteDance-Ecosystem-BK1266%22%7D",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.3,
-        "confidence": 0.5,
-        "reason": "Expiry of buyback restrictions lets Micron execute its $35.16B repurchase"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "140623915",
-    "created_at": "2026-12-09T19:01:14Z",
-    "headline": "Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows",
-    "url": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": 0.05,
-        "confidence": 0.2,
-        "reason": "Minor third-party integration of a Microsoft AI model; likely immaterial"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "140723794",
     "created_at": "2026-12-09T20:02:35Z",
     "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
@@ -442,6 +408,40 @@
         "sentiment": 0.05,
         "confidence": 0.1,
         "reason": "Routine litigation settlement with a supplier; negligible impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "141601058",
+    "created_at": "2026-12-10T19:02:15Z",
+    "headline": "Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling",
+    "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1lhh6g0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FTSYY-US%2Fcommunity%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.05,
+        "confidence": 0.2,
+        "reason": "Early-stage quantum research pilot; minimal near-term financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "141599770",
+    "created_at": "2026-12-10T19:01:31Z",
+    "headline": "New York City Council to Vote on Delivery Protection Act Affecting Amazon",
+    "url": "https://www.commondreams.org/news/amazon-jobs-nyc-drivers",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Pending local regulation on delivery partners; limited immediate earnings effect"
       }
     ],
     "scorer": "claude"
