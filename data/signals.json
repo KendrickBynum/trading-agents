@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T09:47:18.061518+00:00",
-  "market_risk": 0.061,
+  "generated_at": "2026-12-10T14:35:20.642830+00:00",
+  "market_risk": 0.035,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -21,24 +21,30 @@
       "headlines": []
     },
     "MSFT": {
-      "score": 0.15,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
-          "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
-          "time": "2026-12-09T12:31:52Z",
-          "sentiment": 0.15,
-          "reason": "Reported AI agent consortium with Nvidia and OpenAI; mildly positive"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "NVDA": {
-      "score": -0.5,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.35,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+          "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26",
+          "time": "2026-12-10T13:02:49Z",
+          "sentiment": -0.4,
+          "reason": "Internal review of Taiwan shipments over possible export control violations"
+        },
+        {
+          "headline": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+          "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction",
+          "time": "2026-12-10T12:35:40Z",
+          "sentiment": -0.2,
+          "reason": "NVIDIA-backed Nscale pauses data center construction over financing"
+        },
         {
           "headline": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
           "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
@@ -49,16 +55,16 @@
       ]
     },
     "AMZN": {
-      "score": 0.2,
+      "score": -0.15,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Stifel Initiates Coverage on Amazon with Buy Rating",
-          "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_6b4ec2aa-3305-45dd-8504-e1862dd14388",
-          "time": "2026-12-09T11:32:34Z",
-          "sentiment": 0.2,
-          "reason": "Stifel initiates Buy with $325 target; modestly positive"
+          "headline": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
+          "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
+          "time": "2026-12-10T11:32:49Z",
+          "sentiment": -0.15,
+          "reason": "Union pushes NYC bill regulating Amazon delivery subcontracting; vote Dec 17"
         }
       ]
     },
@@ -69,23 +75,23 @@
       "headlines": []
     },
     "META": {
-      "score": -0.265,
+      "score": -0.185,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations",
+          "url": "https://www.marketscreener.com/news/eu-top-court-rejects-meta-s-appeals-over-information-requests-in-facebook-investigations-ce7850dbd18bf427",
+          "time": "2026-12-10T11:32:39Z",
+          "sentiment": -0.15,
+          "reason": "EU top court rejects Meta appeals in antitrust information-request case"
+        },
         {
           "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
           "url": "https://www.marketscreener.com/news/meta-under-investigation-in-uk-over-possibly-blocking-usage-of-rival-ai-agents-on-whatsapp-ce7850dbdb89f024",
           "time": "2026-12-09T16:02:42Z",
           "sentiment": -0.3,
           "reason": "UK regulator probe into WhatsApp AI access restrictions adds regulatory risk"
-        },
-        {
-          "headline": "Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
-          "url": "https://www.marketscreener.com/news/meta-platforms-loses-eu-court-challenge-to-ban-on-behavioral-advertising-ce7850dad180f726",
-          "time": "2026-12-09T11:32:03Z",
-          "sentiment": -0.2,
-          "reason": "EU court upholds limits on behavioral ad data use; ongoing regulatory pressure"
         }
       ]
     },
@@ -102,10 +108,17 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.34,
+      "score": 0.118,
       "articles": 3,
       "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Citigroup Adjusts Price Target on Micron Technology",
+          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-micron-technology-to-1-000-from-1-300-keeps-buy-rating-ce7850dbd08bf020",
+          "time": "2026-12-10T12:32:05Z",
+          "sentiment": -0.2,
+          "reason": "Citi cuts price target to $1,000 though maintains Buy rating"
+        },
         {
           "headline": "RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron",
           "url": "https://news.futunn.com/hk/post/1006950396/micron-s-stock-is-bouncing-back-from-a-bruising-selloff",
@@ -119,34 +132,20 @@
           "time": "2026-12-09T19:03:09Z",
           "sentiment": 0.3,
           "reason": "Expiry of buyback restrictions lets Micron execute its $35.16B repurchase"
-        },
-        {
-          "headline": "RBC Cuts Price Target on Micron Technology to $1,000 From $1,500",
-          "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-micron-technology-to-1-000-from-1-500-keeps-outperform-rating-ce7850dad08efe2c",
-          "time": "2026-12-09T12:32:26Z",
-          "sentiment": -0.2,
-          "reason": "Large target cut to $1,000 while keeping Outperform; sentiment softening"
         }
       ]
     },
     "LRCX": {
-      "score": -0.183,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Needham Adjusts Price Target on Lam Research to $230 From $290, Maintains Buy Rating",
-          "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-lam-research-to-230-from-290-maintains-buy-rating-ce7850dad08ef221",
-          "time": "2026-12-09T12:32:32Z",
+          "headline": "Citigroup Adjusts Price Target on Lam Research to $335 From $435",
+          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-lam-research-to-335-from-435-keeps-buy-rating-ce7850dbd088f62d",
+          "time": "2026-12-10T12:32:57Z",
           "sentiment": -0.2,
-          "reason": "Target cut of roughly 21%, though Buy rating maintained"
-        },
-        {
-          "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372",
-          "time": "2026-12-09T10:01:30Z",
-          "sentiment": -0.15,
-          "reason": "Potential export controls on chip equipment could hit peer sales"
+          "reason": "Citi cuts price target sharply though maintains Buy rating"
         }
       ]
     },
@@ -165,24 +164,23 @@
       ]
     },
     "ASML": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "ASML Expresses Concern Over Potential Tightening of US Export Controls",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/asml-besorgt-ueber-moegliche-verscharfung-der-exportkontrollen-durch-die-usa-1036834372",
-          "time": "2026-12-09T10:01:30Z",
-          "sentiment": -0.3,
-          "reason": "Possible new US export restrictions threaten ASML's China equipment sales"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "AMD": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.043,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Citigroup Adjusts Price Target on Advanced Micro Devices to $720",
+          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-advanced-micro-devices-to-720-from-800-keeps-buy-rating-ce7850dbd088f621",
+          "time": "2026-12-10T12:31:51Z",
+          "sentiment": -0.15,
+          "reason": "Citi lowers price target to $720 while keeping Buy rating"
+        },
         {
           "headline": "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
           "url": "https://www.moomoo.com/news/post/1007181763/fei-fei-li-assumes-new-role-appointed-as-amd-vice",
