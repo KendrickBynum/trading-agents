@@ -1,8 +1,28 @@
 {
-  "time": "2026-12-11T14:35:28.922751+00:00",
+  "time": "2026-12-11T15:35:24.936580+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "time": "2026-12-11T15:35:24.936580+00:00",
+      "symbol": "TSLA",
+      "side": "sell",
+      "reason": "signals turned negative (-0.34)",
+      "score": -0.341,
+      "factors": {
+        "trend": -0.569,
+        "levels": -0.6,
+        "flow": -0.014,
+        "pattern": -0.165
+      },
+      "news_score": 0.0,
+      "notional": 2771.6,
+      "realized_pl": -169.42,
+      "status": "submitted",
+      "order_id": "6ce9ca0a-8119-4c69-90ca-b79880fe76f8",
+      "book": "stock"
+    }
+  ],
   "buy_threshold": 0.399,
   "exit_threshold": -0.325,
   "trailing_stop_atr": 3.0,

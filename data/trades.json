@@ -917,5 +917,38 @@
     "reason": "signals turned against the call (-0.11)",
     "underlying": "AAPL",
     "realized_pl": -445.0
+  },
+  {
+    "time": "2026-12-11T15:35:24.936580+00:00",
+    "symbol": "TSLA",
+    "side": "sell",
+    "reason": "signals turned negative (-0.34)",
+    "score": -0.341,
+    "factors": {
+      "trend": -0.569,
+      "levels": -0.6,
+      "flow": -0.014,
+      "pattern": -0.165
+    },
+    "news_score": 0.0,
+    "notional": 2771.6,
+    "realized_pl": -169.42,
+    "status": "submitted",
+    "order_id": "6ce9ca0a-8119-4c69-90ca-b79880fe76f8",
+    "book": "stock"
+  },
+  {
+    "time": "2026-12-11T14:36:31.950629Z",
+    "book": "options",
+    "symbol": "XOM270115P00165000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "4babeaa7-1a79-43df-9940-cea0344356b3",
+    "qty": 2.0,
+    "price": 11.9,
+    "notional": 2380.0,
+    "reason": "take profit (+91%)",
+    "underlying": "XOM",
+    "realized_pl": 1210.0
   }
 ]
