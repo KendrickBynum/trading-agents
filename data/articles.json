@@ -1,76 +1,5 @@
 [
   {
-    "id": "141389285",
-    "created_at": "2026-12-10T16:02:14Z",
-    "headline": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
-    "url": "https://www.marketscreener.com/news/jpmorgan-chase-to-build-london-hq-in-canary-wharf-ce7850d8d88cf721",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "141388216",
-    "created_at": "2026-12-10T16:01:35Z",
-    "headline": "Apple Pay Support Returns to Walmart App and Website",
-    "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.1,
-        "confidence": 0.15,
-        "reason": "Apple Pay restored at Walmart; minor payments-acceptance positive"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141388213",
-    "created_at": "2026-12-10T16:01:31Z",
-    "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "141388211",
-    "created_at": "2026-12-10T16:01:27Z",
-    "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
-    "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": -0.2,
-        "confidence": 0.3,
-        "reason": "Critical IIS RCE vulnerability; patches released, limited financial impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141388210",
-    "created_at": "2026-12-10T16:01:23Z",
-    "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
-    "url": "https://www.marketscreener.com/news/matthews-international-shares-gain-on-agreement-with-tesla-to-resolve-legal-fight-ce7850d8d980f02d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "Routine litigation settlement with a supplier; negligible impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "141601058",
     "created_at": "2026-12-10T19:02:15Z",
     "headline": "Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling",
@@ -429,6 +358,57 @@
         "sentiment": -0.1,
         "confidence": 0.3,
         "reason": "Actively exploited critical IIS flaw; emergency patch, limited financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142357373",
+    "created_at": "2026-12-11T16:02:40Z",
+    "headline": "JPMorgan Chase Identified as Potential Suitor for Auxmoney",
+    "url": "https://www.marketscreener.com/news/jpmorgan-among-potential-suitors-for-centerbridge-s-auxmoney-ce7850d8d08ff127",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.02,
+        "confidence": 0.1,
+        "reason": "Reported suitor interest in small fintech; negligible earnings impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142356241",
+    "created_at": "2026-12-11T16:01:43Z",
+    "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261211la17392/olehenriksen-makes-its-amazon-debut",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.01,
+        "confidence": 0.1,
+        "reason": "Third-party brand listing on Amazon; immaterial to revenue"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142356232",
+    "created_at": "2026-12-11T16:01:31Z",
+    "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
+    "url": "https://www.varindia.com/news/meta-launches-paid-subscription-for-edits-video-editing-app-with-enhanced-ai-features",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.03,
+        "confidence": 0.15,
+        "reason": "Minor new subscription product; small monetization signal"
       }
     ],
     "scorer": "claude"
