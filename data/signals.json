@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:57:12.625361+00:00",
-  "market_risk": 0.041,
+  "generated_at": "2026-12-11T14:35:20.121548+00:00",
+  "market_risk": 0.072,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -35,37 +35,44 @@
       ]
     },
     "NVDA": {
-      "score": -0.243,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": -0.292,
+      "articles": 4,
+      "ai_articles": 4,
       "headlines": [
+        {
+          "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
+          "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c",
+          "time": "2026-12-11T14:32:41Z",
+          "sentiment": -0.3,
+          "reason": "Reported undisclosed dealings with Shao contradict prior denials; regulatory scrutiny risk"
+        },
+        {
+          "headline": "President Capital Adjusts NVIDIA Price Target to $185",
+          "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d",
+          "time": "2026-12-11T13:02:33Z",
+          "sentiment": -0.25,
+          "reason": "Single-firm target cut from $220 to $185; sizeable but one analyst"
+        },
+        {
+          "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+          "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/",
+          "time": "2026-12-11T11:31:23Z",
+          "sentiment": -0.35,
+          "reason": "Congressional scrutiny over AI chip diversion to China; regulatory risk"
+        },
         {
           "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
           "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323",
           "time": "2026-12-10T22:31:57Z",
           "sentiment": -0.15,
           "reason": "Retaining hardware ownership may increase NVIDIA's capital needs and delay revenue."
-        },
-        {
-          "headline": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
-          "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26",
-          "time": "2026-12-10T13:02:49Z",
-          "sentiment": -0.4,
-          "reason": "Internal review of Taiwan shipments over possible export control violations"
-        },
-        {
-          "headline": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
-          "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction",
-          "time": "2026-12-10T12:35:40Z",
-          "sentiment": -0.2,
-          "reason": "NVIDIA-backed Nscale pauses data center construction over financing"
         }
       ]
     },
     "AMZN": {
-      "score": -0.172,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": -0.176,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
           "headline": "Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto",
@@ -80,13 +87,6 @@
           "time": "2026-12-10T19:01:31Z",
           "sentiment": -0.15,
           "reason": "Pending local regulation on delivery partners; limited immediate earnings effect"
-        },
-        {
-          "headline": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
-          "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
-          "time": "2026-12-10T11:32:49Z",
-          "sentiment": -0.15,
-          "reason": "Union pushes NYC bill regulating Amazon delivery subcontracting; vote Dec 17"
         }
       ]
     },
@@ -97,9 +97,9 @@
       "headlines": []
     },
     "META": {
-      "score": 0.111,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Meta Expands Muse AI Agent to European Union",
@@ -107,13 +107,6 @@
           "time": "2026-12-11T00:01:41Z",
           "sentiment": 0.2,
           "reason": "Muse AI agent EU rollout and hardware launch expand product reach."
-        },
-        {
-          "headline": "EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations",
-          "url": "https://www.marketscreener.com/news/eu-top-court-rejects-meta-s-appeals-over-information-requests-in-facebook-investigations-ce7850dbd18bf427",
-          "time": "2026-12-10T11:32:39Z",
-          "sentiment": -0.15,
-          "reason": "EU top court rejects Meta appeals in antitrust information-request case"
         }
       ]
     },
@@ -130,32 +123,24 @@
       "headlines": []
     },
     "MU": {
-      "score": -0.2,
+      "score": 0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Citigroup Adjusts Price Target on Micron Technology",
-          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-micron-technology-to-1-000-from-1-300-keeps-buy-rating-ce7850dbd08bf020",
-          "time": "2026-12-10T12:32:05Z",
-          "sentiment": -0.2,
-          "reason": "Citi cuts price target to $1,000 though maintains Buy rating"
+          "headline": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
+          "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324",
+          "time": "2026-12-11T11:32:20Z",
+          "sentiment": 0.3,
+          "reason": "LPDDR6 qualified samples signal progress on next-gen memory product"
         }
       ]
     },
     "LRCX": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Citigroup Adjusts Price Target on Lam Research to $335 From $435",
-          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-lam-research-to-335-from-435-keeps-buy-rating-ce7850dbd088f62d",
-          "time": "2026-12-10T12:32:57Z",
-          "sentiment": -0.2,
-          "reason": "Citi cuts price target sharply though maintains Buy rating"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "TSLA": {
       "score": 0.0,
@@ -170,16 +155,16 @@
       "headlines": []
     },
     "AMD": {
-      "score": -0.15,
+      "score": -0.4,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Citigroup Adjusts Price Target on Advanced Micro Devices to $720",
-          "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-advanced-micro-devices-to-720-from-800-keeps-buy-rating-ce7850dbd088f621",
-          "time": "2026-12-10T12:31:51Z",
-          "sentiment": -0.15,
-          "reason": "Citi lowers price target to $720 while keeping Buy rating"
+          "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
+          "url": "https://natlawreview.com/press-releases/kaplan-fox-kilsheimer-llp-alerts-investors-advanced-micro-devices-inc-amd",
+          "time": "2026-12-11T14:31:40Z",
+          "sentiment": -0.4,
+          "reason": "Investigation flags possible compliance issues with AMD-based server firmware"
         }
       ]
     }
