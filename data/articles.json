@@ -1,127 +1,5 @@
 [
   {
-    "id": "142041418",
-    "created_at": "2026-12-11T01:01:41Z",
-    "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
-    "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.1,
-        "confidence": 0.3,
-        "reason": "Closed-door congressional testimony on regulation adds mild uncertainty, no concrete outcome."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "142041414",
-    "created_at": "2026-12-11T01:01:35Z",
-    "headline": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
-    "url": "https://www.abnewswire.com/pressreleases/switches-from-microsoft-365-to-google-hit-nearly-25-times-a-typical-weekday-on-the-final-day-of-the-exchange-online-outage_854408.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Study shows customer switching after November outage; largely known, limited impact."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "142040500",
-    "created_at": "2026-12-11T00:01:41Z",
-    "headline": "Meta Expands Muse AI Agent to European Union",
-    "url": "https://www.barchart.com/story/news/9225982/wall-street-is-bullish-on-meta-stock-as-muse-ai-gains-traction",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.2,
-        "confidence": 0.3,
-        "reason": "Muse AI agent EU rollout and hardware launch expand product reach."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141893420",
-    "created_at": "2026-12-10T22:31:57Z",
-    "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
-    "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.15,
-        "confidence": 0.3,
-        "reason": "Retaining hardware ownership may increase NVIDIA's capital needs and delay revenue."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141808079",
-    "created_at": "2026-12-10T21:31:38Z",
-    "headline": "Meta Implements Reach Limits for Unlabeled AI Content",
-    "url": "https://www.newswire.com/newsroom",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.1,
-        "confidence": 0.25,
-        "reason": "Reach limits on unlabeled AI content may modestly reduce engagement."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141808073",
-    "created_at": "2026-12-10T21:31:31Z",
-    "headline": "Amazon Developing New Mobile AI Devices for 2027",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Mobile AI devices planned for 2027; no near-term financial impact."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "141808068",
-    "created_at": "2026-12-10T21:31:26Z",
-    "headline": "Lam Research and UC Berkeley Expand Partnership for Semiconductor Innovation",
-    "url": "https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "141808066",
-    "created_at": "2026-12-10T21:31:17Z",
-    "headline": "Emergent Software Achieves Microsoft Frontier Partner Specialization",
-    "url": "https://www.newswire.com/newsroom",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "142258933",
     "created_at": "2026-12-11T14:32:41Z",
     "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
@@ -421,6 +299,101 @@
     "source": "fiscal.ai",
     "market_risk": 0.02,
     "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "143022154",
+    "created_at": "2026-12-12T01:01:38Z",
+    "headline": "NVIDIA Faces Securities Class Action Lawsuits",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.5,
+        "confidence": 0.6,
+        "reason": "Multiple securities class-action suits add legal costs and overhang"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "143022151",
+    "created_at": "2026-12-12T01:01:32Z",
+    "headline": "Tesla launches public Cybercab rides in Miami",
+    "url": "https://www.einpresswire.com/article/961929159/volk-consulting-s-ilya-movshovich-outlines-miami-business-opportunities-as-tesla-launches-cybercab-rides",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Public Cybercab service expansion is incremental positive news"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142880979",
+    "created_at": "2026-12-11T22:31:31Z",
+    "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.6,
+        "confidence": 0.65,
+        "reason": "Delayed 10-Q, ineffective controls, and federal investigations are negative"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142880978",
+    "created_at": "2026-12-11T22:31:30Z",
+    "headline": "Apple Device Tree Updates Submitted for Linux Kernel",
+    "url": "https://lxer.com/module/newswire/view/370142/index.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "142880977",
+    "created_at": "2026-12-11T22:31:30Z",
+    "headline": "KeyBanc Maintains Sell Rating on Apple",
+    "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Sell rating with $250 target; mild negative, likely largely priced in"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "142794798",
+    "created_at": "2026-12-11T21:32:13Z",
+    "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
+    "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FNBIS261211P86000-US%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "AWS CEO signals feasible shift away from Nvidia, pressuring pricing power"
+      }
+    ],
     "scorer": "claude"
   }
 ]

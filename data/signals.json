@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:35:22.583727+00:00",
+  "generated_at": "2026-12-12T06:32:03.399351+00:00",
   "market_risk": 0.061,
   "tickers": {
     "SPY": {
@@ -15,10 +15,18 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "KeyBanc Maintains Sell Rating on Apple",
+          "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price",
+          "time": "2026-12-11T22:31:30Z",
+          "sentiment": -0.15,
+          "reason": "Sell rating with $250 target; mild negative, likely largely priced in"
+        }
+      ]
     },
     "MSFT": {
       "score": 0.0,
@@ -27,10 +35,31 @@
       "headlines": []
     },
     "NVDA": {
-      "score": -0.292,
-      "articles": 4,
-      "ai_articles": 4,
+      "score": -0.448,
+      "articles": 6,
+      "ai_articles": 6,
       "headlines": [
+        {
+          "headline": "NVIDIA Faces Securities Class Action Lawsuits",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
+          "time": "2026-12-12T01:01:38Z",
+          "sentiment": -0.5,
+          "reason": "Multiple securities class-action suits add legal costs and overhang"
+        },
+        {
+          "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
+          "time": "2026-12-11T22:31:31Z",
+          "sentiment": -0.6,
+          "reason": "Delayed 10-Q, ineffective controls, and federal investigations are negative"
+        },
+        {
+          "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
+          "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FNBIS261211P86000-US%22%7D",
+          "time": "2026-12-11T21:32:13Z",
+          "sentiment": -0.3,
+          "reason": "AWS CEO signals feasible shift away from Nvidia, pressuring pricing power"
+        },
         {
           "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
           "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c",
@@ -44,20 +73,6 @@
           "time": "2026-12-11T13:02:33Z",
           "sentiment": -0.25,
           "reason": "Single-firm target cut from $220 to $185; sizeable but one analyst"
-        },
-        {
-          "headline": "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
-          "url": "https://michaelwest.com.au/nvidia-boss-apologises-for-poor-judgment-about-security/",
-          "time": "2026-12-11T11:31:23Z",
-          "sentiment": -0.35,
-          "reason": "Congressional scrutiny over AI chip diversion to China; regulatory risk"
-        },
-        {
-          "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
-          "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323",
-          "time": "2026-12-10T22:31:57Z",
-          "sentiment": -0.15,
-          "reason": "Retaining hardware ownership may increase NVIDIA's capital needs and delay revenue."
         }
       ]
     },
@@ -82,18 +97,10 @@
       "headlines": []
     },
     "META": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Meta Expands Muse AI Agent to European Union",
-          "url": "https://www.barchart.com/story/news/9225982/wall-street-is-bullish-on-meta-stock-as-muse-ai-gains-traction",
-          "time": "2026-12-11T00:01:41Z",
-          "sentiment": 0.2,
-          "reason": "Muse AI agent EU rollout and hardware launch expand product reach."
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "JPM": {
       "score": 0.0,
@@ -128,10 +135,18 @@
       "headlines": []
     },
     "TSLA": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Tesla launches public Cybercab rides in Miami",
+          "url": "https://www.einpresswire.com/article/961929159/volk-consulting-s-ilya-movshovich-outlines-miami-business-opportunities-as-tesla-launches-cybercab-rides",
+          "time": "2026-12-12T01:01:32Z",
+          "sentiment": 0.15,
+          "reason": "Public Cybercab service expansion is incremental positive news"
+        }
+      ]
     },
     "ASML": {
       "score": 0.0,
