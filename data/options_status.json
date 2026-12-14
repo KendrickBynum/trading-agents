@@ -1,10 +1,29 @@
 {
-  "time": "2026-12-12T11:14:56.260282+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-14T14:35:48.333354+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "XOM270115P00155000",
+      "side": "buy",
+      "qty": 2,
+      "limit": 5.75,
+      "underlying": "XOM",
+      "notional": 1150.0,
+      "score": -0.539,
+      "factors": {
+        "trend": -0.888,
+        "levels": -0.791,
+        "flow": -0.382,
+        "pattern": -0.118
+      },
+      "reason": "PUT XOM $155 exp 2027-01-15 (32d, delta -0.51) on score -0.54; max loss $1,150",
+      "status": "order placed",
+      "order_id": "e8f1cf46-585b-4945-96fa-0814e053a4b9",
+      "book": "options",
+      "time": "2026-12-14T14:35:48.333354+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 15,

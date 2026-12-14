@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:14:53.904295+00:00",
-  "market_risk": 0.061,
+  "generated_at": "2026-12-14T14:35:32.733532+00:00",
+  "market_risk": 0.053,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,80 +15,44 @@
       "headlines": []
     },
     "AAPL": {
-      "score": -0.15,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "KeyBanc Maintains Sell Rating on Apple",
-          "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price",
-          "time": "2026-12-11T22:31:30Z",
-          "sentiment": -0.15,
-          "reason": "Sell rating with $250 target; mild negative, likely largely priced in"
-        }
-      ]
-    },
-    "MSFT": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "NVDA": {
-      "score": -0.448,
-      "articles": 6,
-      "ai_articles": 6,
-      "headlines": [
-        {
-          "headline": "NVIDIA Faces Securities Class Action Lawsuits",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
-          "time": "2026-12-12T01:01:38Z",
-          "sentiment": -0.5,
-          "reason": "Multiple securities class-action suits add legal costs and overhang"
-        },
-        {
-          "headline": "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
-          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
-          "time": "2026-12-11T22:31:31Z",
-          "sentiment": -0.6,
-          "reason": "Delayed 10-Q, ineffective controls, and federal investigations are negative"
-        },
-        {
-          "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
-          "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FNBIS261211P86000-US%22%7D",
-          "time": "2026-12-11T21:32:13Z",
-          "sentiment": -0.3,
-          "reason": "AWS CEO signals feasible shift away from Nvidia, pressuring pricing power"
-        },
-        {
-          "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
-          "url": "https://www.marketscreener.com/news/nvidia-linked-megaspeed-carried-out-business-dealings-with-shuwei-shao-despite-rejecting-involvement-ce7850d8df80f42c",
-          "time": "2026-12-11T14:32:41Z",
-          "sentiment": -0.3,
-          "reason": "Reported undisclosed dealings with Shao contradict prior denials; regulatory scrutiny risk"
-        },
-        {
-          "headline": "President Capital Adjusts NVIDIA Price Target to $185",
-          "url": "https://www.marketscreener.com/news/president-capital-adjusts-price-target-on-nvidia-to-185-from-220-ce7850d8de81f32d",
-          "time": "2026-12-11T13:02:33Z",
-          "sentiment": -0.25,
-          "reason": "Single-firm target cut from $220 to $185; sizeable but one analyst"
-        }
-      ]
-    },
-    "AMZN": {
       "score": 0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Amazon to Invest $3 Billion in Sidney, Ohio Data Center Campus",
-          "url": "https://www.moomoo.com/stock/AMZN-US?chain_id=Name1K9-3FXPhg.1lhmf80&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FALAB261113P137000-US%22%7D",
-          "time": "2026-12-11T20:02:45Z",
+          "headline": "Citigroup Raises Apple Price Target to $400",
+          "url": "https://www.marketscreener.com/news/citigroup-raises-apple-price-target-to-400-from-365-buy-rating-kept-ce7850ded98cf524",
+          "time": "2026-12-14T12:31:50Z",
           "sentiment": 0.2,
-          "reason": "$3B data center investment signals continued AI and cloud capex"
+          "reason": "Bullish price target raise with Buy rating maintained"
         }
       ]
+    },
+    "MSFT": {
+      "score": -0.3,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Microsoft Azure Experiences Major Service Outage",
+          "url": "https://www.nasdaq.com/articles/microsoft-azure-suffers-global-outage-majority-issue-resolved",
+          "time": "2026-12-14T11:31:19Z",
+          "sentiment": -0.3,
+          "reason": "Major Azure outage across regions may hurt cloud confidence"
+        }
+      ]
+    },
+    "NVDA": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
+    },
+    "AMZN": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "GOOGL": {
       "score": 0.0,
@@ -97,10 +61,18 @@
       "headlines": []
     },
     "META": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.35,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Meta Platforms Services Experience Global Outage",
+          "url": "https://themalaysianreserve.com/2026/12/14/instagram-facebook-whatsapp-recovering-from-global-outage/",
+          "time": "2026-12-14T11:35:28Z",
+          "sentiment": -0.35,
+          "reason": "Global outage disrupts core platforms; likely short-lived impact"
+        }
+      ]
     },
     "JPM": {
       "score": 0.0,
@@ -115,63 +87,79 @@
       "headlines": []
     },
     "MU": {
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400",
+          "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121",
+          "time": "2026-12-14T12:31:48Z",
+          "sentiment": -0.15,
+          "reason": "Price target cut, though Outperform rating retained"
+        }
+      ]
+    },
+    "LRCX": {
+      "score": -0.3,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "HSBC Adjusts Price Target on Lam Research to $204 From $309",
+          "url": "https://www.marketscreener.com/news/hsbc-adjusts-price-target-on-lam-research-to-204-from-309-ce7850ded980fe21",
+          "time": "2026-12-14T13:01:58Z",
+          "sentiment": -0.3,
+          "reason": "Large price target cut signals analyst downgrade of outlook"
+        }
+      ]
+    },
+    "TSLA": {
+      "score": -0.175,
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "Tesla Faces Regulatory Impasse for FSD in South Korea",
+          "url": "https://www.basenor.com/blogs/news/south-korea-stalls-fsd-approval-for-china-built-teslas-over-missing-nhtsa-data",
+          "time": "2026-12-14T02:01:35Z",
+          "sentiment": -0.4,
+          "reason": "South Korea FSD approval blocked; delays a key overseas market"
+        },
+        {
+          "headline": "Tesla Releases Assisted Driving Safety Data in Europe",
+          "url": "https://www.basenor.com/blogs/news/tesla-europe-claims-fsd-is-3x-safer-than-manual-driving-in-eu-data",
+          "time": "2026-12-14T02:01:35Z",
+          "sentiment": 0.2,
+          "reason": "Safety data may support EU approval; modest positive for regulatory path"
+        }
+      ]
+    },
+    "ASML": {
       "score": 0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory",
-          "url": "https://www.marketscreener.com/news/micron-technology-to-dispatch-qualified-samples-of-lpddr6-memory-ce7850d8df8df324",
-          "time": "2026-12-11T11:32:20Z",
+          "headline": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+          "url": "https://www.marketscreener.com/news/asml-supplier-sindhauser-materials-removed-from-china-sanctions-list-ce7850d9d08dff2c",
+          "time": "2026-12-14T13:01:40Z",
           "sentiment": 0.3,
-          "reason": "LPDDR6 qualified samples signal progress on next-gen memory product"
+          "reason": "Supplier relieved of China sanctions eases supply chain risk"
         }
       ]
     },
-    "LRCX": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "TSLA": {
-      "score": 0.15,
+    "AMD": {
+      "score": -0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Tesla launches public Cybercab rides in Miami",
-          "url": "https://www.einpresswire.com/article/961929159/volk-consulting-s-ilya-movshovich-outlines-miami-business-opportunities-as-tesla-launches-cybercab-rides",
-          "time": "2026-12-12T01:01:32Z",
-          "sentiment": 0.15,
-          "reason": "Public Cybercab service expansion is incremental positive news"
-        }
-      ]
-    },
-    "ASML": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "AMD": {
-      "score": -0.118,
-      "articles": 2,
-      "ai_articles": 2,
-      "headlines": [
-        {
-          "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface",
-          "url": "https://www.quantisnow.com/insight/sabi-builds-on-device-ai-models-for-brain-computer-interfaces-powered-by-6825477",
-          "time": "2026-12-11T19:02:01Z",
-          "sentiment": 0.2,
-          "reason": "Partnership adds Ryzen AI use case, but niche and likely minor near-term revenue impact"
-        },
-        {
-          "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
-          "url": "https://natlawreview.com/press-releases/kaplan-fox-kilsheimer-llp-alerts-investors-advanced-micro-devices-inc-amd",
-          "time": "2026-12-11T14:31:40Z",
-          "sentiment": -0.4,
-          "reason": "Investigation flags possible compliance issues with AMD-based server firmware"
+          "headline": "BofA Global Research Adjusts AMD Price Target",
+          "url": "https://www.moomoo.com/hans/news/flash/1007519053/advanced-micro-devices-bofa-global-research-cuts-price-objective-to",
+          "time": "2026-12-14T12:31:30Z",
+          "sentiment": -0.2,
+          "reason": "Substantial price target cut signals weaker analyst outlook"
         }
       ]
     }
