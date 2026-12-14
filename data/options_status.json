@@ -1,27 +1,40 @@
 {
-  "time": "2026-12-14T14:35:48.333354+00:00",
+  "time": "2026-12-14T15:35:25.500518+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-14T14:35:49.824003169Z",
+      "book": "options",
       "symbol": "XOM270115P00155000",
       "side": "buy",
-      "qty": 2,
-      "limit": 5.75,
-      "underlying": "XOM",
-      "notional": 1150.0,
-      "score": -0.539,
-      "factors": {
-        "trend": -0.888,
-        "levels": -0.791,
-        "flow": -0.382,
-        "pattern": -0.118
-      },
-      "reason": "PUT XOM $155 exp 2027-01-15 (32d, delta -0.51) on score -0.54; max loss $1,150",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "e8f1cf46-585b-4945-96fa-0814e053a4b9",
+      "qty": 2.0,
+      "price": 5.6,
+      "notional": 1120.0,
+      "reason": "PUT XOM $155 exp 2027-01-15 (32d, delta -0.51) on score -0.54; max loss $1,150",
+      "underlying": "XOM"
+    },
+    {
+      "symbol": "NVDA270122P00135000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 12.85,
+      "underlying": "NVDA",
+      "notional": 1285.0,
+      "score": -0.381,
+      "factors": {
+        "trend": -1.0,
+        "levels": 0.0,
+        "flow": -0.283,
+        "pattern": -0.122
+      },
+      "reason": "PUT NVDA $135 exp 2027-01-22 (39d, delta -0.57) on score -0.38; max loss $1,285",
+      "status": "order placed",
+      "order_id": "c130fcec-6243-48a4-8e13-547f3751731c",
       "book": "options",
-      "time": "2026-12-14T14:35:48.333354+00:00"
+      "time": "2026-12-14T15:35:25.500518+00:00"
     }
   ],
   "options_level": 3,

@@ -950,5 +950,18 @@
     "reason": "take profit (+91%)",
     "underlying": "XOM",
     "realized_pl": 1210.0
+  },
+  {
+    "time": "2026-12-14T14:35:49.824003169Z",
+    "book": "options",
+    "symbol": "XOM270115P00155000",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "e8f1cf46-585b-4945-96fa-0814e053a4b9",
+    "qty": 2.0,
+    "price": 5.6,
+    "notional": 1120.0,
+    "reason": "PUT XOM $155 exp 2027-01-15 (32d, delta -0.51) on score -0.54; max loss $1,150",
+    "underlying": "XOM"
   }
 ]
