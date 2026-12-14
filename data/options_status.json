@@ -1,40 +1,40 @@
 {
-  "time": "2026-12-14T15:35:25.500518+00:00",
+  "time": "2026-12-14T16:35:27.099888+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-14T14:35:49.824003169Z",
+      "time": "2026-12-14T15:45:26.626541Z",
       "book": "options",
-      "symbol": "XOM270115P00155000",
-      "side": "buy",
-      "status": "filled",
-      "order_id": "e8f1cf46-585b-4945-96fa-0814e053a4b9",
-      "qty": 2.0,
-      "price": 5.6,
-      "notional": 1120.0,
-      "reason": "PUT XOM $155 exp 2027-01-15 (32d, delta -0.51) on score -0.54; max loss $1,150",
-      "underlying": "XOM"
-    },
-    {
       "symbol": "NVDA270122P00135000",
       "side": "buy",
-      "qty": 1,
-      "limit": 12.85,
-      "underlying": "NVDA",
-      "notional": 1285.0,
-      "score": -0.381,
-      "factors": {
-        "trend": -1.0,
-        "levels": 0.0,
-        "flow": -0.283,
-        "pattern": -0.122
-      },
-      "reason": "PUT NVDA $135 exp 2027-01-22 (39d, delta -0.57) on score -0.38; max loss $1,285",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "c130fcec-6243-48a4-8e13-547f3751731c",
+      "qty": 1.0,
+      "price": 12.8,
+      "notional": 1280.0,
+      "reason": "PUT NVDA $135 exp 2027-01-22 (39d, delta -0.57) on score -0.38; max loss $1,285",
+      "underlying": "NVDA"
+    },
+    {
+      "symbol": "GOOGL270108P00275000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 12.1,
+      "underlying": "GOOGL",
+      "notional": 1210.0,
+      "score": -0.453,
+      "factors": {
+        "trend": -0.951,
+        "levels": -0.745,
+        "flow": -0.334,
+        "pattern": 0.174
+      },
+      "reason": "PUT GOOGL $275 exp 2027-01-08 (25d, delta -0.53) on score -0.45; max loss $1,210",
+      "status": "order placed",
+      "order_id": "a644dc3f-8b3c-4d14-a622-e34f278e9ed0",
       "book": "options",
-      "time": "2026-12-14T15:35:25.500518+00:00"
+      "time": "2026-12-14T16:35:27.099888+00:00"
     }
   ],
   "options_level": 3,

@@ -253,5 +253,49 @@
       }
     ],
     "scorer": "claude"
+  },
+  {
+    "id": "143724782",
+    "created_at": "2026-12-14T16:02:11Z",
+    "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-micron-technology-to-1-080-from-1-200-ce7850ded888f426",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Morgan Stanley cut price target by about 10%; still well above current levels"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "143723978",
+    "created_at": "2026-12-14T16:01:47Z",
+    "headline": "Haven Expands Security Capabilities Across Microsoft 365 Ecosystem",
+    "url": "https://www.prnewswire.com/news-releases/haven-expands-ai-powered-security-across-microsoft-edge-outlook-and-security-copilot-302966743.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "143723972",
+    "created_at": "2026-12-14T16:01:22Z",
+    "headline": "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware",
+    "url": "https://www.morningstar.com/news/globe-newswire/9895156/exascale-announces-approximately-59-million-in-three-year-gpu-compute-agreements-with-fluxion-ai",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.1,
+        "confidence": 0.15,
+        "reason": "Small third-party GPU compute deal; minimal direct revenue impact to NVIDIA"
+      }
+    ],
+    "scorer": "claude"
   }
 ]
