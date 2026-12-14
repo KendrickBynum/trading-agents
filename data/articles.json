@@ -297,5 +297,59 @@
       }
     ],
     "scorer": "claude"
+  },
+  {
+    "id": "143886844",
+    "created_at": "2026-12-14T19:02:18Z",
+    "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/helmerich-payne-inc-jpmorgan-chase-gibt-eine-verkaufsbewertung-ab-ce7850d9d081ff2c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "143886816",
+    "created_at": "2026-12-14T19:02:04Z",
+    "headline": "Oova Integrates Apple Health Data",
+    "url": "https://www.prnewswire.com/news-releases/oova-adds-apple-health-whoop-and-google-health-connect-data-to-its-hormone-intelligence-platform-302966061.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "143886814",
+    "created_at": "2026-12-14T19:02:04Z",
+    "headline": "US Supreme Court Declines to Hear Apple-Masimo Patent Dispute",
+    "url": "https://www.marketscreener.com/news/apple-watch-import-ban-case-turned-down-by-us-supreme-court-reuters-reports-ce7850deda8dfe20",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Removes Masimo patent uncertainty; the import ban was already in place"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "143886807",
+    "created_at": "2026-12-14T19:01:57Z",
+    "headline": "Micron Technology Officer Proposes Sale of Common Stock",
+    "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": -0.05,
+        "confidence": 0.2,
+        "reason": "Routine officer Form 144 sale; small share count, limited signal"
+      }
+    ],
+    "scorer": "claude"
   }
 ]

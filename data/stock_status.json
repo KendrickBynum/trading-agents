@@ -1,8 +1,22 @@
 {
-  "time": "2026-12-14T18:35:26.592036+00:00",
+  "time": "2026-12-14T19:35:39.708401+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "time": "2026-12-14T19:28:10.330652Z",
+      "book": "stock",
+      "symbol": "AAPL",
+      "side": "sell",
+      "status": "filled",
+      "order_id": "6ad9151e-2d1f-4af7-8619-27593178f9f2",
+      "qty": 21.0,
+      "price": 332.02,
+      "notional": 6972.42,
+      "reason": "trailing stop hit (fell from its high)",
+      "realized_pl": -391.72
+    }
+  ],
   "buy_threshold": 0.399,
   "exit_threshold": -0.325,
   "trailing_stop_atr": 3.0,

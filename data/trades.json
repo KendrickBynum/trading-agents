@@ -989,5 +989,18 @@
     "notional": 1185.0,
     "reason": "PUT GOOGL $275 exp 2027-01-08 (25d, delta -0.53) on score -0.45; max loss $1,210",
     "underlying": "GOOGL"
+  },
+  {
+    "time": "2026-12-14T19:28:10.330652Z",
+    "book": "stock",
+    "symbol": "AAPL",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "6ad9151e-2d1f-4af7-8619-27593178f9f2",
+    "qty": 21.0,
+    "price": 332.02,
+    "notional": 6972.42,
+    "reason": "trailing stop hit (fell from its high)",
+    "realized_pl": -391.72
   }
 ]
