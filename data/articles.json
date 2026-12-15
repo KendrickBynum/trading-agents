@@ -1,59 +1,5 @@
 [
   {
-    "id": "143886844",
-    "created_at": "2026-12-14T19:02:18Z",
-    "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/helmerich-payne-inc-jpmorgan-chase-gibt-eine-verkaufsbewertung-ab-ce7850d9d081ff2c",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "143886816",
-    "created_at": "2026-12-14T19:02:04Z",
-    "headline": "Oova Integrates Apple Health Data",
-    "url": "https://www.prnewswire.com/news-releases/oova-adds-apple-health-whoop-and-google-health-connect-data-to-its-hormone-intelligence-platform-302966061.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "143886814",
-    "created_at": "2026-12-14T19:02:04Z",
-    "headline": "US Supreme Court Declines to Hear Apple-Masimo Patent Dispute",
-    "url": "https://www.marketscreener.com/news/apple-watch-import-ban-case-turned-down-by-us-supreme-court-reuters-reports-ce7850deda8dfe20",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.15,
-        "confidence": 0.3,
-        "reason": "Removes Masimo patent uncertainty; the import ban was already in place"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "143886807",
-    "created_at": "2026-12-14T19:01:57Z",
-    "headline": "Micron Technology Officer Proposes Sale of Common Stock",
-    "url": "https://www.moomoo.com/stock/MU-US?chain_id=Name1K9-3FXPhg.1li0bl0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FMSTU-US%22%7D",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": -0.05,
-        "confidence": 0.2,
-        "reason": "Routine officer Form 144 sale; small share count, limited signal"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "144236162",
     "created_at": "2026-12-15T03:02:06Z",
     "headline": "BofA Securities Maintains Buy Rating on Lam Research",
@@ -590,6 +536,60 @@
         "reason": "US manufacturing milestone is modestly positive but largely expected news"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "144816009",
+    "created_at": "2026-12-15T19:01:45Z",
+    "headline": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
+    "url": "https://www.moomoo.com/news/post/1007655528/apple-google-executing-app-store-commitments-effectively-uk-regulator-says",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": 0.1,
+        "confidence": 0.3,
+        "reason": "Regulator confirms Apple meeting App Store commitments; reduces regulatory overhang modestly."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "144816008",
+    "created_at": "2026-12-15T19:01:42Z",
+    "headline": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
+    "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.2,
+        "confidence": 0.4,
+        "reason": "Ultra-fast delivery expansion to 300+ communities supports logistics growth; likely modest."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "144816007",
+    "created_at": "2026-12-15T19:01:41Z",
+    "headline": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
+    "url": "https://www.prnewswire.com/news-releases/hyperquake-delivers-immersive-experience-design-for-microsoft-experience-center-one-302967430.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.01,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "144816004",
+    "created_at": "2026-12-15T19:01:35Z",
+    "headline": "Chase Announces Q1 2027 Rewards Categories for Freedom Credit Cards",
+    "url": "https://www.barchart.com/press-releases/9288683/chase-freedom-offers-5-cash-back-on-grocery-stores-and-top-streaming-services-in-q1-2027",
+    "source": "fiscal.ai",
+    "market_risk": 0.01,
+    "impacts": [],
     "scorer": "claude"
   }
 ]

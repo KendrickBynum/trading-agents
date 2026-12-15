@@ -1,21 +1,27 @@
 {
-  "time": "2026-12-15T18:35:29.323767+00:00",
+  "time": "2026-12-15T19:35:27.839367+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-15T17:35:24.083191045Z",
+      "symbol": "AMZN270115P00260000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 13.4,
+      "underlying": "AMZN",
+      "notional": 1340.0,
+      "score": -0.393,
+      "factors": {
+        "trend": -0.376,
+        "levels": -0.535,
+        "flow": -0.325,
+        "pattern": -0.354
+      },
+      "reason": "PUT AMZN $260 exp 2027-01-15 (31d, delta -0.55) on score -0.39; max loss $1,340",
+      "status": "order placed",
+      "order_id": "49945b42-b661-4a46-a501-fcfcb9ea2ac5",
       "book": "options",
-      "symbol": "XOM270115P00155000",
-      "side": "sell",
-      "status": "filled",
-      "order_id": "245f3e7a-3424-4a6f-892d-401e7b9d0379",
-      "qty": 2.0,
-      "price": 8.5,
-      "notional": 1700.0,
-      "reason": "take profit (+52%)",
-      "underlying": "XOM",
-      "realized_pl": 580.0
+      "time": "2026-12-15T19:35:27.839367+00:00"
     }
   ],
   "options_level": 3,
