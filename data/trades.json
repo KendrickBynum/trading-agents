@@ -1002,5 +1002,24 @@
     "notional": 6972.42,
     "reason": "trailing stop hit (fell from its high)",
     "realized_pl": -391.72
+  },
+  {
+    "time": "2026-12-15T15:29:14.450359+00:00",
+    "symbol": "AMZN",
+    "side": "sell",
+    "reason": "signals turned negative (-0.44)",
+    "score": -0.439,
+    "factors": {
+      "trend": -0.347,
+      "levels": -0.75,
+      "flow": -0.313,
+      "pattern": -0.393
+    },
+    "news_score": 0.0,
+    "notional": 3828.53,
+    "realized_pl": -43.73,
+    "status": "submitted",
+    "order_id": "82a369da-51fe-4b34-b023-35c6bc82c0e8",
+    "book": "stock"
   }
 ]
