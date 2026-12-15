@@ -591,5 +591,22 @@
     "market_risk": 0.01,
     "impacts": [],
     "scorer": "claude"
+  },
+  {
+    "id": "144919046",
+    "created_at": "2026-12-15T20:01:32Z",
+    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+    "url": "https://www.moomoo.com/news/flash/1007637126/jpmorgan-chase-co-credit-card-charge-off-rate-1-47",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.0,
+        "confidence": 0.2,
+        "reason": "Routine monthly charge-off disclosure; no clear surprise versus expectations"
+      }
+    ],
+    "scorer": "claude"
   }
 ]
