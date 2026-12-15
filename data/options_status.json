@@ -1,8 +1,22 @@
 {
-  "time": "2026-12-15T16:35:32.878985+00:00",
+  "time": "2026-12-15T17:35:23.359118+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "XOM270115P00155000",
+      "side": "sell",
+      "reason": "take profit (+52%)",
+      "qty": 2,
+      "underlying": "XOM",
+      "notional": 1700.0,
+      "status": "order placed",
+      "order_id": "245f3e7a-3424-4a6f-892d-401e7b9d0379",
+      "limit": 8.45,
+      "book": "options",
+      "time": "2026-12-15T17:35:23.359118+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 15,
