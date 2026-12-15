@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:47:42.197709+00:00",
-  "market_risk": 0.052,
+  "generated_at": "2026-12-15T14:35:23.159717+00:00",
+  "market_risk": 0.068,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,10 +15,17 @@
       "headlines": []
     },
     "AAPL": {
-      "score": -0.021,
+      "score": 0.19,
       "articles": 3,
       "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Apple Launches Apple Intelligence in China with Alibaba Integration",
+          "url": "https://www.moomoo.com/hans/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone",
+          "time": "2026-12-15T11:31:31Z",
+          "sentiment": 0.3,
+          "reason": "Apple Intelligence China launch with Alibaba removes key regulatory-access overhang"
+        },
         {
           "headline": "Apple Delays Release of AI Features for Apple Watch",
           "url": "https://www.marketscreener.com/news/apple-delays-two-ai-features-for-apple-watches-designed-to-listen-in-on-conversations-ce7850dedd8bf721",
@@ -32,35 +39,35 @@
           "time": "2026-12-14T19:02:04Z",
           "sentiment": 0.15,
           "reason": "Removes Masimo patent uncertainty; the import ban was already in place"
-        },
-        {
-          "headline": "Citigroup Raises Apple Price Target to $400",
-          "url": "https://www.marketscreener.com/news/citigroup-raises-apple-price-target-to-400-from-365-buy-rating-kept-ce7850ded98cf524",
-          "time": "2026-12-14T12:31:50Z",
-          "sentiment": 0.2,
-          "reason": "Bullish price target raise with Buy rating maintained"
         }
       ]
     },
     "MSFT": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Microsoft Azure Experiences Major Service Outage",
-          "url": "https://www.nasdaq.com/articles/microsoft-azure-suffers-global-outage-majority-issue-resolved",
-          "time": "2026-12-14T11:31:19Z",
-          "sentiment": -0.3,
-          "reason": "Major Azure outage across regions may hurt cloud confidence"
-        }
-      ]
-    },
-    "NVDA": {
       "score": 0.0,
       "articles": 0,
       "ai_articles": 0,
       "headlines": []
+    },
+    "NVDA": {
+      "score": 0.044,
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe",
+          "time": "2026-12-15T12:31:44Z",
+          "sentiment": 0.3,
+          "reason": "Large European AI deployment using NVIDIA GPUs; positive demand signal."
+        },
+        {
+          "headline": "NVIDIA Extends Payment Terms for Key Cloud Partners",
+          "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721",
+          "time": "2026-12-15T11:32:04Z",
+          "sentiment": -0.2,
+          "reason": "Delayed customer payments raise receivables risk and may signal softer demand"
+        }
+      ]
     },
     "AMZN": {
       "score": 0.0,
@@ -75,23 +82,23 @@
       "headlines": []
     },
     "META": {
-      "score": -0.242,
+      "score": -0.167,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Meta Platforms Fined \u20ac275 Million by French Competition Authority",
+          "url": "https://www.moomoo.com/hans/news/post/1007632547/meta-fined-275-million-euros-in-france-for-abusing-dominant",
+          "time": "2026-12-15T11:31:37Z",
+          "sentiment": -0.15,
+          "reason": "EU-style competition fine; small relative to Meta's size, regulatory overhang"
+        },
         {
           "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
           "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425",
           "time": "2026-12-15T00:02:16Z",
           "sentiment": -0.2,
           "reason": "UK regulatory mandate on WhatsApp AI interoperability; compliance cost and scrutiny"
-        },
-        {
-          "headline": "Meta Platforms Services Experience Global Outage",
-          "url": "https://themalaysianreserve.com/2026/12/14/instagram-facebook-whatsapp-recovering-from-global-outage/",
-          "time": "2026-12-14T11:35:28Z",
-          "sentiment": -0.35,
-          "reason": "Global outage disrupts core platforms; likely short-lived impact"
         }
       ]
     },
@@ -102,15 +109,23 @@
       "headlines": []
     },
     "XOM": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "ExxonMobil Warns US Senators Windfall Tax Could Increase Energy Costs",
+          "url": "https://www.marketscreener.com/news/exxonmobil-warns-us-senators-windfall-tax-could-increase-energy-costs-ce7850ded088f024",
+          "time": "2026-12-15T11:32:17Z",
+          "sentiment": -0.2,
+          "reason": "Lobbying against windfall tax; tax not yet enacted, so impact is speculative"
+        }
+      ]
     },
     "MU": {
-      "score": -0.247,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.3,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
@@ -118,20 +133,13 @@
           "time": "2026-12-14T16:02:11Z",
           "sentiment": -0.3,
           "reason": "Morgan Stanley cut price target by about 10%; still well above current levels"
-        },
-        {
-          "headline": "Wedbush Cuts Price Target on Micron Technology to $1,200 From $1,400",
-          "url": "https://www.marketscreener.com/news/wedbush-cuts-price-target-on-micron-technology-to-1-200-from-1-400-keeps-outperform-rating-ce7850ded98bf121",
-          "time": "2026-12-14T12:31:48Z",
-          "sentiment": -0.15,
-          "reason": "Price target cut, though Outperform rating retained"
         }
       ]
     },
     "LRCX": {
-      "score": 0.058,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "BofA Securities Maintains Buy Rating on Lam Research",
@@ -139,54 +147,62 @@
           "time": "2026-12-15T03:02:06Z",
           "sentiment": 0.2,
           "reason": "Routine Buy reaffirmation with $220 target; mildly supportive"
-        },
-        {
-          "headline": "HSBC Adjusts Price Target on Lam Research to $204 From $309",
-          "url": "https://www.marketscreener.com/news/hsbc-adjusts-price-target-on-lam-research-to-204-from-309-ce7850ded980fe21",
-          "time": "2026-12-14T13:01:58Z",
-          "sentiment": -0.3,
-          "reason": "Large price target cut signals analyst downgrade of outlook"
         }
       ]
     },
     "TSLA": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
-    },
-    "ASML": {
-      "score": 0.3,
+      "score": 0.5,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
-          "url": "https://www.marketscreener.com/news/asml-supplier-sindhauser-materials-removed-from-china-sanctions-list-ce7850d9d08dff2c",
-          "time": "2026-12-14T13:01:40Z",
-          "sentiment": 0.3,
-          "reason": "Supplier relieved of China sanctions eases supply chain risk"
+          "headline": "Tesla Assisted Driving Receives EU-Wide Approval",
+          "url": "https://www.marketscreener.com/news/tesla-says-eu-countries-approve-assisted-driving-shares-up-pre-bell-ce7850ded181ff22",
+          "time": "2026-12-15T11:33:07Z",
+          "sentiment": 0.5,
+          "reason": "EU-wide approval of assisted driving expands Tesla's addressable market."
+        }
+      ]
+    },
+    "ASML": {
+      "score": -0.457,
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "Bank of America Updates ASML Forecasts Amid Memory Downturn Concerns",
+          "url": "https://www.marketscreener.com/news/bofa-updates-asml-forecasts-amid-fy28-memory-downturn-concerns-ce7850ded08cf421",
+          "time": "2026-12-15T14:02:14Z",
+          "sentiment": -0.5,
+          "reason": "Lowered 2028 forecasts and memory downturn concerns weigh on outlook."
+        },
+        {
+          "headline": "UBS Lowers Price Target for ASML",
+          "url": "https://www.finanzen.ch/analyse/asml-nv-buy-1125440",
+          "time": "2026-12-15T13:01:39Z",
+          "sentiment": -0.4,
+          "reason": "Large price target cut, though the Buy rating is maintained."
         }
       ]
     },
     "AMD": {
-      "score": 0.068,
+      "score": -0.108,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "DZ Bank Adjusts AMD Fair Value Target",
+          "url": "https://www.finanzen.ch/analyse/amd-advanced-micro-devices--kaufen-1125449",
+          "time": "2026-12-15T12:31:48Z",
+          "sentiment": -0.2,
+          "reason": "Fair value target cut from $620 to $550, still rated Buy."
+        },
         {
           "headline": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
           "url": "https://www.moomoo.com/news/post/1007526069/stifel-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains",
           "time": "2026-12-14T22:31:36Z",
           "sentiment": 0.2,
           "reason": "Routine Buy reaffirmation with $725 target; mildly supportive"
-        },
-        {
-          "headline": "BofA Global Research Adjusts AMD Price Target",
-          "url": "https://www.moomoo.com/hans/news/flash/1007519053/advanced-micro-devices-bofa-global-research-cuts-price-objective-to",
-          "time": "2026-12-14T12:31:30Z",
-          "sentiment": -0.2,
-          "reason": "Substantial price target cut signals weaker analyst outlook"
         }
       ]
     }
