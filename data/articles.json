@@ -61,16 +61,6 @@
     "scorer": "claude"
   },
   {
-    "id": "145075031",
-    "created_at": "2026-12-15T21:31:34Z",
-    "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
-    "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "145521894",
     "created_at": "2026-12-16T14:32:11Z",
     "headline": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
@@ -549,6 +539,23 @@
         "sentiment": -0.3,
         "confidence": 0.4,
         "reason": "Price target halved to $250 despite maintained Buy rating"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "146018146",
+    "created_at": "2026-12-16T21:32:48Z",
+    "headline": "Four US States File Lawsuit Against Meta and Other AI Firms",
+    "url": "https://www.marketscreener.com/news/four-states-sue-anthropic-meta-other-ai-firms-to-suspend-advanced-model-development-ce7850dcda8bf72c",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.4,
+        "confidence": 0.5,
+        "reason": "State lawsuit seeking to suspend AI development raises regulatory and legal risk"
       }
     ],
     "scorer": "claude"
