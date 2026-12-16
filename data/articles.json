@@ -1,22 +1,5 @@
 [
   {
-    "id": "144919046",
-    "created_at": "2026-12-15T20:01:32Z",
-    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
-    "url": "https://www.moomoo.com/news/flash/1007637126/jpmorgan-chase-co-credit-card-charge-off-rate-1-47",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": 0.0,
-        "confidence": 0.2,
-        "reason": "Routine monthly charge-off disclosure; no clear surprise versus expectations"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "145358967",
     "created_at": "2026-12-16T03:01:42Z",
     "headline": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
@@ -549,6 +532,23 @@
         "sentiment": 0.05,
         "confidence": 0.1,
         "reason": "Third-party integration with Amazon Key; minor and largely priced in"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "145895884",
+    "created_at": "2026-12-16T20:01:36Z",
+    "headline": "Analyst CJ Muse Adjusts Lam Research Price Target",
+    "url": "https://www.moomoo.com/hans/news/post/1007789070/cantor-fitzgerald-maintains-lam-research-lrcxus-with-buy-rating-cuts",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "LRCX",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Price target halved to $250 despite maintained Buy rating"
       }
     ],
     "scorer": "claude"
