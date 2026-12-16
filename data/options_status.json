@@ -1,36 +1,8 @@
 {
-  "time": "2026-12-16T16:35:27.764145+00:00",
+  "time": "2026-12-16T17:35:23.857862+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [
-    {
-      "time": "2026-12-16T15:40:58.028157Z",
-      "book": "options",
-      "symbol": "AMZN270115P00260000",
-      "side": "sell",
-      "status": "filled",
-      "order_id": "e6bb4017-1614-414c-a8cd-d031ccd89679",
-      "qty": 1.0,
-      "price": 17.75,
-      "notional": 1775.0,
-      "reason": "signals turned against the put (+0.09)",
-      "underlying": "AMZN",
-      "realized_pl": 440.0
-    },
-    {
-      "symbol": "NVDA270122P00135000",
-      "side": "sell",
-      "reason": "take profit (+51%)",
-      "qty": 1,
-      "underlying": "NVDA",
-      "notional": 1930.0,
-      "status": "order placed",
-      "order_id": "a4287968-5e7e-4e26-a681-f018a588840d",
-      "limit": 19.5,
-      "book": "options",
-      "time": "2026-12-16T16:35:27.764145+00:00"
-    }
-  ],
+  "last_actions": [],
   "options_level": 3,
   "learned": {
     "closed_trades": 17,
