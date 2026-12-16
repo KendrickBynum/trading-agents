@@ -1,8 +1,22 @@
 {
-  "time": "2026-12-16T14:35:42.354348+00:00",
+  "time": "2026-12-16T15:35:26.316407+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AMZN270115P00260000",
+      "side": "sell",
+      "reason": "signals turned against the put (+0.09)",
+      "qty": 1,
+      "underlying": "AMZN",
+      "notional": 1755.0,
+      "status": "order placed",
+      "order_id": "e6bb4017-1614-414c-a8cd-d031ccd89679",
+      "limit": 17.75,
+      "book": "options",
+      "time": "2026-12-16T15:35:26.316407+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 16,
