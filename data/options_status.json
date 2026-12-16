@@ -1,22 +1,10 @@
 {
-  "time": "2026-12-15T20:35:29.363590+00:00",
-  "halts": [],
-  "alerts": [],
-  "last_actions": [
-    {
-      "time": "2026-12-15T19:38:05.508423Z",
-      "book": "options",
-      "symbol": "AMZN270115P00260000",
-      "side": "buy",
-      "status": "filled",
-      "order_id": "49945b42-b661-4a46-a501-fcfcb9ea2ac5",
-      "qty": 1.0,
-      "price": 13.35,
-      "notional": 1335.0,
-      "reason": "PUT AMZN $260 exp 2027-01-15 (31d, delta -0.55) on score -0.39; max loss $1,340",
-      "underlying": "AMZN"
-    }
+  "time": "2026-12-16T06:32:36.127046+00:00",
+  "halts": [
+    "Market closed"
   ],
+  "alerts": [],
+  "last_actions": [],
   "options_level": 3,
   "learned": {
     "closed_trades": 16,
