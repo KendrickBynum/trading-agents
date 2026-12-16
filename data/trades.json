@@ -1048,5 +1048,19 @@
     "notional": 1335.0,
     "reason": "PUT AMZN $260 exp 2027-01-15 (31d, delta -0.55) on score -0.39; max loss $1,340",
     "underlying": "AMZN"
+  },
+  {
+    "time": "2026-12-16T15:40:58.028157Z",
+    "book": "options",
+    "symbol": "AMZN270115P00260000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "e6bb4017-1614-414c-a8cd-d031ccd89679",
+    "qty": 1.0,
+    "price": 17.75,
+    "notional": 1775.0,
+    "reason": "signals turned against the put (+0.09)",
+    "underlying": "AMZN",
+    "realized_pl": 440.0
   }
 ]

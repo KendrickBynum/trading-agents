@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:35:22.720764+00:00",
-  "market_risk": 0.054,
+  "generated_at": "2026-12-16T16:35:20.080100+00:00",
+  "market_risk": 0.046,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,10 +15,17 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.268,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+          "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+          "time": "2026-12-16T16:01:38Z",
+          "sentiment": 0.3,
+          "reason": "Large US-made supply commitment supports Apple's supply chain and policy positioning"
+        },
         {
           "headline": "Apple Expands Siri AI Capabilities and Language Support",
           "url": "https://www.varindia.com/news/apple-expands-siri-ai-capabilities-across-apps-and-devices-with-27-3-updates",
@@ -29,10 +36,18 @@
       ]
     },
     "MSFT": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.3,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+          "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
+          "time": "2026-12-16T16:01:39Z",
+          "sentiment": -0.3,
+          "reason": "Disclosed AI agent security lapses could raise reputational and regulatory concerns"
+        }
+      ]
     },
     "NVDA": {
       "score": -0.168,
@@ -115,10 +130,17 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.5,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.451,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+          "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+          "time": "2026-12-16T16:01:38Z",
+          "sentiment": 0.4,
+          "reason": "$8.5B committed Apple memory order is a meaningful demand win for Micron"
+        },
         {
           "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
           "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html",
@@ -147,10 +169,18 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Deloitte and AMD Announce Strategic Relationship",
+          "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
+          "time": "2026-12-16T16:01:47Z",
+          "sentiment": 0.2,
+          "reason": "Enterprise AI partnership with Deloitte is modestly positive, not material"
+        }
+      ]
     }
   },
   "scorer": "claude",
