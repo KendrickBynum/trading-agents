@@ -34,33 +34,6 @@
     "scorer": "claude"
   },
   {
-    "id": "145355833",
-    "created_at": "2026-12-16T01:01:31Z",
-    "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
-    "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "145355408",
-    "created_at": "2026-12-16T00:01:32Z",
-    "headline": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
-    "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Coordinated Teamsters walkouts; limited operational disruption likely"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "145521894",
     "created_at": "2026-12-16T14:32:11Z",
     "headline": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
@@ -556,6 +529,40 @@
         "sentiment": -0.4,
         "confidence": 0.5,
         "reason": "State lawsuit seeking to suspend AI development raises regulatory and legal risk"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "146239342",
+    "created_at": "2026-12-17T01:01:24Z",
+    "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
+    "url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "Product rollout of AI agent on smart glasses; incremental, modest near-term impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "146099168",
+    "created_at": "2026-12-16T22:31:43Z",
+    "headline": "ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq",
+    "url": "https://www.rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "XOM",
+        "sentiment": 0.25,
+        "confidence": 0.35,
+        "reason": "Preliminary deal to resume Iraq upstream operations; potential growth but not yet firm"
       }
     ],
     "scorer": "claude"
