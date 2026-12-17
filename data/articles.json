@@ -1,22 +1,5 @@
 [
   {
-    "id": "146018146",
-    "created_at": "2026-12-16T21:32:48Z",
-    "headline": "Four US States File Lawsuit Against Meta and Other AI Firms",
-    "url": "https://www.marketscreener.com/news/four-states-sue-anthropic-meta-other-ai-firms-to-suspend-advanced-model-development-ce7850dcda8bf72c",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.4,
-        "confidence": 0.5,
-        "reason": "State lawsuit seeking to suspend AI development raises regulatory and legal risk"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "146239342",
     "created_at": "2026-12-17T01:01:24Z",
     "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
@@ -29,23 +12,6 @@
         "sentiment": 0.2,
         "confidence": 0.3,
         "reason": "Product rollout of AI agent on smart glasses; incremental, modest near-term impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "146099168",
-    "created_at": "2026-12-16T22:31:43Z",
-    "headline": "ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq",
-    "url": "https://www.rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "XOM",
-        "sentiment": 0.25,
-        "confidence": 0.35,
-        "reason": "Preliminary deal to resume Iraq upstream operations; potential growth but not yet firm"
       }
     ],
     "scorer": "claude"
@@ -536,6 +502,74 @@
     "source": "fiscal.ai",
     "market_risk": 0.0,
     "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "147164200",
+    "created_at": "2026-12-17T22:32:00Z",
+    "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
+    "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.2,
+        "confidence": 0.4,
+        "reason": "Multi-year cloud commitments for Vera Rubin suggest strong forward demand, though terms are unconfirmed."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "147162496",
+    "created_at": "2026-12-17T22:31:57Z",
+    "headline": "Advanced Micro Devices Insider Sold Shares Worth $4,165,304",
+    "url": "https://www.marketscreener.com/news/advanced-micro-devices-insider-sold-shares-worth-4-165-304-according-to-a-recent-sec-filing-ce7850dddc88f222",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AMD",
+        "sentiment": -0.05,
+        "confidence": 0.2,
+        "reason": "Routine insider sale; limited signal on company prospects."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "147162464",
+    "created_at": "2026-12-17T22:31:33Z",
+    "headline": "Micron Reports Record Fiscal Q1 2027 Financial Results",
+    "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027/2493960",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": 0.7,
+        "confidence": 0.6,
+        "reason": "Record quarterly revenue and EPS beating guidance; strong memory demand signal."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "147162461",
+    "created_at": "2026-12-17T22:31:19Z",
+    "headline": "New York City Council Passes Delivery Protection Act Targeting Amazon's DSP Model",
+    "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.03,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Local law forces changes to DSP last-mile model; cost impact and likely litigation."
+      }
+    ],
     "scorer": "claude"
   }
 ]
