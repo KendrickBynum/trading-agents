@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:49:56.199063+00:00",
-  "market_risk": 0.051,
+  "generated_at": "2026-12-17T14:35:29.863888+00:00",
+  "market_risk": 0.054,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -15,9 +15,9 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.268,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.3,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
@@ -25,13 +25,6 @@
           "time": "2026-12-16T16:01:38Z",
           "sentiment": 0.3,
           "reason": "Large US-made supply commitment supports Apple's supply chain and policy positioning"
-        },
-        {
-          "headline": "Apple Expands Siri AI Capabilities and Language Support",
-          "url": "https://www.varindia.com/news/apple-expands-siri-ai-capabilities-across-apps-and-devices-with-27-3-updates",
-          "time": "2026-12-16T13:01:33Z",
-          "sentiment": 0.2,
-          "reason": "Siri AI expansion may support product engagement; incremental"
         }
       ]
     },
@@ -50,53 +43,38 @@
       ]
     },
     "NVDA": {
-      "score": -0.168,
+      "score": -0.222,
       "articles": 3,
       "ai_articles": 3,
       "headlines": [
         {
-          "headline": "Tech Investor Dan Niles Liquidates NVIDIA Position",
-          "url": "https://www.moomoo.com/news/post/1007756165/sell-off-intensifies-wall-street-tech-veteran-liquidates-nvidia-holdings",
-          "time": "2026-12-16T14:31:53Z",
+          "headline": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
+          "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future",
+          "time": "2026-12-17T14:31:50Z",
           "sentiment": -0.2,
-          "reason": "Prominent investor exit citing earnings expectations; sentiment signal only"
+          "reason": "Congressional scrutiny of export compliance and chip shipments could weigh on sentiment"
         },
         {
-          "headline": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
-          "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124",
-          "time": "2026-12-16T11:32:03Z",
-          "sentiment": -0.4,
-          "reason": "New York probe into CEO dealings adds governance and regulatory overhang"
+          "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+          "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d",
+          "time": "2026-12-17T13:02:24Z",
+          "sentiment": -0.3,
+          "reason": "Reported theft of NVIDIA chips raises supply and compliance concerns"
         },
         {
-          "headline": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
-          "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c",
-          "time": "2026-12-16T11:32:03Z",
-          "sentiment": 0.2,
-          "reason": "Court annulment removes EU regulatory review of Run:ai deal"
+          "headline": "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
+          "url": "https://michaelwest.com.au/top-democrat-probes-whether-doj-fbi-shielded-huang-aap/",
+          "time": "2026-12-17T12:31:40Z",
+          "sentiment": -0.15,
+          "reason": "Congressional demand for briefing on chip smuggling probe adds regulatory overhang"
         }
       ]
     },
     "AMZN": {
-      "score": 0.178,
-      "articles": 2,
-      "ai_articles": 2,
-      "headlines": [
-        {
-          "headline": "Amazon Reportedly Negotiates Extended Payment Terms for Nvidia AI Chips",
-          "url": "https://www.varindia.com/news/nvidia-reportedly-gives-amazon-nearly-a-year-to-pay-for-ai-chips",
-          "time": "2026-12-16T12:31:47Z",
-          "sentiment": 0.2,
-          "reason": "Extended supplier payment terms improve Amazon working capital"
-        },
-        {
-          "headline": "Amazon Web Services signs multi-billion dollar optical technology contract with STMicroelectronics",
-          "url": "https://www.abcbourse.com/marches/stmicroelectronics-decroche-un-nouveau-contrat-avec-amazon-et-se-renforce-dans-l_707741",
-          "time": "2026-12-16T11:31:24Z",
-          "sentiment": 0.15,
-          "reason": "Multi-year AWS optical supply deal supports data center expansion"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "GOOGL": {
       "score": 0.0,
@@ -105,10 +83,17 @@
       "headlines": []
     },
     "META": {
-      "score": -0.131,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.043,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Meta Platforms Expands Muse AI Capabilities",
+          "url": "https://ch.marketscreener.com/boerse-nachrichten/meta-platforms-erweitert-muse-ai-um-neue-funktionen-zur-bild-und-videoerstellung-ce7850dcd181fe26",
+          "time": "2026-12-17T11:31:59Z",
+          "sentiment": 0.2,
+          "reason": "Expanded Muse AI image and video features; incremental product news"
+        },
         {
           "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
           "url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/",
@@ -132,10 +117,17 @@
       "headlines": []
     },
     "XOM": {
-      "score": 0.25,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.211,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "ExxonMobil and Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+          "url": "https://www.marketscreener.com/news/exxonmobil-partners-reach-final-investment-decision-on-13-85-billion-papua-lng-project--ce7850dcd180f02d",
+          "time": "2026-12-17T11:31:20Z",
+          "sentiment": 0.2,
+          "reason": "Papua LNG final investment decision adds long-term production growth, not near-term"
+        },
         {
           "headline": "ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq",
           "url": "https://www.rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article/",
@@ -146,31 +138,38 @@
       ]
     },
     "MU": {
-      "score": 0.451,
+      "score": -0.393,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
+          "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725",
+          "time": "2026-12-17T13:01:57Z",
+          "sentiment": -0.5,
+          "reason": "Analyst downgrade from Overweight to Equalweight reduces near-term upside expectations"
+        },
         {
           "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
           "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
           "time": "2026-12-16T16:01:38Z",
           "sentiment": 0.4,
           "reason": "$8.5B committed Apple memory order is a meaningful demand win for Micron"
-        },
-        {
-          "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
-          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html",
-          "time": "2026-12-16T14:31:36Z",
-          "sentiment": 0.5,
-          "reason": "Roughly $8.5B strategic Apple memory commitment supports revenue visibility"
         }
       ]
     },
     "LRCX": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.463,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Wells Fargo Adjusts Price Target on Lam Research",
+          "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-lam-research-to-215-from-355-ce7850ddd980f026",
+          "time": "2026-12-17T13:02:01Z",
+          "sentiment": -0.5,
+          "reason": "Sharp price target cut signals bearish analyst outlook; may reflect stale valuation"
+        },
         {
           "headline": "Analyst CJ Muse Adjusts Lam Research Price Target",
           "url": "https://www.moomoo.com/hans/news/post/1007789070/cantor-fitzgerald-maintains-lam-research-lrcxus-with-buy-rating-cuts",
@@ -181,10 +180,17 @@
       ]
     },
     "TSLA": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.073,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-trotzdem-gesucht-cybercab-robotaxi-verirrt-sich-auf-promenade-in-miami-beach-1036844774",
+          "time": "2026-12-17T13:01:34Z",
+          "sentiment": -0.15,
+          "reason": "Robotaxi navigation incident adds operational and reputational risk for autonomy push"
+        },
         {
           "headline": "Tesla Applies for California Permit to Test Driverless Vehicles",
           "url": "https://nl.marketscreener.com/beursnieuws/tesla-vraagt-californie-vergunning-aan-om-voertuigen-zonder-bestuurder-te-testen-ce7850dcdb81f327",
@@ -201,10 +207,17 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.474,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
+          "url": "https://triblive.com/news/wire-stories/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/",
+          "time": "2026-12-17T14:31:26Z",
+          "sentiment": 0.5,
+          "reason": "Reports of easing China chip export limits expand AMD's addressable market"
+        },
         {
           "headline": "Deloitte and AMD Announce Strategic Relationship",
           "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
