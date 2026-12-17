@@ -2,34 +2,34 @@
   "frac": {
     "limit_atr": 0.0,
     "stop_atr": 3.0,
-    "buy_threshold": 0.318,
+    "buy_threshold": 0.315,
     "adopted_learned": true,
     "signals": 466,
     "best_on_train": {
       "limit_atr": 0.0,
       "stop_atr": 3.0,
       "signals": 310,
-      "fill_rate": 0.784,
+      "fill_rate": 0.806,
       "avg_trade": 0.0104,
-      "win_rate": 0.519,
-      "per_signal": 0.00816
+      "win_rate": 0.524,
+      "per_signal": 0.00838
     },
     "test_best": {
       "signals": 156,
-      "fill_rate": 0.75,
-      "avg_trade": -0.0038,
-      "win_rate": 0.436,
-      "per_signal": -0.00286
+      "fill_rate": 0.731,
+      "avg_trade": -0.0032,
+      "win_rate": 0.439,
+      "per_signal": -0.00235
     },
     "test_default": {
       "signals": 156,
-      "fill_rate": 0.526,
-      "avg_trade": -0.0068,
-      "win_rate": 0.354,
-      "per_signal": -0.00359
+      "fill_rate": 0.513,
+      "avg_trade": -0.0059,
+      "win_rate": 0.362,
+      "per_signal": -0.003
     },
     "test_period": [
-      "2026-01-30",
+      "2026-02-06",
       "2026-12-01"
     ],
     "grid": [
@@ -37,188 +37,188 @@
         "limit_atr": 0.0,
         "stop_atr": 1.5,
         "signals": 310,
-        "fill_rate": 0.784,
-        "avg_trade": 0.0063,
-        "win_rate": 0.44,
-        "per_signal": 0.00498
-      },
-      {
-        "limit_atr": 0.0,
-        "stop_atr": 2.0,
-        "signals": 310,
-        "fill_rate": 0.784,
-        "avg_trade": 0.0072,
-        "win_rate": 0.449,
-        "per_signal": 0.00567
-      },
-      {
-        "limit_atr": 0.0,
-        "stop_atr": 2.5,
-        "signals": 310,
-        "fill_rate": 0.784,
+        "fill_rate": 0.806,
         "avg_trade": 0.007,
-        "win_rate": 0.486,
-        "per_signal": 0.00547
+        "win_rate": 0.444,
+        "per_signal": 0.00561
+      },
+      {
+        "limit_atr": 0.0,
+        "stop_atr": 2.0,
+        "signals": 310,
+        "fill_rate": 0.806,
+        "avg_trade": 0.0074,
+        "win_rate": 0.456,
+        "per_signal": 0.00593
+      },
+      {
+        "limit_atr": 0.0,
+        "stop_atr": 2.5,
+        "signals": 310,
+        "fill_rate": 0.806,
+        "avg_trade": 0.0069,
+        "win_rate": 0.488,
+        "per_signal": 0.00556
       },
       {
         "limit_atr": 0.0,
         "stop_atr": 3.0,
         "signals": 310,
-        "fill_rate": 0.784,
+        "fill_rate": 0.806,
         "avg_trade": 0.0104,
-        "win_rate": 0.519,
-        "per_signal": 0.00816
+        "win_rate": 0.524,
+        "per_signal": 0.00838
       },
       {
         "limit_atr": 0.25,
         "stop_atr": 1.5,
         "signals": 310,
-        "fill_rate": 0.574,
-        "avg_trade": 0.0016,
-        "win_rate": 0.427,
-        "per_signal": 0.0009
+        "fill_rate": 0.584,
+        "avg_trade": 0.0021,
+        "win_rate": 0.436,
+        "per_signal": 0.00121
       },
       {
         "limit_atr": 0.25,
         "stop_atr": 2.0,
         "signals": 310,
-        "fill_rate": 0.574,
-        "avg_trade": 0.0035,
-        "win_rate": 0.438,
-        "per_signal": 0.00202
+        "fill_rate": 0.584,
+        "avg_trade": 0.0039,
+        "win_rate": 0.448,
+        "per_signal": 0.00227
       },
       {
         "limit_atr": 0.25,
         "stop_atr": 2.5,
         "signals": 310,
-        "fill_rate": 0.574,
-        "avg_trade": 0.0043,
-        "win_rate": 0.489,
-        "per_signal": 0.00247
+        "fill_rate": 0.584,
+        "avg_trade": 0.0044,
+        "win_rate": 0.492,
+        "per_signal": 0.0026
       },
       {
         "limit_atr": 0.25,
         "stop_atr": 3.0,
         "signals": 310,
-        "fill_rate": 0.574,
-        "avg_trade": 0.0084,
-        "win_rate": 0.522,
-        "per_signal": 0.00481
-      },
-      {
-        "limit_atr": 0.5,
-        "stop_atr": 1.5,
-        "signals": 310,
-        "fill_rate": 0.387,
-        "avg_trade": 0.0066,
-        "win_rate": 0.442,
-        "per_signal": 0.00256
-      },
-      {
-        "limit_atr": 0.5,
-        "stop_atr": 2.0,
-        "signals": 310,
-        "fill_rate": 0.387,
-        "avg_trade": 0.01,
-        "win_rate": 0.483,
-        "per_signal": 0.00388
-      },
-      {
-        "limit_atr": 0.5,
-        "stop_atr": 2.5,
-        "signals": 310,
-        "fill_rate": 0.387,
-        "avg_trade": 0.0158,
-        "win_rate": 0.542,
-        "per_signal": 0.00611
-      },
-      {
-        "limit_atr": 0.5,
-        "stop_atr": 3.0,
-        "signals": 310,
-        "fill_rate": 0.387,
-        "avg_trade": 0.0173,
-        "win_rate": 0.558,
-        "per_signal": 0.0067
-      },
-      {
-        "limit_atr": 0.75,
-        "stop_atr": 1.5,
-        "signals": 310,
-        "fill_rate": 0.245,
+        "fill_rate": 0.584,
         "avg_trade": 0.0087,
-        "win_rate": 0.447,
-        "per_signal": 0.00214
+        "win_rate": 0.53,
+        "per_signal": 0.0051
+      },
+      {
+        "limit_atr": 0.5,
+        "stop_atr": 1.5,
+        "signals": 310,
+        "fill_rate": 0.397,
+        "avg_trade": 0.0073,
+        "win_rate": 0.455,
+        "per_signal": 0.0029
+      },
+      {
+        "limit_atr": 0.5,
+        "stop_atr": 2.0,
+        "signals": 310,
+        "fill_rate": 0.397,
+        "avg_trade": 0.0105,
+        "win_rate": 0.496,
+        "per_signal": 0.00416
+      },
+      {
+        "limit_atr": 0.5,
+        "stop_atr": 2.5,
+        "signals": 310,
+        "fill_rate": 0.397,
+        "avg_trade": 0.0158,
+        "win_rate": 0.545,
+        "per_signal": 0.00626
+      },
+      {
+        "limit_atr": 0.5,
+        "stop_atr": 3.0,
+        "signals": 310,
+        "fill_rate": 0.397,
+        "avg_trade": 0.0177,
+        "win_rate": 0.569,
+        "per_signal": 0.00702
+      },
+      {
+        "limit_atr": 0.75,
+        "stop_atr": 1.5,
+        "signals": 310,
+        "fill_rate": 0.248,
+        "avg_trade": 0.0088,
+        "win_rate": 0.455,
+        "per_signal": 0.00219
       },
       {
         "limit_atr": 0.75,
         "stop_atr": 2.0,
         "signals": 310,
-        "fill_rate": 0.245,
+        "fill_rate": 0.248,
         "avg_trade": 0.0157,
-        "win_rate": 0.487,
-        "per_signal": 0.00384
+        "win_rate": 0.494,
+        "per_signal": 0.00389
       },
       {
         "limit_atr": 0.75,
         "stop_atr": 2.5,
         "signals": 310,
-        "fill_rate": 0.245,
-        "avg_trade": 0.0163,
-        "win_rate": 0.526,
-        "per_signal": 0.004
+        "fill_rate": 0.248,
+        "avg_trade": 0.0167,
+        "win_rate": 0.532,
+        "per_signal": 0.00414
       },
       {
         "limit_atr": 0.75,
         "stop_atr": 3.0,
         "signals": 310,
-        "fill_rate": 0.245,
+        "fill_rate": 0.248,
         "avg_trade": 0.0222,
-        "win_rate": 0.592,
-        "per_signal": 0.00543
+        "win_rate": 0.597,
+        "per_signal": 0.00551
       },
       {
         "limit_atr": 1.0,
         "stop_atr": 1.5,
         "signals": 310,
         "fill_rate": 0.135,
-        "avg_trade": 0.0198,
-        "win_rate": 0.548,
-        "per_signal": 0.00268
+        "avg_trade": 0.0203,
+        "win_rate": 0.571,
+        "per_signal": 0.00275
       },
       {
         "limit_atr": 1.0,
         "stop_atr": 2.0,
         "signals": 310,
         "fill_rate": 0.135,
-        "avg_trade": 0.0265,
-        "win_rate": 0.571,
-        "per_signal": 0.00359
+        "avg_trade": 0.0273,
+        "win_rate": 0.595,
+        "per_signal": 0.0037
       },
       {
         "limit_atr": 1.0,
         "stop_atr": 2.5,
         "signals": 310,
         "fill_rate": 0.135,
-        "avg_trade": 0.026,
-        "win_rate": 0.619,
-        "per_signal": 0.00352
+        "avg_trade": 0.0277,
+        "win_rate": 0.643,
+        "per_signal": 0.00376
       },
       {
         "limit_atr": 1.0,
         "stop_atr": 3.0,
         "signals": 310,
         "fill_rate": 0.135,
-        "avg_trade": 0.0337,
-        "win_rate": 0.69,
-        "per_signal": 0.00456
+        "avg_trade": 0.0353,
+        "win_rate": 0.714,
+        "per_signal": 0.00478
       }
     ]
   },
-  "learned_at": "2026-12-10T16:35:32.785602+00:00",
+  "learned_at": "2026-12-17T17:35:24.457056+00:00",
   "horizon_days": 5,
-  "history_from": "2024-06-11",
-  "history_to": "2026-12-01",
+  "history_from": "2024-06-18",
+  "history_to": "2026-12-08",
   "samples": 1875,
   "weights": {
     "news": 0.3,
@@ -236,79 +236,79 @@
   },
   "factors": {
     "trend": {
-      "ic": -0.0105,
+      "ic": -0.0075,
       "n": 1875,
-      "bull_n": 1007,
-      "bull_up_rate": 0.533,
-      "bull_avg_return": 0.005,
-      "bear_n": 596,
-      "bear_up_rate": 0.52,
-      "bear_avg_return": 0.0066,
-      "base_up_rate": 0.537,
-      "base_avg_return": 0.0058
+      "bull_n": 996,
+      "bull_up_rate": 0.53,
+      "bull_avg_return": 0.0044,
+      "bear_n": 606,
+      "bear_up_rate": 0.513,
+      "bear_avg_return": 0.0057,
+      "base_up_rate": 0.532,
+      "base_avg_return": 0.0052
     },
     "levels": {
-      "ic": -0.0145,
+      "ic": -0.0142,
       "n": 1875,
-      "bull_n": 735,
-      "bull_up_rate": 0.528,
-      "bull_avg_return": 0.0045,
-      "bear_n": 646,
-      "bear_up_rate": 0.528,
-      "bear_avg_return": 0.0056,
-      "base_up_rate": 0.537,
-      "base_avg_return": 0.0058
+      "bull_n": 731,
+      "bull_up_rate": 0.524,
+      "bull_avg_return": 0.0039,
+      "bear_n": 652,
+      "bear_up_rate": 0.525,
+      "bear_avg_return": 0.005,
+      "base_up_rate": 0.532,
+      "base_avg_return": 0.0052
     },
     "flow": {
-      "ic": -0.0203,
+      "ic": -0.0174,
       "n": 1875,
-      "bull_n": 726,
-      "bull_up_rate": 0.529,
-      "bull_avg_return": 0.0059,
-      "bear_n": 447,
-      "bear_up_rate": 0.532,
-      "bear_avg_return": 0.0062,
-      "base_up_rate": 0.537,
-      "base_avg_return": 0.0058
+      "bull_n": 715,
+      "bull_up_rate": 0.527,
+      "bull_avg_return": 0.0056,
+      "bear_n": 454,
+      "bear_up_rate": 0.524,
+      "bear_avg_return": 0.0051,
+      "base_up_rate": 0.532,
+      "base_avg_return": 0.0052
     },
     "pattern": {
-      "ic": -0.0068,
+      "ic": -0.0133,
       "n": 1875,
-      "bull_n": 739,
-      "bull_up_rate": 0.533,
-      "bull_avg_return": 0.0037,
-      "bear_n": 525,
-      "bear_up_rate": 0.539,
-      "bear_avg_return": 0.0073,
-      "base_up_rate": 0.537,
-      "base_avg_return": 0.0058
+      "bull_n": 738,
+      "bull_up_rate": 0.52,
+      "bull_avg_return": 0.0026,
+      "bear_n": 527,
+      "bear_up_rate": 0.526,
+      "bear_avg_return": 0.0053,
+      "base_up_rate": 0.532,
+      "base_avg_return": 0.0052
     },
     "news": {
-      "ic": 0.013,
-      "n": 178,
-      "bull_n": 61,
-      "bull_up_rate": 0.328,
-      "bull_avg_return": -0.023,
-      "bear_n": 64,
-      "bear_up_rate": 0.359,
-      "bear_avg_return": -0.0272,
-      "base_up_rate": 0.36,
-      "base_avg_return": -0.0225
+      "ic": 0.0155,
+      "n": 191,
+      "bull_n": 67,
+      "bull_up_rate": 0.313,
+      "bull_avg_return": -0.0212,
+      "bear_n": 68,
+      "bear_up_rate": 0.368,
+      "bear_avg_return": -0.0267,
+      "base_up_rate": 0.361,
+      "base_avg_return": -0.021
     }
   },
   "news_learned": true,
   "thresholds": {
-    "buy": 0.399,
-    "sell": -0.325
+    "buy": 0.391,
+    "sell": -0.328
   },
   "out_of_sample": {
-    "from": "2026-02-06",
-    "to": "2026-12-01",
+    "from": "2026-02-13",
+    "to": "2026-12-08",
     "n": 625,
-    "top_picks_avg_return": 0.0082,
+    "top_picks_avg_return": 0.0085,
     "top_picks_up_rate": 0.574,
-    "all_avg_return": 0.0042,
-    "all_up_rate": 0.501,
-    "ic": -0.0029
+    "all_avg_return": 0.0033,
+    "all_up_rate": 0.493,
+    "ic": 0.0149
   }
 }
