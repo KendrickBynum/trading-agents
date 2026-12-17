@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:35:21.402420+00:00",
+  "generated_at": "2026-12-17T16:35:22.605692+00:00",
   "market_risk": 0.054,
   "tickers": {
     "SPY": {
@@ -15,32 +15,16 @@
       "headlines": []
     },
     "AAPL": {
-      "score": 0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-          "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
-          "time": "2026-12-16T16:01:38Z",
-          "sentiment": 0.3,
-          "reason": "Large US-made supply commitment supports Apple's supply chain and policy positioning"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "MSFT": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-          "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
-          "time": "2026-12-16T16:01:39Z",
-          "sentiment": -0.3,
-          "reason": "Disclosed AI agent security lapses could raise reputational and regulatory concerns"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "NVDA": {
       "score": -0.222,
@@ -138,31 +122,38 @@
       ]
     },
     "MU": {
-      "score": -0.393,
+      "score": -0.033,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "time": "2026-12-17T16:01:46Z",
+          "sentiment": 0.4,
+          "reason": "Large $25B US HBM packaging investment; positive long-term capacity signal"
+        },
         {
           "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
           "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725",
           "time": "2026-12-17T13:01:57Z",
           "sentiment": -0.5,
           "reason": "Analyst downgrade from Overweight to Equalweight reduces near-term upside expectations"
-        },
-        {
-          "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-          "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
-          "time": "2026-12-16T16:01:38Z",
-          "sentiment": 0.4,
-          "reason": "$8.5B committed Apple memory order is a meaningful demand win for Micron"
         }
       ]
     },
     "LRCX": {
-      "score": -0.463,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.379,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/lam-research-corporation-susquehanna-gibt-eine-kauf-bewertung-ab-ce7850ddd88bf126",
+          "time": "2026-12-17T16:02:15Z",
+          "sentiment": -0.3,
+          "reason": "Analyst cuts price target; still a modest negative signal for shares"
+        },
         {
           "headline": "Wells Fargo Adjusts Price Target on Lam Research",
           "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-lam-research-to-215-from-355-ce7850ddd980f026",
@@ -207,9 +198,9 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.474,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": 0.5,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
@@ -217,13 +208,6 @@
           "time": "2026-12-17T14:31:26Z",
           "sentiment": 0.5,
           "reason": "Reports of easing China chip export limits expand AMD's addressable market"
-        },
-        {
-          "headline": "Deloitte and AMD Announce Strategic Relationship",
-          "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
-          "time": "2026-12-16T16:01:47Z",
-          "sentiment": 0.2,
-          "reason": "Enterprise AI partnership with Deloitte is modestly positive, not material"
         }
       ]
     }
