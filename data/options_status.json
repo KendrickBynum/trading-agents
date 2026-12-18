@@ -1,10 +1,29 @@
 {
-  "time": "2026-12-18T00:47:33.899775+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-18T14:35:36.217890+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "JPM270115P00310000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 13.9,
+      "underlying": "JPM",
+      "notional": 1390.0,
+      "score": -0.479,
+      "factors": {
+        "trend": -0.937,
+        "levels": -0.101,
+        "flow": -0.444,
+        "pattern": -0.331
+      },
+      "reason": "PUT JPM $310 exp 2027-01-15 (28d, delta -0.58) on score -0.48; max loss $1,390",
+      "status": "order placed",
+      "order_id": "919aa335-35c9-41ba-82b1-5b4ad87f478b",
+      "book": "options",
+      "time": "2026-12-18T14:35:36.217890+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 17,
