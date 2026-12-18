@@ -1129,5 +1129,37 @@
     "notional": 1420.0,
     "reason": "PUT SPY $735 exp 2027-01-15 (28d, delta -0.57) on score -0.40; max loss $1,420",
     "underlying": "SPY"
+  },
+  {
+    "time": "2026-12-18T18:35:29.019264+00:00",
+    "symbol": "MU",
+    "side": "buy",
+    "reason": "score +0.50 (4/5 agree: news +1.00, levels +0.60, flow +0.49, trend +0.15); 15.0% trailing stop",
+    "score": 0.501,
+    "factors": {
+      "trend": 0.147,
+      "levels": 0.6,
+      "flow": 0.492,
+      "pattern": 0.039,
+      "news": 1.0
+    },
+    "news_score": 0.715,
+    "notional": 3244.44,
+    "trailing_stop": "15.0%",
+    "status": "submitted",
+    "order_id": "dd381ba9-5cf4-4ab2-8d1b-13a94eda6901",
+    "book": "stock"
+  },
+  {
+    "time": "2026-12-18T18:05:49.834661Z",
+    "book": "frac",
+    "symbol": "META",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "d82da6de-4f8e-4d6c-ab5d-031d85afe9ee",
+    "qty": 5.6273,
+    "price": 715.0,
+    "notional": 4023.52,
+    "reason": "limit buy 0 ATR below $715.45 (score +0.32, trend +0.56)"
   }
 ]
