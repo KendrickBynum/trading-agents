@@ -1,65 +1,45 @@
 {
-  "time": "2026-12-18T17:35:51.641859+00:00",
+  "time": "2026-12-18T18:05:48.536576+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-18T16:41:48.563447Z",
+      "time": "2026-12-18T17:44:04.0657Z",
       "book": "options",
-      "symbol": "GOOGL270108P00275000",
-      "side": "sell",
-      "status": "filled",
-      "order_id": "cb25baf3-84a9-4501-9dd8-118d80ef1cf9",
-      "qty": 1.0,
-      "price": 5.85,
-      "notional": 585.0,
-      "reason": "stop loss (-52%)",
-      "underlying": "GOOGL",
-      "realized_pl": -600.0
-    },
-    {
       "symbol": "NVDA270122P00135000",
       "side": "sell",
-      "reason": "stop loss (-51%)",
-      "qty": 1,
-      "underlying": "NVDA",
-      "notional": 630.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "29063ebc-0fa5-4b2e-a4f4-c4bbe0038409",
-      "limit": 6.4,
-      "book": "options",
-      "time": "2026-12-18T17:35:51.641859+00:00"
+      "qty": 1.0,
+      "price": 6.4,
+      "notional": 640.0,
+      "reason": "stop loss (-51%)",
+      "underlying": "NVDA",
+      "realized_pl": -640.0
     },
     {
+      "time": "2026-12-18T17:37:08.329602Z",
+      "book": "options",
       "symbol": "SPY270115P00735000",
       "side": "buy",
-      "qty": 1,
-      "limit": 14.2,
-      "underlying": "SPY",
-      "notional": 1420.0,
-      "score": -0.396,
-      "factors": {
-        "trend": -0.619,
-        "levels": -0.95,
-        "flow": 0.276,
-        "pattern": -0.263
-      },
-      "reason": "PUT SPY $735 exp 2027-01-15 (28d, delta -0.57) on score -0.40; max loss $1,420",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "eab547c8-9518-45b7-a554-38beaa623b93",
-      "book": "options",
-      "time": "2026-12-18T17:35:51.641859+00:00"
+      "qty": 1.0,
+      "price": 14.2,
+      "notional": 1420.0,
+      "reason": "PUT SPY $735 exp 2027-01-15 (28d, delta -0.57) on score -0.40; max loss $1,420",
+      "underlying": "SPY"
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 18,
+    "closed_trades": 19,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
-        "n": 12,
-        "win_rate": 0.667,
-        "total": 3368.0
+        "n": 13,
+        "win_rate": 0.615,
+        "total": 2728.0
       },
       "call": {
         "n": 6,

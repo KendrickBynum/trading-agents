@@ -1,8 +1,27 @@
 {
-  "time": "2026-12-18T17:35:50.515586+00:00",
+  "time": "2026-12-18T18:05:47.762273+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "META",
+      "side": "buy",
+      "reason": "limit buy 0 ATR below $715.45 (score +0.32, trend +0.56)",
+      "qty": 5.6273,
+      "limit": 715.45,
+      "notional": 4026.05,
+      "score": 0.315,
+      "factors": {
+        "trend": 0.558,
+        "levels": 0.891,
+        "flow": 0.159,
+        "pattern": -0.244
+      },
+      "status": "order placed",
+      "order_id": "d82da6de-4f8e-4d6c-ab5d-031d85afe9ee",
+      "time": "2026-12-18T18:05:47.762273+00:00"
+    }
+  ],
   "settings": {
     "limit_atr": 0.0,
     "stop_atr": 3.0,
