@@ -1,27 +1,40 @@
 {
-  "time": "2026-12-18T14:35:36.217890+00:00",
+  "time": "2026-12-18T15:35:30.883417+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-18T14:41:35.571946Z",
+      "book": "options",
       "symbol": "JPM270115P00310000",
       "side": "buy",
-      "qty": 1,
-      "limit": 13.9,
-      "underlying": "JPM",
-      "notional": 1390.0,
-      "score": -0.479,
-      "factors": {
-        "trend": -0.937,
-        "levels": -0.101,
-        "flow": -0.444,
-        "pattern": -0.331
-      },
-      "reason": "PUT JPM $310 exp 2027-01-15 (28d, delta -0.58) on score -0.48; max loss $1,390",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "919aa335-35c9-41ba-82b1-5b4ad87f478b",
+      "qty": 1.0,
+      "price": 13.9,
+      "notional": 1390.0,
+      "reason": "PUT JPM $310 exp 2027-01-15 (28d, delta -0.58) on score -0.48; max loss $1,390",
+      "underlying": "JPM"
+    },
+    {
+      "symbol": "XOM270115P00155000",
+      "side": "buy",
+      "qty": 2,
+      "limit": 5.4,
+      "underlying": "XOM",
+      "notional": 1080.0,
+      "score": -0.552,
+      "factors": {
+        "trend": -0.955,
+        "levels": -0.715,
+        "flow": -0.307,
+        "pattern": -0.21
+      },
+      "reason": "PUT XOM $155 exp 2027-01-15 (28d, delta -0.56) on score -0.55; max loss $1,080",
+      "status": "order placed",
+      "order_id": "46074405-0813-4165-b3bc-7bedc9e0e5e3",
       "book": "options",
-      "time": "2026-12-18T14:35:36.217890+00:00"
+      "time": "2026-12-18T15:35:30.883417+00:00"
     }
   ],
   "options_level": 3,

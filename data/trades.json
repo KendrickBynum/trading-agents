@@ -1062,5 +1062,18 @@
     "reason": "signals turned against the put (+0.09)",
     "underlying": "AMZN",
     "realized_pl": 440.0
+  },
+  {
+    "time": "2026-12-18T14:41:35.571946Z",
+    "book": "options",
+    "symbol": "JPM270115P00310000",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "919aa335-35c9-41ba-82b1-5b4ad87f478b",
+    "qty": 1.0,
+    "price": 13.9,
+    "notional": 1390.0,
+    "reason": "PUT JPM $310 exp 2027-01-15 (28d, delta -0.58) on score -0.48; max loss $1,390",
+    "underlying": "JPM"
   }
 ]
