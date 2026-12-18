@@ -1,44 +1,65 @@
 {
-  "time": "2026-12-18T16:35:24.591175+00:00",
+  "time": "2026-12-18T17:35:51.641859+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-18T15:35:31.733703283Z",
+      "time": "2026-12-18T16:41:48.563447Z",
       "book": "options",
-      "symbol": "XOM270115P00155000",
-      "side": "buy",
-      "status": "filled",
-      "order_id": "46074405-0813-4165-b3bc-7bedc9e0e5e3",
-      "qty": 2.0,
-      "price": 5.4,
-      "notional": 1080.0,
-      "reason": "PUT XOM $155 exp 2027-01-15 (28d, delta -0.56) on score -0.55; max loss $1,080",
-      "underlying": "XOM"
-    },
-    {
       "symbol": "GOOGL270108P00275000",
       "side": "sell",
-      "reason": "stop loss (-52%)",
-      "qty": 1,
-      "underlying": "GOOGL",
-      "notional": 565.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "cb25baf3-84a9-4501-9dd8-118d80ef1cf9",
-      "limit": 5.7,
+      "qty": 1.0,
+      "price": 5.85,
+      "notional": 585.0,
+      "reason": "stop loss (-52%)",
+      "underlying": "GOOGL",
+      "realized_pl": -600.0
+    },
+    {
+      "symbol": "NVDA270122P00135000",
+      "side": "sell",
+      "reason": "stop loss (-51%)",
+      "qty": 1,
+      "underlying": "NVDA",
+      "notional": 630.0,
+      "status": "order placed",
+      "order_id": "29063ebc-0fa5-4b2e-a4f4-c4bbe0038409",
+      "limit": 6.4,
       "book": "options",
-      "time": "2026-12-18T16:35:24.591175+00:00"
+      "time": "2026-12-18T17:35:51.641859+00:00"
+    },
+    {
+      "symbol": "SPY270115P00735000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 14.2,
+      "underlying": "SPY",
+      "notional": 1420.0,
+      "score": -0.396,
+      "factors": {
+        "trend": -0.619,
+        "levels": -0.95,
+        "flow": 0.276,
+        "pattern": -0.263
+      },
+      "reason": "PUT SPY $735 exp 2027-01-15 (28d, delta -0.57) on score -0.40; max loss $1,420",
+      "status": "order placed",
+      "order_id": "eab547c8-9518-45b7-a554-38beaa623b93",
+      "book": "options",
+      "time": "2026-12-18T17:35:51.641859+00:00"
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 17,
+    "closed_trades": 18,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
-        "n": 11,
-        "win_rate": 0.727,
-        "total": 3968.0
+        "n": 12,
+        "win_rate": 0.667,
+        "total": 3368.0
       },
       "call": {
         "n": 6,

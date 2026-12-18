@@ -1088,5 +1088,19 @@
     "notional": 1080.0,
     "reason": "PUT XOM $155 exp 2027-01-15 (28d, delta -0.56) on score -0.55; max loss $1,080",
     "underlying": "XOM"
+  },
+  {
+    "time": "2026-12-18T16:41:48.563447Z",
+    "book": "options",
+    "symbol": "GOOGL270108P00275000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "cb25baf3-84a9-4501-9dd8-118d80ef1cf9",
+    "qty": 1.0,
+    "price": 5.85,
+    "notional": 585.0,
+    "reason": "stop loss (-52%)",
+    "underlying": "GOOGL",
+    "realized_pl": -600.0
   }
 ]
