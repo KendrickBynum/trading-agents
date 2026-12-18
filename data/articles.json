@@ -1,15 +1,5 @@
 [
   {
-    "id": "146917772",
-    "created_at": "2026-12-17T20:01:22Z",
-    "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "147164200",
     "created_at": "2026-12-17T22:32:00Z",
     "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
@@ -353,6 +343,23 @@
     "source": "fiscal.ai",
     "market_risk": 0.0,
     "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "147841968",
+    "created_at": "2026-12-18T20:01:19Z",
+    "headline": "Amazon Partners with Zipline for Drone Delivery",
+    "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Drone delivery partnership, but rollout starts 2027; little near-term impact"
+      }
+    ],
     "scorer": "claude"
   }
 ]
