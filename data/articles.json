@@ -1,90 +1,5 @@
 [
   {
-    "id": "147164200",
-    "created_at": "2026-12-17T22:32:00Z",
-    "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
-    "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": 0.2,
-        "confidence": 0.4,
-        "reason": "Multi-year cloud commitments for Vera Rubin suggest strong forward demand, though terms are unconfirmed."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147162496",
-    "created_at": "2026-12-17T22:31:57Z",
-    "headline": "Advanced Micro Devices Insider Sold Shares Worth $4,165,304",
-    "url": "https://www.marketscreener.com/news/advanced-micro-devices-insider-sold-shares-worth-4-165-304-according-to-a-recent-sec-filing-ce7850dddc88f222",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AMD",
-        "sentiment": -0.05,
-        "confidence": 0.2,
-        "reason": "Routine insider sale; limited signal on company prospects."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147162464",
-    "created_at": "2026-12-17T22:31:33Z",
-    "headline": "Micron Reports Record Fiscal Q1 2027 Financial Results",
-    "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027/2493960",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.7,
-        "confidence": 0.6,
-        "reason": "Record quarterly revenue and EPS beating guidance; strong memory demand signal."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147162461",
-    "created_at": "2026-12-17T22:31:19Z",
-    "headline": "New York City Council Passes Delivery Protection Act Targeting Amazon's DSP Model",
-    "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.03,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Local law forces changes to DSP last-mile model; cost impact and likely litigation."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147329243",
-    "created_at": "2026-12-18T00:01:22Z",
-    "headline": "Amazon Advances Reclaimed Water Project for Canton Data Center",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424021/0/en/cdm-smith-and-amazon-advance-plans-to-power-mississippi-data-center-cooling-with-100-reclaimed-water.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "Routine data center water-sustainability update; minimal price relevance."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "147490876",
     "created_at": "2026-12-18T14:32:09Z",
     "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
@@ -358,6 +273,57 @@
         "sentiment": 0.1,
         "confidence": 0.2,
         "reason": "Drone delivery partnership, but rollout starts 2027; little near-term impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148160187",
+    "created_at": "2026-12-19T00:02:07Z",
+    "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
+    "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Governance scrutiny over board contacts with administration during CEO turmoil; limited price relevance"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148160177",
+    "created_at": "2026-12-19T00:01:37Z",
+    "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
+    "url": "https://appleosophy.com/wire/gsvzpnq/",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": 0.1,
+        "confidence": 0.1,
+        "reason": "Reduced patent award is minor; $110.7M is immaterial to Apple's valuation"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148032759",
+    "created_at": "2026-12-18T22:31:33Z",
+    "headline": "Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant",
+    "url": "https://world.einnews.com/pr_news/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "$40M state grant is immaterial to Tesla's financials and likely priced in"
       }
     ],
     "scorer": "claude"
