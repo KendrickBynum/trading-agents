@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:41:59.071242+00:00",
-  "market_risk": 0.039,
+  "generated_at": "2026-12-21T14:35:29.514711+00:00",
+  "market_risk": 0.048,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -27,24 +27,39 @@
       "headlines": []
     },
     "NVDA": {
-      "score": -0.4,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": -0.328,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
-          "headline": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
-          "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c",
-          "time": "2026-12-18T12:32:08Z",
+          "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+          "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions",
+          "time": "2026-12-21T13:03:27Z",
+          "sentiment": -0.3,
+          "reason": "Export-control scrutiny over chip diversion to China is a regulatory risk"
+        },
+        {
+          "headline": "US Senate Passes AI Chip Export-Control Package",
+          "url": "https://digg.com/world-business/zby436ln",
+          "time": "2026-12-21T02:01:25Z",
           "sentiment": -0.4,
-          "reason": "DOJ probe into export practices with China adds regulatory risk"
+          "reason": "Senate-passed China AI chip export controls restrict Nvidia sales"
         }
       ]
     },
     "AMZN": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Amazon, X-energy, and Vistra Announce New Nuclear Energy Collaboration",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html",
+          "time": "2026-12-21T11:31:38Z",
+          "sentiment": 0.15,
+          "reason": "Nuclear power deal secures long-term data center energy capacity"
+        }
+      ]
     },
     "GOOGL": {
       "score": 0.0,
@@ -53,57 +68,56 @@
       "headlines": []
     },
     "META": {
-      "score": -0.15,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "UK High Court Dismisses Meta's Legal Challenge Against Ofcom Penalty Calculations",
-          "url": "https://www.marketscreener.com/news/uk-high-court-dismisses-meta-s-legal-challenge-to-ofcom-s-online-safety-act-penalty-calculations-ce7850d2d989f22c",
-          "time": "2026-12-18T11:32:16Z",
-          "sentiment": -0.15,
-          "reason": "Court upholds Ofcom penalty methodology; modest regulatory overhang"
-        }
-      ]
-    },
-    "JPM": {
       "score": 0.0,
       "articles": 0,
       "ai_articles": 0,
       "headlines": []
     },
-    "XOM": {
-      "score": 0.5,
+    "JPM": {
+      "score": -0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
-          "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27",
-          "time": "2026-12-18T14:32:09Z",
-          "sentiment": 0.5,
-          "reason": "Mizuho upgrade to Outperform with $192 target signals analyst optimism"
+          "headline": "Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360",
+          "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-315-from-360-ce7850d2d080f126",
+          "time": "2026-12-21T11:32:06Z",
+          "sentiment": -0.2,
+          "reason": "Analyst cuts price target to $315 while keeping Hold rating"
         }
       ]
     },
+    "XOM": {
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
+    },
     "MU": {
-      "score": 0.718,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.061,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
         {
-          "headline": "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program",
-          "url": "https://www.finanzen.at/nachrichten/aktien/micron-q1-results-surge-plans-$36-bln-buyback;-sees-strong-q2-but-stable-margin;-shares-drop-1036847160",
-          "time": "2026-12-18T12:31:39Z",
-          "sentiment": 0.8,
-          "reason": "Record quarter beats estimates; $36B buyback supports shares"
+          "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
+          "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322",
+          "time": "2026-12-21T14:32:08Z",
+          "sentiment": -0.15,
+          "reason": "Argus trims price target but still well above current levels"
         },
         {
-          "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
-          "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24",
-          "time": "2026-12-18T01:01:43Z",
-          "sentiment": 0.3,
-          "reason": "$600M partnership expands silicon carbide and GaN business, modestly positive"
+          "headline": "Counterpoint Research Projects Micron HBM Market Share Growth",
+          "url": "https://www.moomoo.com/hans/news/post/1008191216/3-reasons-to-stay-optimistic-on-micron-stock-after-its",
+          "time": "2026-12-21T14:32:08Z",
+          "sentiment": 0.25,
+          "reason": "Projected HBM market share gain to 23% supports growth outlook"
+        },
+        {
+          "headline": "Citic Securities Adjusts Price Target on Micron Technology",
+          "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-micron-technology-to-1-093-from-1-625-ce7850d3d98ef724",
+          "time": "2026-12-21T12:32:01Z",
+          "sentiment": -0.35,
+          "reason": "Citic sharply cuts price target from $1,625 to $1,093"
         }
       ]
     },
@@ -114,18 +128,10 @@
       "headlines": []
     },
     "TSLA": {
-      "score": -0.4,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Tesla Cybercab Involved in Road Barrier Collision",
-          "url": "https://www.moomoo.com/hans/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue-barronscom",
-          "time": "2026-12-18T14:32:03Z",
-          "sentiment": -0.4,
-          "reason": "Cybercab crash reports raise autonomy safety and liability concerns"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "ASML": {
       "score": 0.0,
@@ -134,10 +140,18 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "US Senate Passes AI Chip Export-Control Package",
+          "url": "https://digg.com/world-business/zby436ln",
+          "time": "2026-12-21T02:01:25Z",
+          "sentiment": -0.2,
+          "reason": "Export controls on advanced AI chips may also limit AMD China sales"
+        }
+      ]
     }
   },
   "scorer": "claude",

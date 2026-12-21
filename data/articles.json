@@ -1,329 +1,312 @@
 [
   {
-    "id": "147490876",
-    "created_at": "2026-12-18T14:32:09Z",
-    "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27",
+    "id": "148846283",
+    "created_at": "2026-12-21T14:32:08Z",
+    "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
+    "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
-        "ticker": "XOM",
-        "sentiment": 0.5,
-        "confidence": 0.5,
-        "reason": "Mizuho upgrade to Outperform with $192 target signals analyst optimism"
+        "ticker": "MU",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Argus trims price target but still well above current levels"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "147490863",
-    "created_at": "2026-12-18T14:32:03Z",
-    "headline": "Tesla Cybercab Involved in Road Barrier Collision",
-    "url": "https://www.moomoo.com/hans/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue-barronscom",
+    "id": "148846282",
+    "created_at": "2026-12-21T14:32:08Z",
+    "headline": "UBS Maintains Buy Rating on Micron Technology",
+    "url": "https://www.finanzen.ch/analyse/micron-technology-buy-1125634",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
-        "ticker": "TSLA",
-        "sentiment": -0.4,
+        "ticker": "MU",
+        "sentiment": 0.1,
+        "confidence": 0.3,
+        "reason": "UBS reiterates Buy rating with $1,100 target"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148846280",
+    "created_at": "2026-12-21T14:32:08Z",
+    "headline": "Counterpoint Research Projects Micron HBM Market Share Growth",
+    "url": "https://www.moomoo.com/hans/news/post/1008191216/3-reasons-to-stay-optimistic-on-micron-stock-after-its",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": 0.25,
         "confidence": 0.4,
-        "reason": "Cybercab crash reports raise autonomy safety and liability concerns"
+        "reason": "Projected HBM market share gain to 23% supports growth outlook"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "147490862",
-    "created_at": "2026-12-18T14:32:03Z",
-    "headline": "Seaport Global Securities Adjusts Tesla Price Target",
-    "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-tesla-price-target-to-483-from-475-ce7850d2d980ff2d",
+    "id": "148845679",
+    "created_at": "2026-12-21T14:31:38Z",
+    "headline": "Instinct Partners with Amazon for AI Product Recommendations",
+    "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
-        "ticker": "TSLA",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Price target revision without stated direction; limited signal"
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.2,
+        "reason": "Minor AI partnership; limited direct financial impact"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "147490045",
-    "created_at": "2026-12-18T14:31:48Z",
-    "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
-    "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321",
+    "id": "148845677",
+    "created_at": "2026-12-21T14:31:36Z",
+    "headline": "Meta Joins SAIL Collaborative AI Licensing Framework",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.02,
+        "confidence": 0.15,
+        "reason": "Industry licensing framework participation; negligible near-term impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148829287",
+    "created_at": "2026-12-21T14:01:23Z",
+    "headline": "ASML Completes Share Buyback Program",
+    "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "ASML",
+        "sentiment": 0.03,
+        "confidence": 0.2,
+        "reason": "Routine buyback completion; largely expected"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148809739",
+    "created_at": "2026-12-21T13:03:27Z",
+    "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+    "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions",
+    "source": "fiscal.ai",
+    "market_risk": 0.08,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.5,
+        "reason": "Export-control scrutiny over chip diversion to China is a regulatory risk"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148809068",
+    "created_at": "2026-12-21T13:01:55Z",
+    "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Data Center Joint Venture Acquisition",
+    "url": "https://www.nasdaq.com/articles/blackstone-digital-completes-acquisition-majority-interest-data-center-portfolio",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.25,
+        "reason": "Capital recycling of AWS data center JVs; modest and mostly priced in"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148809063",
+    "created_at": "2026-12-21T13:01:43Z",
+    "headline": "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
+    "url": "https://www.varindia.com/news/microsoft-advances-post-quantum-cryptography-deadline-to-2027-amid-rising-ai-risks",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.03,
+        "confidence": 0.2,
+        "reason": "Product roadmap announcement for 2027; minimal near-term impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148801359",
+    "created_at": "2026-12-21T12:32:02Z",
+    "headline": "Activist Investors Propose Board Changes at NVIDIA",
+    "url": "https://www.marketscreener.com/news/activists-target-nvidia-board-accountability-with-new-proposals-reuters-reports-ce7850d3d888f725",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
         "ticker": "NVDA",
         "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "New export compliance reporting may add minor regulatory friction"
+        "confidence": 0.3,
+        "reason": "Activist governance proposals; typically low short-term price impact"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "147435423",
-    "created_at": "2026-12-18T13:01:22Z",
-    "headline": "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
-    "url": "https://digitalmore.co/jon-prosser-delay-apple-ios-26-leak-lawsuit/",
+    "id": "148801358",
+    "created_at": "2026-12-21T12:32:01Z",
+    "headline": "Citic Securities Adjusts Price Target on Micron Technology",
+    "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-micron-technology-to-1-093-from-1-625-ce7850d3d98ef724",
     "source": "fiscal.ai",
     "market_risk": 0.05,
     "impacts": [
       {
-        "ticker": "AAPL",
-        "sentiment": -0.05,
-        "confidence": 0.1,
-        "reason": "Routine leak litigation procedural filings; minimal financial impact"
+        "ticker": "MU",
+        "sentiment": -0.35,
+        "confidence": 0.4,
+        "reason": "Citic sharply cuts price target from $1,625 to $1,093"
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "147422782",
-    "created_at": "2026-12-18T12:32:08Z",
-    "headline": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
-    "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c",
+    "id": "148801168",
+    "created_at": "2026-12-21T12:31:30Z",
+    "headline": "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
+    "url": "https://www.newsnow.co.uk/h/Technology/Cyber+Security/AI+Security",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.02,
+        "confidence": 0.15,
+        "reason": "Executive commentary on cybersecurity; no concrete financial change"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148791212",
+    "created_at": "2026-12-21T11:32:12Z",
+    "headline": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+    "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.1,
+        "confidence": 0.3,
+        "reason": "EU regulatory review of Hugging Face deal adds deal uncertainty"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148791211",
+    "created_at": "2026-12-21T11:32:12Z",
+    "headline": "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+    "url": "https://www.marketscreener.com/news/nvidia-teams-up-with-sheba-medical-to-establish-ai-research-center-in-israel-ce7850d2d08efe20",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor healthcare AI research partnership, limited financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148791206",
+    "created_at": "2026-12-21T11:32:06Z",
+    "headline": "Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360",
+    "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-315-from-360-ce7850d2d080f126",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": -0.2,
+        "confidence": 0.4,
+        "reason": "Analyst cuts price target to $315 while keeping Hold rating"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148791047",
+    "created_at": "2026-12-21T11:31:40Z",
+    "headline": "Tesla Launches Supervised Pilot Shuttle Program in Gr\u00fcnheide",
+    "url": "https://www.163.com/dy/article/LEMKV98B0529ECH8.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.03,
+        "confidence": 0.1,
+        "reason": "Small supervised shuttle pilot, negligible financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148791046",
+    "created_at": "2026-12-21T11:31:38Z",
+    "headline": "Amazon, X-energy, and Vistra Announce New Nuclear Energy Collaboration",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.15,
+        "confidence": 0.3,
+        "reason": "Nuclear power deal secures long-term data center energy capacity"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "148751943",
+    "created_at": "2026-12-21T02:01:25Z",
+    "headline": "US Senate Passes AI Chip Export-Control Package",
+    "url": "https://digg.com/world-business/zby436ln",
     "source": "fiscal.ai",
     "market_risk": 0.1,
     "impacts": [
       {
         "ticker": "NVDA",
         "sentiment": -0.4,
-        "confidence": 0.4,
-        "reason": "DOJ probe into export practices with China adds regulatory risk"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147422390",
-    "created_at": "2026-12-18T12:31:39Z",
-    "headline": "Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program",
-    "url": "https://www.finanzen.at/nachrichten/aktien/micron-q1-results-surge-plans-$36-bln-buyback;-sees-strong-q2-but-stable-margin;-shares-drop-1036847160",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
+        "confidence": 0.5,
+        "reason": "Senate-passed China AI chip export controls restrict Nvidia sales"
+      },
       {
-        "ticker": "MU",
-        "sentiment": 0.8,
-        "confidence": 0.75,
-        "reason": "Record quarter beats estimates; $36B buyback supports shares"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147422385",
-    "created_at": "2026-12-18T12:31:30Z",
-    "headline": "00x Expands Research Farm Using Apple Mac mini M4 Computers",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424238/0/en/00x-expands-its-mac-mini-research-farm-to-hundreds-of-machines.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "147402898",
-    "created_at": "2026-12-18T11:32:33Z",
-    "headline": "JPMorgan Chase and Bank of America to Finance GlobalFoundries Chip Project",
-    "url": "https://www.marketscreener.com/news/jpmorgan-chase-bank-of-america-join-japan-bank-in-financing-globalfoundries-chip-project-ce7850ddd089f527",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "JPM",
-        "sentiment": 0.1,
-        "confidence": 0.15,
-        "reason": "Minor financing role in large chip project; modest fee income"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147402897",
-    "created_at": "2026-12-18T11:32:33Z",
-    "headline": "JPMorgan Chase Targeting July 2027 for Post-Quantum Encryption",
-    "url": "https://www.marketscreener.com/news/jpmorgan-chase-aiming-for-post-quantum-encryption-by-mid-2027-ce7850ddd089f626",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "147402886",
-    "created_at": "2026-12-18T11:32:16Z",
-    "headline": "UK High Court Dismisses Meta's Legal Challenge Against Ofcom Penalty Calculations",
-    "url": "https://www.marketscreener.com/news/uk-high-court-dismisses-meta-s-legal-challenge-to-ofcom-s-online-safety-act-penalty-calculations-ce7850d2d989f22c",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.15,
-        "confidence": 0.2,
-        "reason": "Court upholds Ofcom penalty methodology; modest regulatory overhang"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147402564",
-    "created_at": "2026-12-18T11:31:18Z",
-    "headline": "Amazon Pay India CEO Vikas Bansal Resigns",
-    "url": "https://www.varindia.com/news/amazon-pay-india-ceo-vikas-bansal-quits",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "147333581",
-    "created_at": "2026-12-18T03:01:23Z",
-    "headline": "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
-    "url": "https://natlawreview.com/article/threat-actors-wreaking-havoc-organizations-artex",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": 0.0,
-        "confidence": 0.15,
-        "reason": "Routine security guidance; no clear earnings or revenue impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147329827",
-    "created_at": "2026-12-18T01:02:11Z",
-    "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
-    "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Enterprise AI product plan, but launch is over a year away"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147329793",
-    "created_at": "2026-12-18T01:01:43Z",
-    "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
-    "url": "https://www.marketscreener.com/news/micron-to-invest-25-billion-in-advanced-packing-site-in-new-york-update-ce7850dddb8cff24",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": 0.3,
-        "confidence": 0.4,
-        "reason": "$600M partnership expands silicon carbide and GaN business, modestly positive"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147573840",
-    "created_at": "2026-12-18T16:01:26Z",
-    "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-    "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Market-research note cites Microsoft as a growth contributor; minor, likely priced in."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "147573839",
-    "created_at": "2026-12-18T16:01:17Z",
-    "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
-    "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "147841968",
-    "created_at": "2026-12-18T20:01:19Z",
-    "headline": "Amazon Partners with Zipline for Drone Delivery",
-    "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Drone delivery partnership, but rollout starts 2027; little near-term impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "148160187",
-    "created_at": "2026-12-19T00:02:07Z",
-    "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
-    "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Governance scrutiny over board contacts with administration during CEO turmoil; limited price relevance"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "148160177",
-    "created_at": "2026-12-19T00:01:37Z",
-    "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
-    "url": "https://appleosophy.com/wire/gsvzpnq/",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.1,
-        "confidence": 0.1,
-        "reason": "Reduced patent award is minor; $110.7M is immaterial to Apple's valuation"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "148032759",
-    "created_at": "2026-12-18T22:31:33Z",
-    "headline": "Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant",
-    "url": "https://world.einnews.com/pr_news/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "$40M state grant is immaterial to Tesla's financials and likely priced in"
+        "ticker": "AMD",
+        "sentiment": -0.2,
+        "confidence": 0.3,
+        "reason": "Export controls on advanced AI chips may also limit AMD China sales"
       }
     ],
     "scorer": "claude"
