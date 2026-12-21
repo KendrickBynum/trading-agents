@@ -1,42 +1,20 @@
 {
-  "time": "2026-12-21T19:35:51.303446+00:00",
+  "time": "2026-12-21T20:35:32.231832+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-21T18:35:31.194087051Z",
+      "time": "2026-12-21T20:12:09.555198Z",
       "book": "options",
-      "symbol": "SPY270115P00735000",
-      "side": "sell",
-      "status": "filled",
-      "order_id": "ed719bdc-ca20-493d-b98e-809705fc331e",
-      "qty": 1.0,
-      "price": 11.37,
-      "notional": 1137.0,
-      "reason": "signals turned against the put (+0.06)",
-      "underlying": "SPY",
-      "realized_pl": -283.0
-    },
-    {
       "symbol": "NVDA270122P00145000",
       "side": "buy",
-      "qty": 1,
-      "limit": 9.75,
-      "underlying": "NVDA",
-      "notional": 975.0,
-      "score": -0.486,
-      "factors": {
-        "trend": -0.995,
-        "levels": 0.0,
-        "flow": 0.041,
-        "pattern": -0.48,
-        "news": -0.656
-      },
-      "reason": "PUT NVDA $145 exp 2027-01-22 (32d, delta -0.55) on score -0.49; max loss $975",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "6ca38904-a84e-4781-854b-b87273e49044",
-      "book": "options",
-      "time": "2026-12-21T19:35:51.303446+00:00"
+      "qty": 1.0,
+      "price": 9.75,
+      "notional": 975.0,
+      "reason": "PUT NVDA $145 exp 2027-01-22 (32d, delta -0.55) on score -0.49; max loss $975",
+      "underlying": "NVDA"
     }
   ],
   "options_level": 3,
