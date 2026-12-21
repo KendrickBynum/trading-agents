@@ -344,5 +344,59 @@
       }
     ],
     "scorer": "claude"
+  },
+  {
+    "id": "149040533",
+    "created_at": "2026-12-21T19:02:06Z",
+    "headline": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/jpmorgan-stellt-kredit-ueber-559-mio-usd-fuer-waterfront-projekt-in-brooklyn-bereit-ce7850d3db8df52c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "149039713",
+    "created_at": "2026-12-21T19:01:49Z",
+    "headline": "ExxonMobil and partners win Brazilian oil cargo auction",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "149039709",
+    "created_at": "2026-12-21T19:01:40Z",
+    "headline": "Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit",
+    "url": "https://www.classaction.org/news/amazon-prime-settlement-8.25m-deal-ends-lawsuit-over-alleged-delivery-exclusions-in-washington-d.c",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Small $8.25M settlement; immaterial to earnings but mildly negative"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "149039708",
+    "created_at": "2026-12-21T19:01:40Z",
+    "headline": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261221ph24980/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.1,
+        "confidence": 0.25,
+        "reason": "NLRB joint-employer complaint could raise labor costs and litigation risk"
+      }
+    ],
+    "scorer": "claude"
   }
 ]
