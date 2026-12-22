@@ -1,8 +1,30 @@
 {
-  "time": "2026-12-22T16:35:37.707280+00:00",
+  "time": "2026-12-22T17:35:38.500160+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "LRCX270115P00182500",
+      "side": "buy",
+      "qty": 1,
+      "limit": 14.3,
+      "underlying": "LRCX",
+      "notional": 1430.0,
+      "score": -0.348,
+      "factors": {
+        "trend": -0.981,
+        "levels": 0.83,
+        "flow": 0.096,
+        "pattern": -0.144,
+        "news": -0.872
+      },
+      "reason": "PUT LRCX $182.5 exp 2027-01-15 (24d, delta -0.56) on score -0.35; max loss $1,430",
+      "status": "order placed",
+      "order_id": "1050b93e-ce44-473f-871c-3905c7778493",
+      "book": "options",
+      "time": "2026-12-22T17:35:38.500160+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 21,
