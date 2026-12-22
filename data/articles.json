@@ -1,39 +1,5 @@
 [
   {
-    "id": "149092242",
-    "created_at": "2026-12-21T20:01:33Z",
-    "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
-    "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Routine analyst Buy reiteration; limited new information, likely priced in"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149092241",
-    "created_at": "2026-12-21T20:01:32Z",
-    "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
-    "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.05,
-        "confidence": 0.15,
-        "reason": "Minor regional feature expansion; negligible effect on revenue or price"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "149320154",
     "created_at": "2026-12-22T01:01:33Z",
     "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
@@ -512,6 +478,60 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html",
     "source": "fiscal.ai",
     "market_risk": 0.02,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "149759290",
+    "created_at": "2026-12-22T20:02:36Z",
+    "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+    "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Credit downgrade to AA- with negative outlook over governance concerns"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "149759289",
+    "created_at": "2026-12-22T20:02:34Z",
+    "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+    "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "149758264",
+    "created_at": "2026-12-22T20:01:50Z",
+    "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
+    "url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.1,
+    "impacts": [
+      {
+        "ticker": "LRCX",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "New semiconductor equipment regulations may raise compliance costs and limit exports"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "149758261",
+    "created_at": "2026-12-22T20:01:36Z",
+    "headline": "Microsoft Resolves Xbox Service Outage",
+    "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
     "impacts": [],
     "scorer": "claude"
   }
