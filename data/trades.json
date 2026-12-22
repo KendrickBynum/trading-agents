@@ -1234,5 +1234,18 @@
     "status": "submitted",
     "order_id": "9e8a87d1-317a-4ef3-ae07-9603d49a7bf2",
     "book": "stock"
+  },
+  {
+    "time": "2026-12-22T17:43:50.362788Z",
+    "book": "options",
+    "symbol": "LRCX270115P00182500",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "1050b93e-ce44-473f-871c-3905c7778493",
+    "qty": 1.0,
+    "price": 14.3,
+    "notional": 1430.0,
+    "reason": "PUT LRCX $182.5 exp 2027-01-15 (24d, delta -0.56) on score -0.35; max loss $1,430",
+    "underlying": "LRCX"
   }
 ]
