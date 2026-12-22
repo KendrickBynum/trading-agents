@@ -1200,5 +1200,19 @@
     "notional": 975.0,
     "reason": "PUT NVDA $145 exp 2027-01-22 (32d, delta -0.55) on score -0.49; max loss $975",
     "underlying": "NVDA"
+  },
+  {
+    "time": "2026-12-22T14:35:58.16671Z",
+    "book": "options",
+    "symbol": "XOM270115P00155000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "1f8b49c1-8caa-4459-81cf-cbbd43326427",
+    "qty": 2.0,
+    "price": 2.44,
+    "notional": 488.0,
+    "reason": "stop loss (-55%)",
+    "underlying": "XOM",
+    "realized_pl": -592.0
   }
 ]

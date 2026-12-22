@@ -1,31 +1,32 @@
 {
-  "time": "2026-12-22T14:35:40.670895+00:00",
+  "time": "2026-12-22T15:35:34.404269+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-22T14:35:58.16671Z",
+      "book": "options",
       "symbol": "XOM270115P00155000",
       "side": "sell",
-      "reason": "stop loss (-55%)",
-      "qty": 2,
-      "underlying": "XOM",
-      "notional": 482.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "1f8b49c1-8caa-4459-81cf-cbbd43326427",
-      "limit": 2.44,
-      "book": "options",
-      "time": "2026-12-22T14:35:40.670895+00:00"
+      "qty": 2.0,
+      "price": 2.44,
+      "notional": 488.0,
+      "reason": "stop loss (-55%)",
+      "underlying": "XOM",
+      "realized_pl": -592.0
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 20,
+    "closed_trades": 21,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
-        "n": 14,
-        "win_rate": 0.571,
-        "total": 2445.0
+        "n": 15,
+        "win_rate": 0.533,
+        "total": 1853.0
       },
       "call": {
         "n": 6,
