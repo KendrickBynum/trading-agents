@@ -1,10 +1,22 @@
 {
-  "time": "2026-12-22T02:45:13.748887+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-22T14:35:40.670895+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "XOM270115P00155000",
+      "side": "sell",
+      "reason": "stop loss (-55%)",
+      "qty": 2,
+      "underlying": "XOM",
+      "notional": 482.0,
+      "status": "order placed",
+      "order_id": "1f8b49c1-8caa-4459-81cf-cbbd43326427",
+      "limit": 2.44,
+      "book": "options",
+      "time": "2026-12-22T14:35:40.670895+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 20,
