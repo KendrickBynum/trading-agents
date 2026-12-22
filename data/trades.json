@@ -1214,5 +1214,25 @@
     "reason": "stop loss (-55%)",
     "underlying": "XOM",
     "realized_pl": -592.0
+  },
+  {
+    "time": "2026-12-22T16:35:32.983642+00:00",
+    "symbol": "MU",
+    "side": "sell",
+    "reason": "negative news (-0.51)",
+    "score": -0.147,
+    "factors": {
+      "trend": -0.111,
+      "levels": 0.626,
+      "flow": 0.521,
+      "pattern": 0.014,
+      "news": -1.0
+    },
+    "news_score": -0.51,
+    "notional": 3071.32,
+    "realized_pl": -172.88,
+    "status": "submitted",
+    "order_id": "9e8a87d1-317a-4ef3-ae07-9603d49a7bf2",
+    "book": "stock"
   }
 ]
