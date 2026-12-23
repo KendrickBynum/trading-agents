@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:29:05.446853+00:00",
-  "market_risk": 0.089,
+  "generated_at": "2026-12-23T14:35:27.556124+00:00",
+  "market_risk": 0.065,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -27,10 +27,31 @@
       "headlines": []
     },
     "NVDA": {
-      "score": -0.34,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": 0.024,
+      "articles": 5,
+      "ai_articles": 5,
       "headlines": [
+        {
+          "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+          "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225",
+          "time": "2026-12-23T11:31:45Z",
+          "sentiment": 0.5,
+          "reason": "Reported ~$250B chip purchase by SpaceX in 2027; strong demand signal"
+        },
+        {
+          "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+          "url": "https://www.marketscreener.com/news/nvidia-linked-chip-smuggling-scandal-exposes-us-delays-in-blacklisting-firms-ce7959dadd8ef424",
+          "time": "2026-12-23T11:31:45Z",
+          "sentiment": -0.3,
+          "reason": "Chip smuggling scandal raises export-control and regulatory risk"
+        },
+        {
+          "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+          "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+          "time": "2026-12-23T03:01:28Z",
+          "sentiment": -0.3,
+          "reason": "Senator urges DOJ antitrust scrutiny of Hugging Face deal"
+        },
         {
           "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
           "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
@@ -44,21 +65,22 @@
           "time": "2026-12-22T16:01:52Z",
           "sentiment": -0.2,
           "reason": "AI chip export restrictions to China could reduce NVIDIA's revenue"
-        },
-        {
-          "headline": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
-          "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925",
-          "time": "2026-12-22T11:31:30Z",
-          "sentiment": -0.5,
-          "reason": "Export controls on advanced chips threaten China revenue exposure"
         }
       ]
     },
     "AMZN": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": 0.3,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Rosenblatt Securities Raises Price Target for Amazon.com",
+          "url": "https://www.marketscreener.com/news/rosenblatt-securities-adjusts-price-target-on-amazon-com-to-360-from-335-ce7959dadc89f727",
+          "time": "2026-12-23T11:31:49Z",
+          "sentiment": 0.3,
+          "reason": "Analyst raises price target from $335 to $360"
+        }
+      ]
     },
     "GOOGL": {
       "score": 0.0,
@@ -67,32 +89,16 @@
       "headlines": []
     },
     "META": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
-          "url": "https://www.marketscreener.com/news/meta-platforms-faces-india-scrutiny-over-decision-to-bar-rival-ai-agents-from-whatsapp-ce7850d3de8ff727",
-          "time": "2026-12-22T11:31:53Z",
-          "sentiment": -0.2,
-          "reason": "Indian antitrust review over blocking rival AI agents on WhatsApp"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "JPM": {
-      "score": 0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges",
-          "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-bank-of-america-avoid-higher-capital-surcharges-next-year-under-fed-cap-ce7850d3dd8eff2c",
-          "time": "2026-12-22T03:01:52Z",
-          "sentiment": 0.2,
-          "reason": "Avoiding higher capital surcharges eases regulatory capital burden; modest positive"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "XOM": {
       "score": 0.0,
@@ -101,30 +107,30 @@
       "headlines": []
     },
     "MU": {
-      "score": -0.51,
+      "score": -0.247,
       "articles": 2,
       "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+          "url": "https://www.marketscreener.com/news/phillip-securities-adjusts-price-target-on-micron-technology-to-1-800-from-1-950-ce7959dadd81f62d",
+          "time": "2026-12-23T11:31:58Z",
+          "sentiment": -0.2,
+          "reason": "Price target trimmed from $1,950 to $1,800; still well above prior levels"
+        },
         {
           "headline": "Congress Passes Export Controls Modernization Act of 2026",
           "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
           "time": "2026-12-22T16:01:52Z",
           "sentiment": -0.4,
           "reason": "Export restrictions on AI chips and equipment to China may curb Micron's sales"
-        },
-        {
-          "headline": "Semiconductor Stocks Decline Following Export-Controls Legislation",
-          "url": "https://www.marketscreener.com/news/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-ce7850d3d08df72c",
-          "time": "2026-12-22T14:31:31Z",
-          "sentiment": -0.6,
-          "reason": "Shares fell 5.3% on export-controls legislation passage"
         }
       ]
     },
     "LRCX": {
-      "score": -0.394,
-      "articles": 4,
-      "ai_articles": 4,
+      "score": -0.3,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
         {
           "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
@@ -139,34 +145,20 @@
           "time": "2026-12-22T16:01:52Z",
           "sentiment": -0.3,
           "reason": "Restricting chip manufacturing equipment exports to China hurts Lam Research demand"
-        },
-        {
-          "headline": "Mizuho Adjusts Price Target on Lam Research to $275 From $360",
-          "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-lam-research-to-275-from-360-ce7850d3d188f225",
-          "time": "2026-12-22T12:32:04Z",
-          "sentiment": -0.5,
-          "reason": "Large price target cut from $360 to $275"
-        },
-        {
-          "headline": "Semiconductor Stocks Decline Following New US Export Restrictions to China",
-          "url": "https://fourweekmba.com/ai-13-chip-stocks-lose-market-value-premarket-december-22/",
-          "time": "2026-12-22T11:31:51Z",
-          "sentiment": -0.5,
-          "reason": "Semi equipment selloff on new China chip export restrictions"
         }
       ]
     },
     "TSLA": {
-      "score": 0.2,
+      "score": -0.2,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490",
-          "url": "https://www.moomoo.com/news/post/1008296036/piper-sandler-maintains-tesla-tslaus-with-buy-rating-raises-target",
-          "time": "2026-12-22T14:31:33Z",
-          "sentiment": 0.2,
-          "reason": "Buy rating reaffirmed with higher price target"
+          "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c",
+          "time": "2026-12-23T12:32:59Z",
+          "sentiment": -0.2,
+          "reason": "New fatal-crash lawsuit over driver-assistance tech; litigation overhang"
         }
       ]
     },
@@ -185,9 +177,9 @@
       ]
     },
     "AMD": {
-      "score": -0.158,
-      "articles": 3,
-      "ai_articles": 3,
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Congress Passes Export Controls Modernization Act of 2026",
@@ -195,20 +187,6 @@
           "time": "2026-12-22T16:01:52Z",
           "sentiment": -0.2,
           "reason": "AI chip export restrictions to China could reduce AMD's revenue"
-        },
-        {
-          "headline": "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
-          "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-advanced-micro-devices-to-620-from-610-ce7850d3d18bf12d",
-          "time": "2026-12-22T14:31:50Z",
-          "sentiment": 0.2,
-          "reason": "Analyst price target raised modestly; routine sentiment signal"
-        },
-        {
-          "headline": "US Congress Passes New Export Restrictions on Advanced Microchips",
-          "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925",
-          "time": "2026-12-22T11:31:39Z",
-          "sentiment": -0.4,
-          "reason": "Export restrictions on advanced chips to China may hurt sales"
         }
       ]
     }
