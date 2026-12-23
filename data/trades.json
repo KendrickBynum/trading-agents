@@ -1247,5 +1247,19 @@
     "notional": 1430.0,
     "reason": "PUT LRCX $182.5 exp 2027-01-15 (24d, delta -0.56) on score -0.35; max loss $1,430",
     "underlying": "LRCX"
+  },
+  {
+    "time": "2026-12-23T16:35:53.795065571Z",
+    "book": "options",
+    "symbol": "LRCX270115P00182500",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "748e1337-3f37-40eb-a54f-1ee8df5fccee",
+    "qty": 1.0,
+    "price": 12.55,
+    "notional": 1255.0,
+    "reason": "signals turned against the put (+0.05)",
+    "underlying": "LRCX",
+    "realized_pl": -175.0
   }
 ]
