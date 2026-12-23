@@ -1,8 +1,22 @@
 {
-  "time": "2026-12-23T15:35:30.160382+00:00",
+  "time": "2026-12-23T16:35:52.968246+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "LRCX270115P00182500",
+      "side": "sell",
+      "reason": "signals turned against the put (+0.05)",
+      "qty": 1,
+      "underlying": "LRCX",
+      "notional": 1255.0,
+      "status": "order placed",
+      "order_id": "748e1337-3f37-40eb-a54f-1ee8df5fccee",
+      "limit": 12.45,
+      "book": "options",
+      "time": "2026-12-23T16:35:52.968246+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 21,

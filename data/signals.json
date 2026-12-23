@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T15:35:25.440876+00:00",
-  "market_risk": 0.065,
+  "generated_at": "2026-12-23T16:35:27.442067+00:00",
+  "market_risk": 0.06,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -27,9 +27,9 @@
       "headlines": []
     },
     "NVDA": {
-      "score": 0.024,
-      "articles": 5,
-      "ai_articles": 5,
+      "score": 0.034,
+      "articles": 4,
+      "ai_articles": 4,
       "headlines": [
         {
           "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
@@ -58,13 +58,6 @@
           "time": "2026-12-22T20:02:36Z",
           "sentiment": -0.3,
           "reason": "Credit downgrade to AA- with negative outlook over governance concerns"
-        },
-        {
-          "headline": "Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-          "time": "2026-12-22T16:01:52Z",
-          "sentiment": -0.2,
-          "reason": "AI chip export restrictions to China could reduce NVIDIA's revenue"
         }
       ]
     },
@@ -89,10 +82,18 @@
       "headlines": []
     },
     "META": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+          "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
+          "time": "2026-12-23T16:02:06Z",
+          "sentiment": -0.2,
+          "reason": "Potential Dutch regulatory ban on smart glasses; privacy scrutiny, limited scope"
+        }
+      ]
     },
     "JPM": {
       "score": 0.0,
@@ -107,9 +108,9 @@
       "headlines": []
     },
     "MU": {
-      "score": -0.247,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
@@ -117,20 +118,13 @@
           "time": "2026-12-23T11:31:58Z",
           "sentiment": -0.2,
           "reason": "Price target trimmed from $1,950 to $1,800; still well above prior levels"
-        },
-        {
-          "headline": "Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-          "time": "2026-12-22T16:01:52Z",
-          "sentiment": -0.4,
-          "reason": "Export restrictions on AI chips and equipment to China may curb Micron's sales"
         }
       ]
     },
     "LRCX": {
       "score": -0.3,
-      "articles": 2,
-      "ai_articles": 2,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
@@ -138,21 +132,21 @@
           "time": "2026-12-22T20:01:50Z",
           "sentiment": -0.3,
           "reason": "New semiconductor equipment regulations may raise compliance costs and limit exports"
-        },
-        {
-          "headline": "Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-          "time": "2026-12-22T16:01:52Z",
-          "sentiment": -0.3,
-          "reason": "Restricting chip manufacturing equipment exports to China hurts Lam Research demand"
         }
       ]
     },
     "TSLA": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.001,
+      "articles": 2,
+      "ai_articles": 2,
       "headlines": [
+        {
+          "headline": "Tesla Launches FSD (Supervised) in Germany",
+          "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country",
+          "time": "2026-12-23T16:01:28Z",
+          "sentiment": 0.2,
+          "reason": "FSD Supervised rollout in Germany; incremental expansion, possibly partly priced in"
+        },
         {
           "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
           "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c",
@@ -163,32 +157,16 @@
       ]
     },
     "ASML": {
-      "score": -0.3,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-          "time": "2026-12-22T16:01:52Z",
-          "sentiment": -0.3,
-          "reason": "Equipment export curbs to China may reduce ASML's addressable market"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     },
     "AMD": {
-      "score": -0.2,
-      "articles": 1,
-      "ai_articles": 1,
-      "headlines": [
-        {
-          "headline": "Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-          "time": "2026-12-22T16:01:52Z",
-          "sentiment": -0.2,
-          "reason": "AI chip export restrictions to China could reduce AMD's revenue"
-        }
-      ]
+      "score": 0.0,
+      "articles": 0,
+      "ai_articles": 0,
+      "headlines": []
     }
   },
   "scorer": "claude",
