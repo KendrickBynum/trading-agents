@@ -1,59 +1,5 @@
 [
   {
-    "id": "149759290",
-    "created_at": "2026-12-22T20:02:36Z",
-    "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
-    "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Credit downgrade to AA- with negative outlook over governance concerns"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149759289",
-    "created_at": "2026-12-22T20:02:34Z",
-    "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
-    "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "149758264",
-    "created_at": "2026-12-22T20:01:50Z",
-    "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
-    "url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "LRCX",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "New semiconductor equipment regulations may raise compliance costs and limit exports"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149758261",
-    "created_at": "2026-12-22T20:01:36Z",
-    "headline": "Microsoft Resolves Xbox Service Outage",
-    "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
-    "source": "fiscal.ai",
-    "market_risk": 0.0,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "150020167",
     "created_at": "2026-12-23T00:01:33Z",
     "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
@@ -354,6 +300,23 @@
         "sentiment": 0.1,
         "confidence": 0.3,
         "reason": "UK regulator approval of Meta's publisher terms reduces regulatory overhang modestly"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "150542786",
+    "created_at": "2026-12-23T20:01:26Z",
+    "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Ongoing UK CMA probe into SMS designation; regulatory overhang, no decision yet"
       }
     ],
     "scorer": "claude"

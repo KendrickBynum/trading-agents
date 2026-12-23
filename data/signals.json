@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:35:03.439518+00:00",
+  "generated_at": "2026-12-23T20:35:29.357201+00:00",
   "market_risk": 0.06,
   "tickers": {
     "SPY": {
@@ -21,15 +21,23 @@
       "headlines": []
     },
     "MSFT": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.15,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
+          "time": "2026-12-23T20:01:26Z",
+          "sentiment": -0.15,
+          "reason": "Ongoing UK CMA probe into SMS designation; regulatory overhang, no decision yet"
+        }
+      ]
     },
     "NVDA": {
-      "score": 0.034,
-      "articles": 4,
-      "ai_articles": 4,
+      "score": 0.066,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
         {
           "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
@@ -51,13 +59,6 @@
           "time": "2026-12-23T03:01:28Z",
           "sentiment": -0.3,
           "reason": "Senator urges DOJ antitrust scrutiny of Hugging Face deal"
-        },
-        {
-          "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
-          "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
-          "time": "2026-12-22T20:02:36Z",
-          "sentiment": -0.3,
-          "reason": "Credit downgrade to AA- with negative outlook over governance concerns"
         }
       ]
     },
@@ -122,9 +123,9 @@
       ]
     },
     "LRCX": {
-      "score": -0.257,
-      "articles": 2,
-      "ai_articles": 2,
+      "score": -0.25,
+      "articles": 1,
+      "ai_articles": 1,
       "headlines": [
         {
           "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
@@ -132,13 +133,6 @@
           "time": "2026-12-23T18:01:30Z",
           "sentiment": -0.25,
           "reason": "Broader chip-equipment export curbs could weigh on China-exposed toolmakers like Lam."
-        },
-        {
-          "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
-          "url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html",
-          "time": "2026-12-22T20:01:50Z",
-          "sentiment": -0.3,
-          "reason": "New semiconductor equipment regulations may raise compliance costs and limit exports"
         }
       ]
     },
