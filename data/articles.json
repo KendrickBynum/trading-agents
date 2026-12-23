@@ -1,49 +1,5 @@
 [
   {
-    "id": "149696956",
-    "created_at": "2026-12-22T19:01:28Z",
-    "headline": "Microsoft Reports Ongoing Xbox Live Outage",
-    "url": "https://www.marketscreener.com/news/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-ce7959dad98ff426",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MSFT",
-        "sentiment": -0.1,
-        "confidence": 0.3,
-        "reason": "Xbox Live outage is a minor, likely short-lived consumer service disruption."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149696954",
-    "created_at": "2026-12-22T19:01:25Z",
-    "headline": "Apple Releases Security Updates for iOS and iPadOS",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.0,
-        "confidence": 0.2,
-        "reason": "Routine security patch; typically already expected and not price-moving."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149696952",
-    "created_at": "2026-12-22T19:01:25Z",
-    "headline": "J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs",
-    "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "149759290",
     "created_at": "2026-12-22T20:02:36Z",
     "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
@@ -364,6 +320,40 @@
         "sentiment": -0.25,
         "confidence": 0.35,
         "reason": "Broader chip-equipment export curbs could weigh on China-exposed toolmakers like Lam."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "150479537",
+    "created_at": "2026-12-23T19:02:48Z",
+    "headline": "ASML Plans to Lobby for Changes to US MATCH Act",
+    "url": "https://www.marketscreener.com/news/asml-plans-to-lobby-for-changes-to-us-chip-bill-ce7959dade80f527",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "ASML",
+        "sentiment": -0.1,
+        "confidence": 0.3,
+        "reason": "Lobbying to change MATCH Act export controls signals regulatory uncertainty for China operations"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "150478443",
+    "created_at": "2026-12-23T19:01:36Z",
+    "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
+    "url": "https://www.moomoo.com/news/post/1008417247/uk-competition-watchdog-welcomes-meta-s-tweaks-to-publisher-content",
+    "source": "fiscal.ai",
+    "market_risk": 0.03,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.1,
+        "confidence": 0.3,
+        "reason": "UK regulator approval of Meta's publisher terms reduces regulatory overhang modestly"
       }
     ],
     "scorer": "claude"
