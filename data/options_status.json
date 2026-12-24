@@ -1,27 +1,22 @@
 {
-  "time": "2026-12-24T17:35:23.215625+00:00",
-  "halts": [],
+  "time": "2026-12-24T18:35:45.627634+00:00",
+  "halts": [
+    "Market closed"
+  ],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-24T17:39:17.34909Z",
+      "book": "options",
       "symbol": "SPY270122C00740000",
       "side": "buy",
-      "qty": 1,
-      "limit": 11.0,
-      "underlying": "SPY",
-      "notional": 1100.0,
-      "score": 0.395,
-      "factors": {
-        "trend": 0.041,
-        "levels": 0.584,
-        "flow": 0.324,
-        "pattern": 0.659
-      },
-      "reason": "CALL SPY $740 exp 2027-01-22 (29d, delta +0.54) on score +0.40; max loss $1,100",
-      "status": "order placed",
+      "status": "filled",
       "order_id": "e3557e8b-a2c5-489f-81cd-cd1542369d74",
-      "book": "options",
-      "time": "2026-12-24T17:35:23.215625+00:00"
+      "qty": 1.0,
+      "price": 10.99,
+      "notional": 1099.0,
+      "reason": "CALL SPY $740 exp 2027-01-22 (29d, delta +0.54) on score +0.40; max loss $1,100",
+      "underlying": "SPY"
     }
   ],
   "options_level": 3,
