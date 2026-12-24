@@ -1,49 +1,5 @@
 [
   {
-    "id": "150020167",
-    "created_at": "2026-12-23T00:01:33Z",
-    "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
-    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "Routine AWS grant to small startup; negligible business impact"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149914443",
-    "created_at": "2026-12-22T22:31:41Z",
-    "headline": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
-    "url": "https://appleosophy.com/wire/snu06wi/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Minor South Korean regulatory corrective order; limited financial exposure"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "149914436",
-    "created_at": "2026-12-22T22:31:36Z",
-    "headline": "JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group",
-    "url": "https://www.investegate.co.uk/announcement/rns/intertek-group--itrk/holding-s-in-company/9939385",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "150145921",
     "created_at": "2026-12-23T12:32:59Z",
     "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
@@ -319,6 +275,33 @@
         "reason": "Ongoing UK CMA probe into SMS designation; regulatory overhang, no decision yet"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "150640039",
+    "created_at": "2026-12-23T21:31:40Z",
+    "headline": "Tesla Delivers First Cybercab to Private Customer",
+    "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "First Cybercab delivery is a modest milestone; impact likely limited and partly expected"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "150640028",
+    "created_at": "2026-12-23T21:31:15Z",
+    "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
+    "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour",
+    "source": "fiscal.ai",
+    "market_risk": 0.02,
+    "impacts": [],
     "scorer": "claude"
   }
 ]
