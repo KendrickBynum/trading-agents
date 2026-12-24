@@ -1,8 +1,29 @@
 {
-  "time": "2026-12-24T16:35:30.982569+00:00",
+  "time": "2026-12-24T17:35:23.215625+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "SPY270122C00740000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 11.0,
+      "underlying": "SPY",
+      "notional": 1100.0,
+      "score": 0.395,
+      "factors": {
+        "trend": 0.041,
+        "levels": 0.584,
+        "flow": 0.324,
+        "pattern": 0.659
+      },
+      "reason": "CALL SPY $740 exp 2027-01-22 (29d, delta +0.54) on score +0.40; max loss $1,100",
+      "status": "order placed",
+      "order_id": "e3557e8b-a2c5-489f-81cd-cd1542369d74",
+      "book": "options",
+      "time": "2026-12-24T17:35:23.215625+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 22,
