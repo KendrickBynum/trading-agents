@@ -1,8 +1,27 @@
 {
-  "time": "2026-12-24T14:35:58.497369+00:00",
+  "time": "2026-12-24T15:35:27.816827+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "reason": "limit buy 0 ATR below $740.05 (score +0.39, trend +0.04)",
+      "qty": 5.4402,
+      "limit": 740.05,
+      "notional": 4026.02,
+      "score": 0.389,
+      "factors": {
+        "trend": 0.044,
+        "levels": 0.531,
+        "flow": 0.38,
+        "pattern": 0.634
+      },
+      "status": "order placed",
+      "order_id": "5663bcbe-dcc8-4992-a07a-b7293457342e",
+      "time": "2026-12-24T15:35:27.816827+00:00"
+    }
+  ],
   "settings": {
     "limit_atr": 0.0,
     "stop_atr": 3.0,
