@@ -1,39 +1,5 @@
 [
   {
-    "id": "150479537",
-    "created_at": "2026-12-23T19:02:48Z",
-    "headline": "ASML Plans to Lobby for Changes to US MATCH Act",
-    "url": "https://www.marketscreener.com/news/asml-plans-to-lobby-for-changes-to-us-chip-bill-ce7959dade80f527",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "ASML",
-        "sentiment": -0.1,
-        "confidence": 0.3,
-        "reason": "Lobbying to change MATCH Act export controls signals regulatory uncertainty for China operations"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "150478443",
-    "created_at": "2026-12-23T19:01:36Z",
-    "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
-    "url": "https://www.moomoo.com/news/post/1008417247/uk-competition-watchdog-welcomes-meta-s-tweaks-to-publisher-content",
-    "source": "fiscal.ai",
-    "market_risk": 0.03,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.1,
-        "confidence": 0.3,
-        "reason": "UK regulator approval of Meta's publisher terms reduces regulatory overhang modestly"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "150542786",
     "created_at": "2026-12-23T20:01:26Z",
     "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
@@ -277,6 +243,23 @@
         "sentiment": 0.05,
         "confidence": 0.2,
         "reason": "Routine AI safety forum membership; minimal expected price impact."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151014183",
+    "created_at": "2026-12-24T19:01:18Z",
+    "headline": "Court Documents Reveal Meta Internal Discussions on AI Traffic Impact",
+    "url": "https://www.techflowpost.com/en-US/newsletter/151122/meta-employees-discuss-ai-risk-of-diverting-publisher-traffic",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Court documents on AI copyright litigation; limited direct price catalyst"
       }
     ],
     "scorer": "claude"
