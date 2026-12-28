@@ -3,6 +3,7 @@
   stock    - whole shares, broker-side trailing stops (trader_agent.py)
   frac     - fractional shares, limit entries, stop-limit exits (frac_agent.py)
   options  - long calls/puts with capped risk (options_agent.py)
+  overnight - holds stocks only while the market is closed (overnight_agent.py)
 
 Every order is tagged with its book in client_order_id. A stock symbol can
 only be held by one share book at a time (owners.json), so the books never
@@ -15,8 +16,8 @@ import uuid
 
 from common import read_json, write_json
 
-BOOKS = ["stock", "frac", "options"]
-PREFIX = {"stock": "stk", "frac": "frc", "options": "opt"}
+BOOKS = ["stock", "frac", "options", "overnight"]
+PREFIX = {"stock": "stk", "frac": "frc", "options": "opt", "overnight": "ovn"}
 OCC = re.compile(r"^([A-Z.]{1,6})(\d{6})([CP])(\d{8})$")
 
 

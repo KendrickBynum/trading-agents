@@ -363,3 +363,51 @@ def test_option_profit_lock():
     assert options_agent.exit_reason(p(0.15), {"peak": 0.42}, None, today, o) is None   # still above +10%
     assert options_agent.exit_reason(p(0.05), {"peak": 0.25}, None, today, o) is None   # never reached +30%
     assert "take profit" in options_agent.exit_reason(p(0.55), {"peak": 0.55}, None, today, o)
+
+
+# ------------------------------------------------------------- overnight
+import overnight_agent as ova  # noqa: E402
+
+OCFG = {**BCFG, "books": {**BCFG["books"], "overnight": {
+    "allocation": 0.2, "max_positions": 2, "lookback_days": 20, "min_edge": 0.05, "cost_bps_per_trade": 1.0,
+    "entry_window_minutes": 60, "entry_cutoff_minutes": 11}}}
+
+
+def test_overnight_phase():
+    o = OCFG["books"]["overnight"]
+    close = "2026-12-28T21:00:00Z"   # 4:00 PM ET
+    t = lambda hh, mm: dt.datetime(2026, 12, 28, hh, mm, tzinfo=dt.timezone.utc)
+    assert ova.phase({"is_open": True, "next_close": close}, t(20, 35), o) == "entry"    # 3:35 PM ET
+    assert ova.phase({"is_open": True, "next_close": close}, t(20, 51), o) == "open"     # past 3:49 cutoff
+    assert ova.phase({"is_open": True, "next_close": close}, t(19, 35), o) == "open"     # 2:35 PM ET
+    assert ova.phase({"is_open": False}, t(14, 5), o) == "closed"
+    early = "2026-11-27T18:00:00Z"   # 1:00 PM ET early close
+    assert ova.phase({"is_open": True, "next_close": early},
+                     dt.datetime(2026, 11, 27, 17, 30, tzinfo=dt.timezone.utc), o) == "entry"
+
+
+def test_overnight_picks_use_only_past_data():
+    def series(night, day, n=30, start=100.0):
+        bs, px, d0 = [], start, dt.date(2026, 11, 1)
+        for i in range(n):
+            o_ = px * night if i else px
+            c_ = o_ * day
+            bs.append({"t": f"{d0 + dt.timedelta(days=i)}T05:00:00Z", "o": o_, "c": c_})
+            px = c_
+        return bs
+    today = dt.date(2026, 11, 30)
+    bars = {"NITE": series(1.004, 0.999), "DAY": series(0.999, 1.004), "FLAT": series(1.0005, 1.0),
+            "WEAK": series(1.003, 1.0)}
+    picks, stats = ova.pick_symbols(bars, OCFG["books"]["overnight"], today)
+    assert picks == ["NITE", "WEAK"]                       # DAY gains in the daytime; FLAT's edge too small
+    assert stats["NITE"]["overnight"] > 0 > stats["NITE"]["daytime"]
+    future = {"NITE": series(1.004, 0.999) + [{"t": "2026-11-30T05:00:00Z", "o": 1.0, "c": 999.0}]}
+    p2, _ = ova.pick_symbols(future, OCFG["books"]["overnight"], today)
+    assert p2 == ["NITE"]                                  # today's (incomplete) bar is ignored
+
+
+def test_overnight_entries():
+    sig = news(NVDA=(-0.5, 3))
+    plan = ova.plan_entries(["META", "NVDA", "MSFT"], {"META": 700.0, "NVDA": 150.0, "MSFT": 500.0},
+                            sig, OCFG, {"MSFT"}, 10000)
+    assert plan == [{"symbol": "META", "qty": 14, "notional": 9800.0}]   # NVDA bad news, MSFT held elsewhere

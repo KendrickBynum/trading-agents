@@ -49,11 +49,11 @@ analysis:
     flow: 0.15              # buying vs selling pressure, volume, VWAP
     pattern: 0.20
 
-# Three strategies ("books") share the account, each with its own slice.
+# Four strategies ("books") share the account, each with its own slice.
 # Turn one off with enabled: false.
 books:
-  stock:                    # whole shares + 4% trailing stop at the broker (rules under risk:)
-    allocation: 0.65
+  stock:                    # whole shares + volatility-sized trailing stop at the broker (rules under risk:)
+    allocation: 0.45
   frac:                     # fractional shares: limit buys on dips, stop-limit exits
     enabled: true
     allocation: 0.20
@@ -90,6 +90,16 @@ books:
     profit_lock_floor: 0.10     # ...sell if it falls back to +10%, so a winner can't turn into a loss
     flip_exit: 0.05         # exit a call if the score drops below -0.05 (put: above +0.05)
     reentry_cooldown_hours: 20
+  overnight:                # holds stocks only while the market is closed
+    enabled: true
+    allocation: 0.20
+    cash_reserve: 0.02
+    max_positions: 4        # how many stocks to hold each night
+    lookback_days: 252      # pick stocks on the past year's overnight vs daytime returns
+    min_edge: 0.05          # overnight must have beaten daytime by 5%+ over that year
+    cost_bps_per_trade: 1.0 # assumed cost per trade (spread/slippage) when picking
+    entry_window_minutes: 60    # buy in the last hour of trading...
+    entry_cutoff_minutes: 11    # ...but before the 3:50 PM ET closing-order cutoff
 
 risk:
   # Buying: the combined score (-1..1) of all factors must clear the bar.

@@ -56,6 +56,7 @@
   .tag { font-size: 11px; font-weight: 650; padding: 1px 7px; border-radius: 999px; background: var(--line); color: var(--muted); white-space: nowrap; }
   .tag.stock { background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--accent); }
   .tag.frac { background: color-mix(in srgb, #b07cff 22%, transparent); color: #9a5cf0; }
+  .tag.overnight { background: color-mix(in srgb, #2aa198 22%, transparent); color: #1f8a82; }
   .tag.options { background: color-mix(in srgb, #e8a33a 25%, transparent); color: #c27a10; }
   .note { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
   .f { display: inline-block; min-width: 44px; text-align: right; padding: 1px 6px; border-radius: 6px; font-size: 13px; }
@@ -178,7 +179,8 @@ async function render() {
   $("day").textContent = signed(status.day_pnl); $("day").className = "value " + cls(status.day_pnl);
   $("dayPct").textContent = pct(status.day_pnl_pct); $("dayPct").className = "sub " + cls(status.day_pnl_pct);
   $("total").textContent = signed(status.total_pnl); $("total").className = "value " + cls(status.total_pnl);
-  $("totalPct").textContent = `${pct(status.total_pnl_pct)} from ${money(status.starting_equity)}`;
+  $("totalPct").textContent = `${pct(status.total_pnl_pct)} from ${money(status.starting_equity)}`
+    + (status.benchmark ? ` · SPY ${pct(status.benchmark.spy_pct)}` : "");
   $("totalPct").className = "sub " + cls(status.total_pnl_pct);
   $("risk").textContent = status.market_risk == null ? "–" : status.market_risk.toFixed(2);
   $("sigAt").textContent = `News read ${when(status.signals_at)}`;
@@ -206,17 +208,19 @@ async function render() {
   }); } catch (e) { console.warn("chart failed", e); }
 
   // Strategy cards
-  const BOOKNAME = {stock: "Stocks", frac: "Fractional", options: "Options"};
+  const BOOKNAME = {stock: "Stocks", frac: "Fractional", options: "Options", overnight: "Overnight"};
   const BOOKDESC = {
     stock: "Whole shares on strong combined signals. Trailing stop at the broker, sized to each stock's normal daily move.",
     frac: "Dollar-sized fractional positions. Limit buys on dips, stop-limit exits that rise with the price.",
-    options: "Calls on strong buy signals, puts on strong sell signals. Max loss per trade = premium paid."};
+    options: "Calls on strong buy signals, puts on strong sell signals. Max loss per trade = premium paid.",
+    overnight: "Holds stocks only while the market is closed: buys at the close, sells at the next open. Picks re-chosen monthly from the past year."};
   const tag = b => `<span class="tag ${b}">${BOOKNAME[b] || b}</span>`;
   const B = status.books || {};
-  $("books").innerHTML = ["stock", "frac", "options"].filter(b => B[b]).map(b => {
+  $("books").innerHTML = ["stock", "frac", "options", "overnight"].filter(b => B[b]).map(b => {
     const x = B[b];
     const extra = b === "frac" && x.settings ? `<div class="row">Bids / stop<b>${x.settings.limit_atr} / ${x.settings.stop_atr} ATR${x.learned?.adopted_learned ? " (learned)" : ""}</b></div>`
-      : b === "options" && x.learned ? `<div class="row">Closed trades<b>${x.learned.closed_trades}${x.learned.closed_trades < 20 ? " (learning)" : ""}</b></div>` : "";
+      : b === "options" && x.learned ? `<div class="row">Closed trades<b>${x.learned.closed_trades}${x.learned.closed_trades < 20 ? " (learning)" : ""}</b></div>`
+      : b === "overnight" ? `<div class="row">Holding tonight's picks<b>${(x.picks || []).join(", ") || "none qualify"}</b></div>` : "";
     const warns = [...(x.halts || []), ...(x.alerts || [])].filter(h => !/Market closed/.test(h));
     return `<div class="book"><h3>${BOOKNAME[b]} ${x.enabled === false ? '<span class="tag">off</span>' : `<span class="tag">${Math.round(x.allocation * 100)}% of account</span>`}</h3>
       <div class="big ${cls(x.pnl)}">${signed(x.pnl)}</div>
@@ -233,10 +237,10 @@ async function render() {
   const bh = equity.filter(e => e.books);
   window._bookChart?.destroy();
   if (window.Chart && bh.length) try {
-    const colors = {stock: line, frac: "#9a5cf0", options: "#e8a33a"};
+    const colors = {stock: line, frac: "#9a5cf0", options: "#e8a33a", overnight: "#2aa198"};
     window._bookChart = new Chart($("bookChart"), {type: "line",
       data: {labels: bh.map(e => new Date(e.time).toLocaleDateString(undefined, {month: "short", day: "numeric"})),
-             datasets: ["stock", "frac", "options"].map(b => ({label: BOOKNAME[b], data: bh.map(e => e.books[b] ?? null),
+             datasets: ["stock", "frac", "options", "overnight"].map(b => ({label: BOOKNAME[b], data: bh.map(e => e.books[b] ?? null),
                borderColor: colors[b], pointRadius: 0, borderWidth: 2, tension: .25}))},
       options: {maintainAspectRatio: false, plugins: {legend: {labels: {color: muted, boxWidth: 12}},
                 tooltip: {callbacks: {label: c => `${c.dataset.label}: ${signed(c.parsed.y)}`}}},
@@ -259,7 +263,7 @@ async function render() {
   ], status.positions || [], "No open positions.");
   const rng = status.trailing_stop_range;
   $("posNote").textContent = status.trailing_stop_atr != null
-    ? `Stocks: trailing stop at the broker, ${status.trailing_stop_atr}× each stock's normal daily move below its high (${Math.round(rng[0] * 100)}–${Math.round(rng[1] * 100)}%), checked continuously; jumpier stocks get wider stops and smaller positions. Fractional: stop-limit order kept under the highest price, raised each run. Options: sold at +50%, −50%, a signal flip, or 7 days before expiry.`
+    ? `Stocks: trailing stop at the broker, ${status.trailing_stop_atr}× each stock's normal daily move below its high (${Math.round(rng[0] * 100)}–${Math.round(rng[1] * 100)}%), checked continuously; jumpier stocks get wider stops and smaller positions. Fractional: stop-limit order kept under the highest price, raised each run. Options: sold at +50%, −50%, a profit lock (once +30%, out if back to +10%), a signal flip, or 7 days before expiry. Overnight: no stops, since it only holds while the market is closed.`
     : "";
 
   // Factor scores per stock

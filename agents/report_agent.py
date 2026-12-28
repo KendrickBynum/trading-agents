@@ -6,7 +6,9 @@ from __future__ import annotations
 import sys
 
 import books
-from common import Alpaca, load_config, now_utc, read_json, write_json
+import datetime as dt
+
+from common import Alpaca, load_config, now_utc, parse_time, read_json, write_json
 
 
 def main() -> int:
@@ -22,26 +24,37 @@ def main() -> int:
 
     stock_state = read_json("state.json", {})
     starting = stock_state.get("starting_equity", equity)
-    st = {"stock": read_json("stock_status.json", {}), "frac": read_json("frac_status.json", {}),
-          "options": read_json("options_status.json", {})}
-    bstate = {"stock": stock_state, "frac": read_json("frac_state.json", {}),
-              "options": read_json("options_state.json", {})}
-    since = {"stock": stock_state.get("started_at"), "frac": bstate["frac"].get("started_at"),
-             "options": bstate["options"].get("started_at")}
-    capital = {"stock": round(starting * cfg["books"]["stock"]["allocation"], 2),
-               "frac": bstate["frac"].get("capital", equity * cfg["books"]["frac"]["allocation"]),
-               "options": bstate["options"].get("capital", equity * cfg["books"]["options"]["allocation"])}
+    st = {b: read_json(f"{b}_status.json", {}) for b in books.BOOKS}
+    bstate = {b: (stock_state if b == "stock" else read_json(f"{b}_state.json", {})) for b in books.BOOKS}
+    since = {b: bstate[b].get("started_at") for b in books.BOOKS}
+    capital = {b: bstate[b].get("capital", round((starting if b == "stock" else equity) * cfg["books"][b]["allocation"], 2))
+               for b in books.BOOKS}
     summary = {}
     for b in books.BOOKS:
         summary[b] = {**books.book_summary(b, positions, trades, owners, capital[b], since[b]),
                       "since": since[b], "allocation": cfg["books"][b]["allocation"],
                       "enabled": cfg["books"][b].get("enabled", True),
-                      "halts": [h for h in st[b].get("halts", []) if h != "Market closed"],
+                      "halts": [h for h in st[b].get("halts", [])
+                                if h not in ("Market closed", "Waiting for the last hour of trading")],
                       "alerts": st[b].get("alerts", [])}
     summary["frac"]["settings"] = st["frac"].get("settings")
     summary["frac"]["learned"] = st["frac"].get("learned")
     summary["options"]["learned"] = st["options"].get("learned")
     summary["options"]["options_level"] = st["options"].get("options_level")
+    summary["overnight"]["picks"] = (st["overnight"].get("picks") or {}).get("symbols")
+    summary["overnight"]["picks_month"] = (st["overnight"].get("picks") or {}).get("month")
+    summary["overnight"]["phase"] = st["overnight"].get("phase")
+
+    # Benchmark: what SPY did over the same period, to compare against.
+    bench = None
+    try:
+        start = parse_time(stock_state.get("started_at"))
+        sb = alpaca.bars(["SPY"], "1Day", start - dt.timedelta(days=1)).get("SPY") or []
+        sb = [b for b in sb if parse_time(b["t"]).date() >= start.date()]
+        if len(sb) > 1:
+            bench = {"spy_pct": round(sb[-1]["c"] / sb[0]["o"] - 1, 5), "since": sb[0]["t"][:10]}
+    except Exception as e:
+        print("benchmark unavailable:", str(e)[:120])
 
     stops = {}
     for o in orders:
@@ -82,7 +95,7 @@ def main() -> int:
         "buy_threshold": st["stock"].get("buy_threshold"), "exit_threshold": st["stock"].get("exit_threshold"),
         "trailing_stop_atr": st["stock"].get("trailing_stop_atr"),
         "trailing_stop_range": st["stock"].get("trailing_stop_range"), "max_hold_days": st["stock"].get("max_hold_days"),
-        "books": summary, "positions": rows,
+        "books": summary, "positions": rows, "benchmark": bench,
     }
     write_json("status.json", status)
     hist = read_json("equity.json", [])

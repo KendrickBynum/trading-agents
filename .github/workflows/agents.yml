@@ -30,6 +30,16 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Overnight agent   # first, so closing-auction orders make the 3:50 PM ET cutoff
+        continue-on-error: true
+        working-directory: agents
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          KILL_SWITCH: ${{ vars.KILL_SWITCH }}
+          LIVE_TRADING: ${{ vars.LIVE_TRADING }}
+        run: python overnight_agent.py
+
       - name: News agent
         continue-on-error: true   # trader still manages stop-losses if news fails
         working-directory: agents
