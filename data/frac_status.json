@@ -1,10 +1,21 @@
 {
-  "time": "2026-12-28T18:35:29.107706+00:00",
+  "time": "2026-12-28T19:35:33.938430+00:00",
   "halts": [],
-  "alerts": [
-    "Could not place stop on QQQ: Alpaca POST https://paper-api.alpaca.markets/v2/orders -> 403: {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"5.9585\","
+  "alerts": [],
+  "last_actions": [
+    {
+      "symbol": "META",
+      "side": "sell",
+      "reason": "max hold reached (10 days)",
+      "qty": 5.6273,
+      "notional": 4108.27,
+      "realized_pl": 84.75,
+      "status": "submitted",
+      "order_id": "6cc997f6-d4dd-4737-a67e-705bd9bced7e",
+      "book": "frac",
+      "time": "2026-12-28T19:35:33.938430+00:00"
+    }
   ],
-  "last_actions": [],
   "settings": {
     "limit_atr": 0.0,
     "stop_atr": 3.0,
