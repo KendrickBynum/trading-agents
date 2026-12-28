@@ -1,25 +1,19 @@
 {
-  "time": "2026-12-28T14:35:54.947613+00:00",
+  "time": "2026-12-28T15:35:28.844262+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-28T14:37:56.96225Z",
+      "book": "frac",
       "symbol": "QQQ",
       "side": "buy",
-      "reason": "limit buy 0 ATR below $675.68 (score +0.38, trend +0.16)",
-      "qty": 5.9585,
-      "limit": 675.68,
-      "notional": 4026.04,
-      "score": 0.377,
-      "factors": {
-        "trend": 0.162,
-        "levels": 0.928,
-        "flow": 0.352,
-        "pattern": 0.198
-      },
-      "status": "order placed",
+      "status": "filled",
       "order_id": "2978fe42-de53-4e25-9496-6b92da7d4b62",
-      "time": "2026-12-28T14:35:54.947613+00:00"
+      "qty": 5.9585,
+      "price": 674.545738,
+      "notional": 4019.28,
+      "reason": "limit buy 0 ATR below $675.68 (score +0.38, trend +0.16)"
     }
   ],
   "settings": {

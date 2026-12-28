@@ -1286,5 +1286,31 @@
     "notional": 1099.0,
     "reason": "CALL SPY $740 exp 2027-01-22 (29d, delta +0.54) on score +0.40; max loss $1,100",
     "underlying": "SPY"
+  },
+  {
+    "time": "2026-12-28T14:37:56.96225Z",
+    "book": "frac",
+    "symbol": "QQQ",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "2978fe42-de53-4e25-9496-6b92da7d4b62",
+    "qty": 5.9585,
+    "price": 674.545738,
+    "notional": 4019.28,
+    "reason": "limit buy 0 ATR below $675.68 (score +0.38, trend +0.16)"
+  },
+  {
+    "time": "2026-12-28T14:36:02.668735Z",
+    "book": "options",
+    "symbol": "NVDA270122P00145000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "e6a80e0e-2f97-4f25-8a42-e737c9705f72",
+    "qty": 1.0,
+    "price": 10.2,
+    "notional": 1020.0,
+    "reason": "profit lock (was up +41%, fell back to +3%)",
+    "underlying": "NVDA",
+    "realized_pl": 45.0
   }
 ]
