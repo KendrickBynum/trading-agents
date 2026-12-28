@@ -1,91 +1,176 @@
 [
   {
-    "id": "151204629",
-    "created_at": "2026-12-25T12:31:22Z",
-    "headline": "Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration",
-    "url": "https://www.moomoo.com/hans/news/post/1008577099",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": 0.15,
-        "confidence": 0.3,
-        "reason": "Talks to integrate AI agents could expand Meta's AI distribution, but still exploratory"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.1,
-        "confidence": 0.25,
-        "reason": "Possible AI agent partnership is exploratory and reverses prior restrictions"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151196823",
-    "created_at": "2026-12-25T11:31:25Z",
-    "headline": "US President Signs Legislation Restricting AI Chip Exports to China",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887",
+    "id": "151512834",
+    "created_at": "2026-12-28T14:31:33Z",
+    "headline": "ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027",
+    "url": "https://africa.com/apo/five-projects-that-will-define-african-energy-in-2027",
     "source": "fiscal.ai",
     "market_risk": 0.1,
     "impacts": [
       {
-        "ticker": "NVDA",
-        "sentiment": -0.4,
-        "confidence": 0.6,
-        "reason": "Stricter AI chip export controls to China directly cut addressable revenue"
+        "ticker": "XOM",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Rovuma LNG FID timing and partner commitments; long-dated, mostly known."
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "151196822",
-    "created_at": "2026-12-25T11:31:25Z",
-    "headline": "Reports Suggest Upcoming NVIDIA GeForce RTX 60 Series Launch",
-    "url": "https://www.moomoo.com/news/post/1008569046/a-surge-of-leaks-surrounding-nvidia-s-new-rtx-60",
+    "id": "151500144",
+    "created_at": "2026-12-28T13:01:30Z",
+    "headline": "US Policy Developments Regarding AI Chip Export Controls",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655",
     "source": "fiscal.ai",
-    "market_risk": 0.03,
+    "market_risk": 0.15,
     "impacts": [
       {
         "ticker": "NVDA",
-        "sentiment": 0.1,
+        "sentiment": -0.1,
         "confidence": 0.2,
-        "reason": "Unconfirmed leaks of RTX 60 launch; routine product-cycle speculation"
+        "reason": "Unclear shift on AI chip export restriction legislation; direction ambiguous."
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "151162973",
-    "created_at": "2026-12-25T03:01:30Z",
-    "headline": "Meta to Appeal Dutch Court Ruling Halting Smart Glasses Sales",
-    "url": "https://www.marketscreener.com/news/meta-to-appeal-dutch-ban-on-smartglasses-sale-ce7959dbdb89f624",
+    "id": "151500143",
+    "created_at": "2026-12-28T13:01:27Z",
+    "headline": "Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs",
+    "url": "https://www.moomoo.com/hans/news/post/1008652997/market-chatter-prices-of-credit-default-swaps-tied-to-bonds",
     "source": "fiscal.ai",
-    "market_risk": 0.03,
+    "market_risk": 0.2,
     "impacts": [
       {
         "ticker": "META",
-        "sentiment": -0.1,
-        "confidence": 0.3,
-        "reason": "Regional sales halt in Netherlands is small; Meta is appealing"
+        "sentiment": -0.3,
+        "confidence": 0.35,
+        "reason": "Rising CDS prices signal higher perceived default or credit risk."
       }
     ],
     "scorer": "claude"
   },
   {
-    "id": "151242676",
-    "created_at": "2026-12-25T15:32:07Z",
-    "headline": "U.S. Representative Kevin Hern Discloses Sale of ASML Holding N.V. Shares",
-    "url": "https://www.moomoo.com/stock/ASML-US?chain_id=Name1K9-3FXPhg.1lioo40&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FQQQ261223P693000-US%22%7D",
+    "id": "151497343",
+    "created_at": "2026-12-28T12:31:42Z",
+    "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
+    "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
     "source": "fiscal.ai",
-    "market_risk": 0.0,
+    "market_risk": 0.2,
     "impacts": [
       {
-        "ticker": "ASML",
+        "ticker": "AMD",
+        "sentiment": -0.4,
+        "confidence": 0.45,
+        "reason": "Shares fell on export restriction legislation advancing; China revenue risk."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151497341",
+    "created_at": "2026-12-28T12:31:37Z",
+    "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
+    "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
+    "source": "fiscal.ai",
+    "market_risk": 0.2,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": -0.2,
+        "confidence": 0.3,
+        "reason": "Tighter AI chip export controls to China could curb memory demand there."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.3,
+        "confidence": 0.4,
+        "reason": "Tighter AI chip export controls to China hit NVIDIA's largest restricted market."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151497340",
+    "created_at": "2026-12-28T12:31:30Z",
+    "headline": "Amazon Reports Progress in Combating Fake Reviews",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "Routine fake-review update; minimal price relevance."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151493178",
+    "created_at": "2026-12-28T11:32:00Z",
+    "headline": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
+    "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
         "sentiment": 0.0,
         "confidence": 0.1,
-        "reason": "Routine congressional disclosure of a partial share sale; no company-specific news"
+        "reason": "Internal engineering reorganization; no clear financial impact."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151493107",
+    "created_at": "2026-12-28T11:31:55Z",
+    "headline": "Amazon Integrates AI Shopping Assistants on Platform",
+    "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.15,
+        "confidence": 0.25,
+        "reason": "AI shopping assistants launch could modestly boost e-commerce engagement."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151493106",
+    "created_at": "2026-12-28T11:31:55Z",
+    "headline": "Amazon AI Medical Assistant Security Vulnerability Reported",
+    "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": -0.15,
+        "confidence": 0.25,
+        "reason": "Security vulnerability in AI medical assistant may raise liability concerns."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151477756",
+    "created_at": "2026-12-28T02:01:45Z",
+    "headline": "Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel",
+    "url": "https://mashable.com/article/tesla-boring-company-electric-van/?europe=true&utm_source=feedly&utm_medium=webfeeds",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.0,
+        "confidence": 0.1,
+        "reason": "Boring Company vehicle development; immaterial to Tesla's financials."
       }
     ],
     "scorer": "claude"

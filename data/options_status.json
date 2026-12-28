@@ -1,10 +1,22 @@
 {
-  "time": "2026-12-26T01:21:38.259156+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-28T14:35:56.963740+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "NVDA270122P00145000",
+      "side": "sell",
+      "reason": "profit lock (was up +41%, fell back to +3%)",
+      "qty": 1,
+      "underlying": "NVDA",
+      "notional": 1000.0,
+      "status": "order placed",
+      "order_id": "e6a80e0e-2f97-4f25-8a42-e737c9705f72",
+      "limit": 10.15,
+      "book": "options",
+      "time": "2026-12-28T14:35:56.963740+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 22,

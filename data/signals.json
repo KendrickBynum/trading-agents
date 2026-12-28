@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T01:21:35.496073+00:00",
-  "market_risk": 0.04,
+  "generated_at": "2026-12-28T14:35:43.153758+00:00",
+  "market_risk": 0.116,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -27,24 +27,39 @@
       "headlines": []
     },
     "NVDA": {
-      "score": -0.4,
+      "score": -0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "US President Signs Legislation Restricting AI Chip Exports to China",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887",
-          "time": "2026-12-25T11:31:25Z",
-          "sentiment": -0.4,
-          "reason": "Stricter AI chip export controls to China directly cut addressable revenue"
+          "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
+          "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
+          "time": "2026-12-28T12:31:37Z",
+          "sentiment": -0.3,
+          "reason": "Tighter AI chip export controls to China hit NVIDIA's largest restricted market."
         }
       ]
     },
     "AMZN": {
       "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "articles": 2,
+      "ai_articles": 2,
+      "headlines": [
+        {
+          "headline": "Amazon Integrates AI Shopping Assistants on Platform",
+          "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
+          "time": "2026-12-28T11:31:55Z",
+          "sentiment": 0.15,
+          "reason": "AI shopping assistants launch could modestly boost e-commerce engagement."
+        },
+        {
+          "headline": "Amazon AI Medical Assistant Security Vulnerability Reported",
+          "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
+          "time": "2026-12-28T11:31:55Z",
+          "sentiment": -0.15,
+          "reason": "Security vulnerability in AI medical assistant may raise liability concerns."
+        }
+      ]
     },
     "GOOGL": {
       "score": 0.0,
@@ -53,16 +68,16 @@
       "headlines": []
     },
     "META": {
-      "score": 0.15,
+      "score": -0.3,
       "articles": 1,
       "ai_articles": 1,
       "headlines": [
         {
-          "headline": "Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration",
-          "url": "https://www.moomoo.com/hans/news/post/1008577099",
-          "time": "2026-12-25T12:31:22Z",
-          "sentiment": 0.15,
-          "reason": "Talks to integrate AI agents could expand Meta's AI distribution, but still exploratory"
+          "headline": "Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs",
+          "url": "https://www.moomoo.com/hans/news/post/1008652997/market-chatter-prices-of-credit-default-swaps-tied-to-bonds",
+          "time": "2026-12-28T13:01:27Z",
+          "sentiment": -0.3,
+          "reason": "Rising CDS prices signal higher perceived default or credit risk."
         }
       ]
     },
@@ -79,10 +94,18 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.2,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
+          "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
+          "time": "2026-12-28T12:31:37Z",
+          "sentiment": -0.2,
+          "reason": "Tighter AI chip export controls to China could curb memory demand there."
+        }
+      ]
     },
     "LRCX": {
       "score": 0.0,
@@ -103,10 +126,18 @@
       "headlines": []
     },
     "AMD": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.4,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
+          "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
+          "time": "2026-12-28T12:31:42Z",
+          "sentiment": -0.4,
+          "reason": "Shares fell on export restriction legislation advancing; China revenue risk."
+        }
+      ]
     }
   },
   "scorer": "claude",
