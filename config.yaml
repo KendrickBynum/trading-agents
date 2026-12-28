@@ -86,6 +86,8 @@ books:
     take_profit_pct: 0.50
     stop_loss_pct: 0.50
     exit_dte: 7             # always out a week before expiry
+    profit_lock_trigger: 0.30   # once a contract has been up 30%...
+    profit_lock_floor: 0.10     # ...sell if it falls back to +10%, so a winner can't turn into a loss
     flip_exit: 0.05         # exit a call if the score drops below -0.05 (put: above +0.05)
     reentry_cooldown_hours: 20
 

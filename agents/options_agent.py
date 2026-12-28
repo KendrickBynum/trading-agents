@@ -81,6 +81,10 @@ def exit_reason(pos: dict, info: dict, a: dict | None, today: dt.date, o: dict) 
         return f"take profit ({plpc:+.0%})"
     if plpc <= -o["stop_loss_pct"]:
         return f"stop loss ({plpc:+.0%})"
+    peak = max(info.get("peak", plpc), plpc)
+    trig, floor = o.get("profit_lock_trigger"), o.get("profit_lock_floor")
+    if trig is not None and peak >= trig and plpc <= floor:
+        return f"profit lock (was up {peak:+.0%}, fell back to {plpc:+.0%})"
     if a is not None:
         if occ["type"] == "call" and a["combined"] < o["flip_exit"] * -1:
             return f"signals turned against the call ({a['combined']:+.2f})"
@@ -140,6 +144,8 @@ def main() -> int:
     for p in mine:
         e = entries.setdefault(p["symbol"], {"time": now.isoformat()})
         e["avg"] = float(p["avg_entry_price"])
+        if clock["is_open"]:   # best gain seen so far, for the profit lock
+            e["peak"] = max(e.get("peak", -1.0), float(p["unrealized_plpc"]))
     for sym in list(entries):
         if sym not in held:
             info = entries.pop(sym)

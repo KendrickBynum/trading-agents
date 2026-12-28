@@ -219,7 +219,8 @@ BCFG = {**CFG, "risk": {**CFG["risk"], "news_sell_threshold": -0.30},
                   "reentry_cooldown_hours": 20, "min_order_dollars": 25},
                   "options": {"allocation": 0.15, "min_agreeing_factors": 3, "dte_min": 21, "dte_max": 45,
                               "target_delta": 0.55, "max_spread_pct": 0.12, "min_open_interest": 100,
-                              "take_profit_pct": 0.5, "stop_loss_pct": 0.5, "exit_dte": 7, "flip_exit": 0.05}}}
+                              "take_profit_pct": 0.5, "stop_loss_pct": 0.5, "exit_dte": 7, "flip_exit": 0.05,
+                              "profit_lock_trigger": 0.30, "profit_lock_floor": 0.10}}}
 
 
 def test_order_tags_and_occ():
@@ -352,3 +353,13 @@ def test_hard_stop_sits_beyond_wide_trailing_stop():
     assert acts == []        # -8% is inside TSLA's 12% stop: no early backup sell
     acts, _ = run([pos("TSLA", -0.14)], an(), state=state, cfg={**CFG, "watchlist": CFG["watchlist"] + ["TSLA"]})
     assert "stop loss" in acts[0]["reason"]
+
+
+def test_option_profit_lock():
+    o = BCFG["books"]["options"]
+    today = dt.date(2026, 10, 28)
+    p = lambda plpc: {"symbol": "XOM261127P00155000", "unrealized_plpc": str(plpc)}
+    assert "profit lock" in options_agent.exit_reason(p(0.08), {"peak": 0.42}, None, today, o)
+    assert options_agent.exit_reason(p(0.15), {"peak": 0.42}, None, today, o) is None   # still above +10%
+    assert options_agent.exit_reason(p(0.05), {"peak": 0.25}, None, today, o) is None   # never reached +30%
+    assert "take profit" in options_agent.exit_reason(p(0.55), {"peak": 0.55}, None, today, o)
