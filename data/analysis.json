@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:35:29.748391+00:00",
+  "generated_at": "2026-12-29T17:35:25.250230+00:00",
   "weights": {
     "news": 0.3,
     "trend": 0.2,
@@ -13,152 +13,152 @@
   },
   "symbols": {
     "SPY": {
-      "price": 736.28,
-      "combined": -0.032,
+      "price": 735.77,
+      "combined": -0.043,
       "factors": {
-        "trend": -0.023,
-        "levels": -0.674,
-        "flow": 0.216,
-        "pattern": 0.254
+        "trend": -0.029,
+        "levels": -0.569,
+        "flow": 0.196,
+        "pattern": 0.157
       },
       "agreeing": 2,
       "opposing": 1,
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 721.61,
-        "sma50": 735.34,
-        "rsi": 55.3
+        "sma20": 721.59,
+        "sma50": 735.33,
+        "rsi": 55.0
       },
       "levels": {
         "support": 728.76,
         "resistance": 737.73,
-        "atr": 11.1,
+        "atr": 11.14,
         "event": null
       },
       "flow": {
-        "money_flow": 0.164,
-        "rel_volume": 0.45,
-        "vwap": 737.38
+        "money_flow": 0.161,
+        "rel_volume": 0.47,
+        "vwap": 737.12
       },
       "pattern": {
         "win_rate": 0.6,
-        "avg_return": 0.0002,
+        "avg_return": -0.0008,
         "matches": 50
       }
     },
     "QQQ": {
-      "price": 677.01,
-      "combined": 0.289,
+      "price": 676.05,
+      "combined": 0.276,
       "factors": {
-        "trend": 0.171,
-        "levels": 0.83,
-        "flow": 0.283,
-        "pattern": 0.005
+        "trend": 0.161,
+        "levels": 0.901,
+        "flow": 0.229,
+        "pattern": -0.044
       },
       "agreeing": 3,
       "opposing": 0,
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 658.56,
-        "sma50": 670.17,
-        "rsi": 55.3
+        "sma20": 658.51,
+        "sma50": 670.15,
+        "rsi": 54.9
       },
       "levels": {
         "support": 674.8,
         "resistance": 700.29,
-        "atr": 13.98,
+        "atr": 14.02,
         "event": null
       },
       "flow": {
-        "money_flow": 0.217,
-        "rel_volume": 0.38,
-        "vwap": 677.95
+        "money_flow": 0.212,
+        "rel_volume": 0.39,
+        "vwap": 677.76
       },
       "pattern": {
-        "win_rate": 0.44,
-        "avg_return": 0.0061,
+        "win_rate": 0.42,
+        "avg_return": 0.0045,
         "matches": 50
       }
     },
     "AAPL": {
-      "price": 343.83,
-      "combined": 0.065,
+      "price": 342.1,
+      "combined": -0.089,
       "factors": {
-        "trend": -0.361,
-        "levels": 0.27,
-        "flow": 0.237,
-        "pattern": 0.209
+        "trend": -0.399,
+        "levels": -0.177,
+        "flow": 0.063,
+        "pattern": 0.173
       },
-      "agreeing": 3,
-      "opposing": 1,
-      "news_score": 0.0,
-      "news_articles": 0,
-      "trend": {
-        "sma20": 342.17,
-        "sma50": 345.64,
-        "rsi": 51.0
-      },
-      "levels": {
-        "support": 339.5,
-        "resistance": 351.31,
-        "atr": 6.0,
-        "event": null
-      },
-      "flow": {
-        "money_flow": 0.138,
-        "rel_volume": 0.31,
-        "vwap": 343.93
-      },
-      "pattern": {
-        "win_rate": 0.58,
-        "avg_return": 0.0137,
-        "matches": 50
-      }
-    },
-    "MSFT": {
-      "price": 461.93,
-      "combined": -0.41,
-      "factors": {
-        "trend": -0.918,
-        "levels": -0.534,
-        "flow": -0.078,
-        "pattern": -0.058
-      },
-      "agreeing": 0,
+      "agreeing": 1,
       "opposing": 2,
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 453.91,
-        "sma50": 492.33,
-        "rsi": 47.7
+        "sma20": 342.08,
+        "sma50": 345.6,
+        "rsi": 49.1
+      },
+      "levels": {
+        "support": 339.5,
+        "resistance": 343.88,
+        "atr": 6.09,
+        "event": null
+      },
+      "flow": {
+        "money_flow": 0.132,
+        "rel_volume": 0.32,
+        "vwap": 343.63
+      },
+      "pattern": {
+        "win_rate": 0.58,
+        "avg_return": 0.0114,
+        "matches": 50
+      }
+    },
+    "MSFT": {
+      "price": 459.94,
+      "combined": -0.433,
+      "factors": {
+        "trend": -0.926,
+        "levels": -0.489,
+        "flow": -0.243,
+        "pattern": -0.041
+      },
+      "agreeing": 0,
+      "opposing": 3,
+      "news_score": 0.0,
+      "news_articles": 0,
+      "trend": {
+        "sma20": 453.81,
+        "sma50": 492.29,
+        "rsi": 46.8
       },
       "levels": {
         "support": null,
         "resistance": 476.58,
-        "atr": 12.06,
+        "atr": 12.12,
         "event": null
       },
       "flow": {
-        "money_flow": -0.032,
-        "rel_volume": 0.26,
-        "vwap": 462.06
+        "money_flow": -0.038,
+        "rel_volume": 0.27,
+        "vwap": 461.82
       },
       "pattern": {
         "win_rate": 0.58,
-        "avg_return": 0.0063,
+        "avg_return": 0.0075,
         "matches": 50
       }
     },
     "NVDA": {
-      "price": 140.91,
-      "combined": -0.546,
+      "price": 140.54,
+      "combined": -0.545,
       "factors": {
         "trend": -0.994,
-        "levels": -0.602,
-        "flow": -0.016,
+        "levels": -0.587,
+        "flow": -0.025,
         "pattern": -0.454
       },
       "agreeing": 0,
@@ -166,20 +166,20 @@
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 136.55,
-        "sma50": 164.06,
-        "rsi": 46.8
+        "sma20": 136.53,
+        "sma50": 164.05,
+        "rsi": 46.6
       },
       "levels": {
         "support": null,
         "resistance": 147.25,
-        "atr": 6.37,
+        "atr": 6.44,
         "event": null
       },
       "flow": {
-        "money_flow": 0.1,
-        "rel_volume": 0.38,
-        "vwap": 141.73
+        "money_flow": 0.101,
+        "rel_volume": 0.4,
+        "vwap": 141.47
       },
       "pattern": {
         "win_rate": 0.48,
@@ -188,12 +188,12 @@
       }
     },
     "AMZN": {
-      "price": 272.98,
-      "combined": -0.001,
+      "price": 272.89,
+      "combined": -0.0,
       "factors": {
-        "trend": 0.708,
-        "levels": -0.596,
-        "flow": 0.185,
+        "trend": 0.707,
+        "levels": -0.582,
+        "flow": 0.178,
         "pattern": -0.405
       },
       "agreeing": 2,
@@ -203,7 +203,7 @@
       "trend": {
         "sma20": 261.4,
         "sma50": 258.54,
-        "rsi": 62.2
+        "rsi": 62.1
       },
       "levels": {
         "support": 266.57,
@@ -212,9 +212,9 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.152,
-        "rel_volume": 0.32,
-        "vwap": 273.47
+        "money_flow": 0.151,
+        "rel_volume": 0.33,
+        "vwap": 273.42
       },
       "pattern": {
         "win_rate": 0.42,
@@ -223,12 +223,12 @@
       }
     },
     "GOOGL": {
-      "price": 286.09,
-      "combined": 0.013,
+      "price": 286.6,
+      "combined": 0.023,
       "factors": {
-        "trend": -0.096,
-        "levels": 0.033,
-        "flow": -0.087,
+        "trend": -0.083,
+        "levels": -0.019,
+        "flow": -0.003,
         "pattern": 0.18
       },
       "agreeing": 1,
@@ -236,9 +236,9 @@
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 282.99,
-        "sma50": 290.2,
-        "rsi": 50.4
+        "sma20": 283.01,
+        "sma50": 290.21,
+        "rsi": 50.8
       },
       "levels": {
         "support": 276.78,
@@ -247,9 +247,9 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.051,
-        "rel_volume": 0.36,
-        "vwap": 287.49
+        "money_flow": 0.052,
+        "rel_volume": 0.37,
+        "vwap": 287.25
       },
       "pattern": {
         "win_rate": 0.58,
@@ -258,22 +258,22 @@
       }
     },
     "META": {
-      "price": 726.18,
-      "combined": 0.491,
+      "price": 723.78,
+      "combined": 0.472,
       "factors": {
-        "trend": 0.972,
-        "levels": 0.545,
-        "flow": -0.084,
-        "pattern": 0.401
+        "trend": 0.971,
+        "levels": 0.623,
+        "flow": -0.232,
+        "pattern": 0.386
       },
       "agreeing": 3,
-      "opposing": 0,
+      "opposing": 1,
       "news_score": -0.2,
       "news_articles": 1,
       "trend": {
-        "sma20": 681.5,
-        "sma50": 648.71,
-        "rsi": 64.7
+        "sma20": 681.38,
+        "sma50": 648.66,
+        "rsi": 63.7
       },
       "levels": {
         "support": 711.89,
@@ -282,33 +282,33 @@
         "event": null
       },
       "flow": {
-        "money_flow": -0.042,
-        "rel_volume": 0.36,
-        "vwap": 726.18
+        "money_flow": -0.05,
+        "rel_volume": 0.37,
+        "vwap": 725.95
       },
       "pattern": {
-        "win_rate": 0.68,
-        "avg_return": 0.0113,
+        "win_rate": 0.7,
+        "avg_return": 0.0116,
         "matches": 50
       }
     },
     "JPM": {
-      "price": 311.06,
-      "combined": -0.215,
+      "price": 311.17,
+      "combined": -0.199,
       "factors": {
-        "trend": -0.727,
-        "levels": -0.215,
-        "flow": -0.054,
-        "pattern": 0.176
+        "trend": -0.723,
+        "levels": -0.222,
+        "flow": -0.03,
+        "pattern": 0.218
       },
       "agreeing": 1,
       "opposing": 2,
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 308.55,
-        "sma50": 323.41,
-        "rsi": 47.9
+        "sma20": 308.56,
+        "sma50": 323.42,
+        "rsi": 48.2
       },
       "levels": {
         "support": null,
@@ -318,32 +318,32 @@
       },
       "flow": {
         "money_flow": -0.006,
-        "rel_volume": 0.27,
-        "vwap": 311.32
+        "rel_volume": 0.28,
+        "vwap": 311.29
       },
       "pattern": {
         "win_rate": 0.54,
-        "avg_return": 0.0062,
+        "avg_return": 0.0077,
         "matches": 50
       }
     },
     "XOM": {
-      "price": 162.81,
-      "combined": 0.047,
+      "price": 162.92,
+      "combined": 0.042,
       "factors": {
-        "trend": -0.31,
-        "levels": -0.345,
-        "flow": 0.062,
-        "pattern": 0.686
+        "trend": -0.304,
+        "levels": -0.403,
+        "flow": 0.096,
+        "pattern": 0.679
       },
       "agreeing": 1,
       "opposing": 2,
       "news_score": -0.15,
       "news_articles": 1,
       "trend": {
-        "sma20": 157.89,
+        "sma20": 157.9,
         "sma50": 165.02,
-        "rsi": 56.6
+        "rsi": 56.8
       },
       "levels": {
         "support": 159.81,
@@ -352,58 +352,58 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.035,
-        "rel_volume": 0.4,
-        "vwap": 162.83
+        "money_flow": 0.036,
+        "rel_volume": 0.41,
+        "vwap": 162.84
       },
       "pattern": {
         "win_rate": 0.72,
-        "avg_return": 0.0218,
+        "avg_return": 0.0217,
         "matches": 50
       }
     },
     "MU": {
-      "price": 727.43,
-      "combined": 0.031,
+      "price": 718.78,
+      "combined": 0.082,
       "factors": {
-        "trend": -0.156,
-        "levels": -0.429,
-        "flow": 0.06,
-        "pattern": 0.543
+        "trend": -0.18,
+        "levels": -0.27,
+        "flow": 0.029,
+        "pattern": 0.649
       },
       "agreeing": 1,
       "opposing": 2,
       "news_score": -0.3,
       "news_articles": 1,
       "trend": {
-        "sma20": 750.75,
-        "sma50": 769.36,
-        "rsi": 46.3
+        "sma20": 750.33,
+        "sma50": 769.2,
+        "rsi": 45.5
       },
       "levels": {
         "support": 651.81,
         "resistance": 757.38,
-        "atr": 52.16,
+        "atr": 52.78,
         "event": null
       },
       "flow": {
-        "money_flow": 0.161,
-        "rel_volume": 0.42,
-        "vwap": 732.73
+        "money_flow": 0.156,
+        "rel_volume": 0.45,
+        "vwap": 729.03
       },
       "pattern": {
-        "win_rate": 0.68,
-        "avg_return": 0.0123,
+        "win_rate": 0.7,
+        "avg_return": 0.0172,
         "matches": 50
       }
     },
     "LRCX": {
-      "price": 181.79,
-      "combined": -0.089,
+      "price": 181.74,
+      "combined": -0.082,
       "factors": {
         "trend": -0.98,
-        "levels": 0.636,
-        "flow": 0.202,
+        "levels": 0.637,
+        "flow": 0.234,
         "pattern": 0.04
       },
       "agreeing": 2,
@@ -422,9 +422,9 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.272,
-        "rel_volume": 0.38,
-        "vwap": 182.76
+        "money_flow": 0.269,
+        "rel_volume": 0.4,
+        "vwap": 182.45
       },
       "pattern": {
         "win_rate": 0.42,
@@ -433,12 +433,12 @@
       }
     },
     "TSLA": {
-      "price": 385.14,
-      "combined": -0.464,
+      "price": 385.44,
+      "combined": -0.458,
       "factors": {
-        "trend": -0.06,
-        "levels": -0.933,
-        "flow": -0.016,
+        "trend": -0.051,
+        "levels": -0.951,
+        "flow": 0.02,
         "pattern": -0.852
       },
       "agreeing": 0,
@@ -446,9 +446,9 @@
       "news_score": -0.4,
       "news_articles": 1,
       "trend": {
-        "sma20": 383.36,
-        "sma50": 384.04,
-        "rsi": 51.2
+        "sma20": 383.38,
+        "sma50": 384.05,
+        "rsi": 51.4
       },
       "levels": {
         "support": 343.97,
@@ -457,9 +457,9 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.087,
-        "rel_volume": 0.41,
-        "vwap": 386.97
+        "money_flow": 0.088,
+        "rel_volume": 0.42,
+        "vwap": 386.77
       },
       "pattern": {
         "win_rate": 0.38,
@@ -468,47 +468,47 @@
       }
     },
     "ASML": {
-      "price": 1381.02,
-      "combined": 0.199,
+      "price": 1384.43,
+      "combined": 0.232,
       "factors": {
-        "trend": -0.324,
-        "levels": 0.644,
-        "flow": 0.216,
-        "pattern": 0.374
+        "trend": -0.307,
+        "levels": 0.605,
+        "flow": 0.361,
+        "pattern": 0.393
       },
       "agreeing": 3,
       "opposing": 1,
       "news_score": 0.5,
       "news_articles": 1,
       "trend": {
-        "sma20": 1341.1,
-        "sma50": 1428.11,
-        "rsi": 50.7
+        "sma20": 1341.31,
+        "sma50": 1428.19,
+        "rsi": 51.1
       },
       "levels": {
         "support": 1342.78,
         "resistance": 1552.93,
-        "atr": 53.47,
+        "atr": 53.5,
         "event": null
       },
       "flow": {
-        "money_flow": 0.234,
-        "rel_volume": 0.5,
-        "vwap": 1385.84
+        "money_flow": 0.238,
+        "rel_volume": 0.51,
+        "vwap": 1384.69
       },
       "pattern": {
         "win_rate": 0.54,
-        "avg_return": 0.0187,
+        "avg_return": 0.0193,
         "matches": 50
       }
     },
     "AMD": {
-      "price": 479.57,
-      "combined": -0.022,
+      "price": 478.36,
+      "combined": -0.023,
       "factors": {
-        "trend": -0.021,
-        "levels": -0.347,
-        "flow": 0.305,
+        "trend": -0.033,
+        "levels": -0.279,
+        "flow": 0.249,
         "pattern": -0.025
       },
       "agreeing": 1,
@@ -516,9 +516,9 @@
       "news_score": 0.0,
       "news_articles": 0,
       "trend": {
-        "sma20": 459.4,
-        "sma50": 482.9,
-        "rsi": 51.7
+        "sma20": 459.36,
+        "sma50": 482.88,
+        "rsi": 51.5
       },
       "levels": {
         "support": 462.14,
@@ -527,9 +527,9 @@
         "event": null
       },
       "flow": {
-        "money_flow": 0.288,
-        "rel_volume": 0.35,
-        "vwap": 480.64
+        "money_flow": 0.285,
+        "rel_volume": 0.36,
+        "vwap": 480.15
       },
       "pattern": {
         "win_rate": 0.42,
