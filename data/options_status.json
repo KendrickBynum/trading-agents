@@ -1,10 +1,29 @@
 {
-  "time": "2026-12-29T03:46:58.638435+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-29T14:35:45.950752+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "NVDA270122P00145000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 7.8,
+      "underlying": "NVDA",
+      "notional": 780.0,
+      "score": -0.485,
+      "factors": {
+        "trend": -0.992,
+        "levels": -0.705,
+        "flow": 0.315,
+        "pattern": -0.413
+      },
+      "reason": "PUT NVDA $145 exp 2027-01-22 (24d, delta -0.52) on score -0.48; max loss $780",
+      "status": "order placed",
+      "order_id": "5d8e2179-d322-4872-8d25-1b5652db6dcd",
+      "book": "options",
+      "time": "2026-12-29T14:35:45.950752+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 23,

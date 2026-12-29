@@ -1,164 +1,5 @@
 [
   {
-    "id": "151512834",
-    "created_at": "2026-12-28T14:31:33Z",
-    "headline": "ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027",
-    "url": "https://africa.com/apo/five-projects-that-will-define-african-energy-in-2027",
-    "source": "fiscal.ai",
-    "market_risk": 0.1,
-    "impacts": [
-      {
-        "ticker": "XOM",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Rovuma LNG FID timing and partner commitments; long-dated, mostly known."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151500144",
-    "created_at": "2026-12-28T13:01:30Z",
-    "headline": "US Policy Developments Regarding AI Chip Export Controls",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655",
-    "source": "fiscal.ai",
-    "market_risk": 0.15,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.1,
-        "confidence": 0.2,
-        "reason": "Unclear shift on AI chip export restriction legislation; direction ambiguous."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151500143",
-    "created_at": "2026-12-28T13:01:27Z",
-    "headline": "Credit Default Swap Prices for Meta Platforms and Other Tech Giants Reach New Highs",
-    "url": "https://www.moomoo.com/hans/news/post/1008652997/market-chatter-prices-of-credit-default-swaps-tied-to-bonds",
-    "source": "fiscal.ai",
-    "market_risk": 0.2,
-    "impacts": [
-      {
-        "ticker": "META",
-        "sentiment": -0.3,
-        "confidence": 0.35,
-        "reason": "Rising CDS prices signal higher perceived default or credit risk."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151497343",
-    "created_at": "2026-12-28T12:31:42Z",
-    "headline": "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions",
-    "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
-    "source": "fiscal.ai",
-    "market_risk": 0.2,
-    "impacts": [
-      {
-        "ticker": "AMD",
-        "sentiment": -0.4,
-        "confidence": 0.45,
-        "reason": "Shares fell on export restriction legislation advancing; China revenue risk."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151497341",
-    "created_at": "2026-12-28T12:31:37Z",
-    "headline": "U.S. Legislation on Advanced AI Chip Export Controls to Proceed",
-    "url": "https://www.marketscreener.com/news/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass-ce7959dbde8eff23",
-    "source": "fiscal.ai",
-    "market_risk": 0.2,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": -0.2,
-        "confidence": 0.3,
-        "reason": "Tighter AI chip export controls to China could curb memory demand there."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": -0.3,
-        "confidence": 0.4,
-        "reason": "Tighter AI chip export controls to China hit NVIDIA's largest restricted market."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151497340",
-    "created_at": "2026-12-28T12:31:30Z",
-    "headline": "Amazon Reports Progress in Combating Fake Reviews",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "Routine fake-review update; minimal price relevance."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151493178",
-    "created_at": "2026-12-28T11:32:00Z",
-    "headline": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
-    "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "NVDA",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Internal engineering reorganization; no clear financial impact."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151493107",
-    "created_at": "2026-12-28T11:31:55Z",
-    "headline": "Amazon Integrates AI Shopping Assistants on Platform",
-    "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": 0.15,
-        "confidence": 0.25,
-        "reason": "AI shopping assistants launch could modestly boost e-commerce engagement."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "151493106",
-    "created_at": "2026-12-28T11:31:55Z",
-    "headline": "Amazon AI Medical Assistant Security Vulnerability Reported",
-    "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AMZN",
-        "sentiment": -0.15,
-        "confidence": 0.25,
-        "reason": "Security vulnerability in AI medical assistant may raise liability concerns."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "151576727",
     "created_at": "2026-12-28T19:01:56Z",
     "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
@@ -273,6 +114,125 @@
         "sentiment": 0.05,
         "confidence": 0.15,
         "reason": "Minor third-party platform integration of Meta's model; limited financial impact"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151768196",
+    "created_at": "2026-12-29T14:31:51Z",
+    "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
+    "url": "https://www.marketscreener.com/news/digi-power-x-secures-21-4-million-customer-deposit-for-nvidia-gpu-deployment-ce7959d8da89f222",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Small customer deposit tied to NVIDIA GPU deployment; minimal scale"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151755442",
+    "created_at": "2026-12-29T14:01:31Z",
+    "headline": "ASML Reports Strong Gross Margins and Outlines Production Expansion Plans",
+    "url": "https://www.barchart.com/story/news/9461849/asml-has-more-to-lose-in-china-than-chipmaking-equipment-sales",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "ASML",
+        "sentiment": 0.5,
+        "confidence": 0.5,
+        "reason": "Strong 57.5% gross margin and 30% capacity expansion plan"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151724601",
+    "created_at": "2026-12-29T11:32:58Z",
+    "headline": "Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion",
+    "url": "https://www.marketscreener.com/news/kingdom-holding-sells-stakes-in-citigroup-meta-others-for-2-07-billion-ce7959d8d88ef525",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.05,
+        "confidence": 0.1,
+        "reason": "Routine investor capital recycling; stake sale unlikely to move price"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151724600",
+    "created_at": "2026-12-29T11:32:31Z",
+    "headline": "NHTSA Opens Engineering Analysis into Tesla Door Handles",
+    "url": "https://www.marketscreener.com/news/tesla-faces-nhtsa-engineering-probe-over-electronic-door-handle-malfunctions-ce7959d8d880f02d",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": -0.4,
+        "confidence": 0.5,
+        "reason": "NHTSA engineering analysis covering 3.7M vehicles over door handles"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151724599",
+    "created_at": "2026-12-29T11:32:31Z",
+    "headline": "Judge Closes Tesla-Musk SEC Settlement Fund",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-musk-sec-vergleichsfonds-nach-auszahlung-von-41-5-mio-usd-von-richter-geschlossen-ce7959d8d880f125",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.0,
+        "confidence": 0.05,
+        "reason": "Routine closure of already-distributed SEC settlement fund"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151724594",
+    "created_at": "2026-12-29T11:32:02Z",
+    "headline": "TD Cowen Adjusts Price Target on Exxon Mobil",
+    "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-exxon-mobil-to-189-from-193-ce7959d8d880f226",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "XOM",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Modest analyst price target cut from $193 to $189"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151724427",
+    "created_at": "2026-12-29T11:31:29Z",
+    "headline": "JPMorgan Chase Facilitates $747 Million Payment for Zain to Syria",
+    "url": "https://www.moomoo.com/news/post/1008726087/market-chatter-jpmorgan-facilitates-747-million-zain-payment-to-syria",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": -0.05,
+        "confidence": 0.15,
+        "reason": "Routine payment facilitation; slight sanctions-compliance scrutiny risk"
       }
     ],
     "scorer": "claude"
