@@ -1,27 +1,27 @@
 {
-  "time": "2026-12-29T15:35:26.636280+00:00",
+  "time": "2026-12-29T16:35:32.139592+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
-      "symbol": "NVDA270122P00145000",
+      "symbol": "NVDA270129P00145000",
       "side": "buy",
       "qty": 1,
-      "limit": 8.25,
+      "limit": 9.7,
       "underlying": "NVDA",
-      "notional": 825.0,
-      "score": -0.518,
+      "notional": 970.0,
+      "score": -0.546,
       "factors": {
-        "trend": -0.993,
-        "levels": -0.649,
-        "flow": 0.158,
-        "pattern": -0.451
+        "trend": -0.994,
+        "levels": -0.602,
+        "flow": -0.016,
+        "pattern": -0.454
       },
-      "reason": "PUT NVDA $145 exp 2027-01-22 (24d, delta -0.54) on score -0.52; max loss $825",
+      "reason": "PUT NVDA $145 exp 2027-01-29 (31d, delta -0.54) on score -0.55; max loss $970",
       "status": "order placed",
-      "order_id": "1374f3d9-6b28-4348-bc63-65adf3a2df21",
+      "order_id": "809dfe7c-a65f-4b4b-b9b3-73b4c487ad64",
       "book": "options",
-      "time": "2026-12-29T15:35:26.636280+00:00"
+      "time": "2026-12-29T16:35:32.139592+00:00"
     }
   ],
   "options_level": 3,
