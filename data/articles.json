@@ -159,23 +159,6 @@
     "scorer": "claude"
   },
   {
-    "id": "151477756",
-    "created_at": "2026-12-28T02:01:45Z",
-    "headline": "Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel",
-    "url": "https://mashable.com/article/tesla-boring-company-electric-van/?europe=true&utm_source=feedly&utm_medium=webfeeds",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.0,
-        "confidence": 0.1,
-        "reason": "Boring Company vehicle development; immaterial to Tesla's financials."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "151576727",
     "created_at": "2026-12-28T19:01:56Z",
     "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
@@ -256,6 +239,40 @@
         "sentiment": 0.1,
         "confidence": 0.2,
         "reason": "Analyst reiterates Buy; routine note, largely expected by market"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151684899",
+    "created_at": "2026-12-29T03:02:13Z",
+    "headline": "JPMorgan Chase Decreases Holdings in Liontown Resources",
+    "url": "https://www.marketscreener.com/news/liontown-says-jpmorgan-chase-reduces-stake-shares-fall-4-ce7959d8d98df22c",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [
+      {
+        "ticker": "JPM",
+        "sentiment": 0.0,
+        "confidence": 0.1,
+        "reason": "Routine 13F-style stake reduction in a small foreign miner; immaterial to JPM"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "151684857",
+    "created_at": "2026-12-29T03:01:34Z",
+    "headline": "Higgsfield Integrates Meta's 'Muse Video 2' Model",
+    "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975414.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.0,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": 0.05,
+        "confidence": 0.15,
+        "reason": "Minor third-party platform integration of Meta's model; limited financial impact"
       }
     ],
     "scorer": "claude"

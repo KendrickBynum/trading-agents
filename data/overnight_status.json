@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-28T23:21:23.913117+00:00",
+  "time": "2026-12-29T03:46:49.534418+00:00",
   "phase": "closed",
   "halts": [
     "Market closed"
@@ -7,16 +7,15 @@
   "alerts": [],
   "last_actions": [
     {
-      "time": "2026-12-28T20:59:59.749656Z",
-      "book": "overnight",
       "symbol": "NVDA",
-      "side": "buy",
-      "status": "filled",
-      "order_id": "80ea9501-99d3-42bf-aa65-231633e45fc4",
-      "qty": 44.0,
-      "price": 141.85,
-      "notional": 6241.4,
-      "reason": "overnight hold: past year overnight +28% vs daytime -41%"
+      "side": "sell",
+      "qty": 44,
+      "notional": 6267.8,
+      "status": "order placed",
+      "order_id": "ba6d595c-9c6d-4ecc-bad1-a03e68b9e095",
+      "book": "overnight",
+      "time": "2026-12-29T03:46:49.534418+00:00",
+      "reason": "exit"
     }
   ],
   "picks": {
