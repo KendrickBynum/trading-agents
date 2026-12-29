@@ -1,22 +1,17 @@
 {
   "started_at": "2026-12-28T14:35:40.681327+00:00",
   "capital": 19280.82,
-  "entries": {
-    "NVDA": {
-      "time": "2026-12-28T23:21:23.913117+00:00",
-      "avg": 141.85
-    }
-  },
+  "entries": {},
   "order_reasons": {
     "dcfbaed3-ede1-4eed-a858-e8c2761e99f3": "overnight hold: past year overnight +92% vs daytime -46%",
     "4f6e211a-70b7-4c57-85c2-9082e3cac36d": "overnight hold: past year overnight +54% vs daytime -17%",
-    "ba6d595c-9c6d-4ecc-bad1-a03e68b9e095": "sold at the open",
-    "5c5ce8ad-9ecb-4c13-b950-396551ecdaef": "sold at market after the open (morning order missed)"
+    "ba6d595c-9c6d-4ecc-bad1-a03e68b9e095": "sold at the open"
   },
   "logged_orders": [
+    "5c5ce8ad-9ecb-4c13-b950-396551ecdaef",
     "80ea9501-99d3-42bf-aa65-231633e45fc4"
   ],
-  "last_order_check": "2026-12-29T14:35:25.753856+00:00",
+  "last_order_check": "2026-12-29T15:35:23.772949+00:00",
   "picks": {
     "month": "2026-12",
     "symbols": [
@@ -118,5 +113,8 @@
         "edge": -0.2824
       }
     }
+  },
+  "exits": {
+    "NVDA": "2026-12-29T14:35:38.708102Z"
   }
 }

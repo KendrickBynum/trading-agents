@@ -1354,5 +1354,30 @@
     "status": "submitted",
     "order_id": "158e7e72-5c8b-44f0-8ffc-c6ddafc20ba6",
     "book": "stock"
+  },
+  {
+    "time": "2026-12-29T14:35:38.708102Z",
+    "book": "overnight",
+    "symbol": "NVDA",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "5c5ce8ad-9ecb-4c13-b950-396551ecdaef",
+    "qty": 44.0,
+    "price": 142.56,
+    "notional": 6272.64,
+    "reason": "sold at market after the open (morning order missed)",
+    "realized_pl": 31.24
+  },
+  {
+    "symbol": "TSLA",
+    "side": "sell",
+    "reason": "signals turned negative (-0.46)",
+    "qty": 10.0108,
+    "notional": 3864.67,
+    "realized_pl": -148.96,
+    "status": "submitted",
+    "order_id": "91b8173e-7dd8-4fd8-9d1f-95a29ea27ee2",
+    "book": "frac",
+    "time": "2026-12-29T15:35:25.659014+00:00"
   }
 ]
