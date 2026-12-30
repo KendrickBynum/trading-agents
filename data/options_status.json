@@ -1,10 +1,22 @@
 {
-  "time": "2026-12-30T01:56:47.289406+00:00",
-  "halts": [
-    "Market closed"
-  ],
+  "time": "2026-12-30T14:35:43.174031+00:00",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "SPY270122C00740000",
+      "side": "sell",
+      "reason": "signals turned against the call (-0.06)",
+      "qty": 1,
+      "underlying": "SPY",
+      "notional": 793.0,
+      "status": "order placed",
+      "order_id": "9ee9be6d-ce91-44c3-9186-0ef74e6c06f9",
+      "limit": 7.8,
+      "book": "options",
+      "time": "2026-12-30T14:35:43.174031+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 23,
