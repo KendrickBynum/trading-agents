@@ -1392,5 +1392,19 @@
     "notional": 970.0,
     "reason": "PUT NVDA $145 exp 2027-01-29 (31d, delta -0.54) on score -0.55; max loss $970",
     "underlying": "NVDA"
+  },
+  {
+    "time": "2026-12-30T14:35:44.07743104Z",
+    "book": "options",
+    "symbol": "SPY270122C00740000",
+    "side": "sell",
+    "status": "filled",
+    "order_id": "9ee9be6d-ce91-44c3-9186-0ef74e6c06f9",
+    "qty": 1.0,
+    "price": 7.93,
+    "notional": 793.0,
+    "reason": "signals turned against the call (-0.06)",
+    "underlying": "SPY",
+    "realized_pl": -306.0
   }
 ]

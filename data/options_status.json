@@ -1,25 +1,26 @@
 {
-  "time": "2026-12-30T14:35:43.174031+00:00",
+  "time": "2026-12-30T15:35:32.984374+00:00",
   "halts": [],
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-30T14:35:44.07743104Z",
+      "book": "options",
       "symbol": "SPY270122C00740000",
       "side": "sell",
-      "reason": "signals turned against the call (-0.06)",
-      "qty": 1,
-      "underlying": "SPY",
-      "notional": 793.0,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "9ee9be6d-ce91-44c3-9186-0ef74e6c06f9",
-      "limit": 7.8,
-      "book": "options",
-      "time": "2026-12-30T14:35:43.174031+00:00"
+      "qty": 1.0,
+      "price": 7.93,
+      "notional": 793.0,
+      "reason": "signals turned against the call (-0.06)",
+      "underlying": "SPY",
+      "realized_pl": -306.0
     }
   ],
   "options_level": 3,
   "learned": {
-    "closed_trades": 23,
+    "closed_trades": 24,
     "min_for_conclusions": 20,
     "by_type": {
       "put": {
@@ -28,9 +29,9 @@
         "total": 1723.0
       },
       "call": {
-        "n": 6,
-        "win_rate": 0.167,
-        "total": -1670.0
+        "n": 7,
+        "win_rate": 0.143,
+        "total": -1976.0
       }
     }
   }
