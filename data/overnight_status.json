@@ -1,11 +1,43 @@
 {
-  "time": "2026-12-30T19:35:27.725884+00:00",
-  "phase": "open",
-  "halts": [
-    "Waiting for the last hour of trading"
-  ],
+  "time": "2026-12-30T20:13:38.063221+00:00",
+  "phase": "entry",
+  "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "LRCX",
+      "qty": 35,
+      "notional": 6135.32,
+      "side": "buy",
+      "status": "order placed",
+      "order_id": "64f0ec3e-3e87-4c26-a966-b51c6f56b086",
+      "book": "overnight",
+      "time": "2026-12-30T20:13:38.063221+00:00",
+      "reason": "overnight hold: past year overnight +92% vs daytime -46%"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 46,
+      "notional": 6254.39,
+      "side": "buy",
+      "status": "order placed",
+      "order_id": "81681573-4209-4bf8-8a45-24e74c0e0808",
+      "book": "overnight",
+      "time": "2026-12-30T20:13:38.063221+00:00",
+      "reason": "overnight hold: past year overnight +28% vs daytime -41%"
+    },
+    {
+      "symbol": "ASML",
+      "qty": 4,
+      "notional": 5460.68,
+      "side": "buy",
+      "status": "order placed",
+      "order_id": "211dba68-2d46-4638-8cdb-6f205dc16ff3",
+      "book": "overnight",
+      "time": "2026-12-30T20:13:38.063221+00:00",
+      "reason": "overnight hold: past year overnight +54% vs daytime -17%"
+    }
+  ],
   "picks": {
     "month": "2026-12",
     "symbols": [

@@ -1,22 +1,5 @@
 [
   {
-    "id": "151936922",
-    "created_at": "2026-12-29T20:01:13Z",
-    "headline": "Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags",
-    "url": "https://appleosophy.com/2026/12/29/apple-turns-airtag-cases-into-a-new-year-surprise-in-japan/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.05,
-        "confidence": 0.1,
-        "reason": "Minor regional holiday promotion; negligible effect on Apple's valuation."
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "152086292",
     "created_at": "2026-12-30T01:02:12Z",
     "headline": "JPMorgan Chase Reduces Stake in Elsight",
@@ -185,6 +168,57 @@
         "sentiment": 0.05,
         "confidence": 0.2,
         "reason": "Routine executive commentary on Papua LNG strategy; no new material information"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152301594",
+    "created_at": "2026-12-30T20:01:43Z",
+    "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+    "url": "https://www.moomoo.com/news/post/1008790542/inside-meta-s-billion-dollar-push-to-gobble-up-the",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.1,
+        "confidence": 0.2,
+        "reason": "Mass book scanning for AI training may raise copyright litigation risk"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152301593",
+    "created_at": "2026-12-30T20:01:31Z",
+    "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+    "url": "https://teslanewswire.com/section/energy",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.4,
+        "confidence": 0.4,
+        "reason": "Megapack near sellout for 2027 signals strong AI data center demand"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152301592",
+    "created_at": "2026-12-30T20:01:23Z",
+    "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+    "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.1,
+        "confidence": 0.15,
+        "reason": "Third-party quantum experiment on Braket; minor relevance to Amazon"
       }
     ],
     "scorer": "claude"
