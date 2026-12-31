@@ -1,11 +1,23 @@
 {
-  "time": "2026-12-31T01:45:59.311305+00:00",
-  "phase": "closed",
+  "time": "2026-12-31T14:35:24.979495+00:00",
+  "phase": "open",
   "halts": [
-    "Market closed"
+    "Waiting for the last hour of trading"
   ],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "ASML",
+      "side": "sell",
+      "qty": 3,
+      "notional": 4073.28,
+      "status": "order placed",
+      "order_id": "8cc06c51-4741-442c-9c33-1a34e684b657",
+      "book": "overnight",
+      "time": "2026-12-31T14:35:24.979495+00:00",
+      "reason": "exit"
+    }
+  ],
   "picks": {
     "month": "2026-12",
     "symbols": [
