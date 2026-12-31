@@ -1,22 +1,5 @@
 [
   {
-    "id": "152272812",
-    "created_at": "2026-12-30T19:01:54Z",
-    "headline": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
-    "url": "https://esgnews.com/papua-lng-exxonmobil-totalenergies-investment-decision/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "XOM",
-        "sentiment": 0.05,
-        "confidence": 0.2,
-        "reason": "Routine executive commentary on Papua LNG strategy; no new material information"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "152301594",
     "created_at": "2026-12-30T20:01:43Z",
     "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
@@ -339,6 +322,46 @@
     "source": "fiscal.ai",
     "market_risk": 0.0,
     "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "152672912",
+    "created_at": "2026-12-31T19:01:59Z",
+    "headline": "Amazon Schedules Next Project Kuiper Mission for January 7",
+    "url": "https://www.marketscreener.com/news/amazon-says-next-leo-mission-to-launch-jan-7-ce7959d9da8cff23",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Kuiper launch schedule is a minor, mostly priced-in milestone"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152672911",
+    "created_at": "2026-12-31T19:01:35Z",
+    "headline": "Federal Judge Denies Meta's Bid to Block California Child Safety Law",
+    "url": "https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/news/Meta-Google-TikTok-Lose-Bid-to-Block-California-s-Child-Social-Media-Law-55033555/?utm_medium=RSS&utm_source=googlenews&utm_content=20261231",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "META",
+        "sentiment": -0.2,
+        "confidence": 0.35,
+        "reason": "Court denied block of child safety law, adding regulatory and compliance pressure"
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": -0.1,
+        "confidence": 0.25,
+        "reason": "Also a co-plaintiff losing the injunction bid under the same California law"
+      }
+    ],
     "scorer": "claude"
   }
 ]
