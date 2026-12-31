@@ -1431,5 +1431,18 @@
     "price": 269.401414,
     "notional": 4025.77,
     "reason": "limit buy 0 ATR below $269.42 (score +0.35, trend +0.67)"
+  },
+  {
+    "time": "2026-12-31T16:39:52.748333Z",
+    "book": "options",
+    "symbol": "AMZN270205C00270000",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "3be89f5a-2e11-4a86-8942-ac24c10fca57",
+    "qty": 1.0,
+    "price": 13.15,
+    "notional": 1315.0,
+    "reason": "CALL AMZN $270 exp 2027-02-05 (36d, delta +0.52) on score +0.41; max loss $1,315",
+    "underlying": "AMZN"
   }
 ]
