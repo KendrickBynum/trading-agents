@@ -1,8 +1,27 @@
 {
-  "time": "2026-12-31T14:35:34.633687+00:00",
+  "time": "2026-12-31T15:35:26.540100+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AMZN",
+      "side": "buy",
+      "reason": "limit buy 0 ATR below $269.42 (score +0.35, trend +0.67)",
+      "qty": 14.9434,
+      "limit": 269.42,
+      "notional": 4026.05,
+      "score": 0.351,
+      "factors": {
+        "trend": 0.666,
+        "levels": 0.238,
+        "flow": 0.213,
+        "pattern": 0.225
+      },
+      "status": "order placed",
+      "order_id": "b12a6d90-28aa-4250-8756-21a4208f99a4",
+      "time": "2026-12-31T15:35:26.540100+00:00"
+    }
+  ],
   "settings": {
     "limit_atr": 0.0,
     "stop_atr": 3.0,

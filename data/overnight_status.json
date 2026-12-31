@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31T14:35:24.979495+00:00",
+  "time": "2026-12-31T15:35:23.616717+00:00",
   "phase": "open",
   "halts": [
     "Waiting for the last hour of trading"
@@ -7,15 +7,17 @@
   "alerts": [],
   "last_actions": [
     {
+      "time": "2026-12-31T14:35:42.992978Z",
+      "book": "overnight",
       "symbol": "ASML",
       "side": "sell",
-      "qty": 3,
-      "notional": 4073.28,
-      "status": "order placed",
+      "status": "filled",
       "order_id": "8cc06c51-4741-442c-9c33-1a34e684b657",
-      "book": "overnight",
-      "time": "2026-12-31T14:35:24.979495+00:00",
-      "reason": "exit"
+      "qty": 3.0,
+      "price": 1358.14,
+      "notional": 4074.42,
+      "reason": "sold at market after the open (morning order missed)",
+      "realized_pl": -30.57
     }
   ],
   "picks": {
