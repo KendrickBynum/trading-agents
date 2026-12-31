@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T20:35:25.255226+00:00",
-  "market_risk": 0.049,
+  "generated_at": "2026-12-31T01:04:28.671041+00:00",
+  "market_risk": 0.05,
   "tickers": {
     "SPY": {
       "score": 0.0,
@@ -79,10 +79,18 @@
       "headlines": []
     },
     "MU": {
-      "score": 0.0,
-      "articles": 0,
-      "ai_articles": 0,
-      "headlines": []
+      "score": -0.4,
+      "articles": 1,
+      "ai_articles": 1,
+      "headlines": [
+        {
+          "headline": "Competitive Landscape Shifts Impacting Micron Technology",
+          "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside",
+          "time": "2026-12-31T00:02:06Z",
+          "sentiment": -0.4,
+          "reason": "Rival CXMT removed from blacklist and SK Hynix major investment add competition"
+        }
+      ]
     },
     "LRCX": {
       "score": 0.0,
@@ -91,10 +99,24 @@
       "headlines": []
     },
     "TSLA": {
-      "score": 0.4,
-      "articles": 1,
-      "ai_articles": 1,
+      "score": 0.29,
+      "articles": 3,
+      "ai_articles": 3,
       "headlines": [
+        {
+          "headline": "Tesla Extends China Purchase Incentives",
+          "url": "https://longbridge.com/en/news/310074756",
+          "time": "2026-12-31T01:01:51Z",
+          "sentiment": 0.2,
+          "reason": "China purchase incentives extended, removing year-end deadline; modest demand support"
+        },
+        {
+          "headline": "Tesla Poised for First Annual Delivery Growth in Three Years",
+          "url": "https://www.moomoo.com/news/post/1008857652/tesla-tslaus-is-poised-to-record-its-first-annual-increase",
+          "time": "2026-12-30T22:31:33Z",
+          "sentiment": 0.3,
+          "reason": "Expected first annual delivery growth in three years, led by Europe"
+        },
         {
           "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
           "url": "https://teslanewswire.com/section/energy",

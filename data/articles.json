@@ -1,32 +1,5 @@
 [
   {
-    "id": "152086292",
-    "created_at": "2026-12-30T01:02:12Z",
-    "headline": "JPMorgan Chase Reduces Stake in Elsight",
-    "url": "https://www.marketscreener.com/news/elsight-says-jpmorgan-chase-ceases-to-be-a-substantial-shareholder-ce7959d8dd81f122",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "152086250",
-    "created_at": "2026-12-30T01:01:19Z",
-    "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
-    "url": "https://www.barchart.com/story/news/9470445/why-yorkville-ives-is-still-bullish-on-apple-stock-for-2027",
-    "source": "fiscal.ai",
-    "market_risk": 0.02,
-    "impacts": [
-      {
-        "ticker": "AAPL",
-        "sentiment": 0.1,
-        "confidence": 0.2,
-        "reason": "Routine analyst reiteration of Outperform rating; mostly priced in"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
     "id": "152162893",
     "created_at": "2026-12-30T14:31:21Z",
     "headline": "Oracle Secures Financing for OpenAI AI Chips",
@@ -221,6 +194,77 @@
         "reason": "Third-party quantum experiment on Braket; minor relevance to Amazon"
       }
     ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152428224",
+    "created_at": "2026-12-31T01:01:51Z",
+    "headline": "Tesla Extends China Purchase Incentives",
+    "url": "https://longbridge.com/en/news/310074756",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.2,
+        "confidence": 0.35,
+        "reason": "China purchase incentives extended, removing year-end deadline; modest demand support"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152427745",
+    "created_at": "2026-12-31T00:02:06Z",
+    "headline": "Competitive Landscape Shifts Impacting Micron Technology",
+    "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MU",
+        "sentiment": -0.4,
+        "confidence": 0.5,
+        "reason": "Rival CXMT removed from blacklist and SK Hynix major investment add competition"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152427739",
+    "created_at": "2026-12-31T00:01:40Z",
+    "headline": "Guyana Receives $400 Million Payment from ExxonMobil for Flaring",
+    "url": "https://caribbeannewsglobal.com/category/tie-business/eco-energy/page/38/",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "152375833",
+    "created_at": "2026-12-30T22:31:33Z",
+    "headline": "Tesla Poised for First Annual Delivery Growth in Three Years",
+    "url": "https://www.moomoo.com/news/post/1008857652/tesla-tslaus-is-poised-to-record-its-first-annual-increase",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.3,
+        "confidence": 0.4,
+        "reason": "Expected first annual delivery growth in three years, led by Europe"
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152345583",
+    "created_at": "2026-12-30T21:31:11Z",
+    "headline": "Tesla Texas Solar Factory Expected to Reach Volume Production Within 12 Months",
+    "url": "https://teslanewswire.com/section/energy",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
     "scorer": "claude"
   }
 ]
