@@ -1419,5 +1419,17 @@
     "notional": 4074.42,
     "reason": "sold at market after the open (morning order missed)",
     "realized_pl": -30.57
+  },
+  {
+    "time": "2026-12-31T15:35:59.403322Z",
+    "book": "frac",
+    "symbol": "AMZN",
+    "side": "buy",
+    "status": "filled",
+    "order_id": "b12a6d90-28aa-4250-8756-21a4208f99a4",
+    "qty": 14.9434,
+    "price": 269.401414,
+    "notional": 4025.77,
+    "reason": "limit buy 0 ATR below $269.42 (score +0.35, trend +0.67)"
   }
 ]

@@ -1,8 +1,29 @@
 {
-  "time": "2026-12-31T15:35:27.348734+00:00",
+  "time": "2026-12-31T16:35:40.720573+00:00",
   "halts": [],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "AMZN270205C00270000",
+      "side": "buy",
+      "qty": 1,
+      "limit": 13.15,
+      "underlying": "AMZN",
+      "notional": 1315.0,
+      "score": 0.408,
+      "factors": {
+        "trend": 0.646,
+        "levels": 0.501,
+        "flow": 0.075,
+        "pattern": 0.349
+      },
+      "reason": "CALL AMZN $270 exp 2027-02-05 (36d, delta +0.52) on score +0.41; max loss $1,315",
+      "status": "order placed",
+      "order_id": "3be89f5a-2e11-4a86-8942-ac24c10fca57",
+      "book": "options",
+      "time": "2026-12-31T16:35:40.720573+00:00"
+    }
+  ],
   "options_level": 3,
   "learned": {
     "closed_trades": 24,
