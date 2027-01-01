@@ -1,76 +1,5 @@
 [
   {
-    "id": "152428224",
-    "created_at": "2026-12-31T01:01:51Z",
-    "headline": "Tesla Extends China Purchase Incentives",
-    "url": "https://longbridge.com/en/news/310074756",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.2,
-        "confidence": 0.35,
-        "reason": "China purchase incentives extended, removing year-end deadline; modest demand support"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "152427745",
-    "created_at": "2026-12-31T00:02:06Z",
-    "headline": "Competitive Landscape Shifts Impacting Micron Technology",
-    "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "MU",
-        "sentiment": -0.4,
-        "confidence": 0.5,
-        "reason": "Rival CXMT removed from blacklist and SK Hynix major investment add competition"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "152427739",
-    "created_at": "2026-12-31T00:01:40Z",
-    "headline": "Guyana Receives $400 Million Payment from ExxonMobil for Flaring",
-    "url": "https://caribbeannewsglobal.com/category/tie-business/eco-energy/page/38/",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
-    "id": "152375833",
-    "created_at": "2026-12-30T22:31:33Z",
-    "headline": "Tesla Poised for First Annual Delivery Growth in Three Years",
-    "url": "https://www.moomoo.com/news/post/1008857652/tesla-tslaus-is-poised-to-record-its-first-annual-increase",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [
-      {
-        "ticker": "TSLA",
-        "sentiment": 0.3,
-        "confidence": 0.4,
-        "reason": "Expected first annual delivery growth in three years, led by Europe"
-      }
-    ],
-    "scorer": "claude"
-  },
-  {
-    "id": "152345583",
-    "created_at": "2026-12-30T21:31:11Z",
-    "headline": "Tesla Texas Solar Factory Expected to Reach Volume Production Within 12 Months",
-    "url": "https://teslanewswire.com/section/energy",
-    "source": "fiscal.ai",
-    "market_risk": 0.05,
-    "impacts": [],
-    "scorer": "claude"
-  },
-  {
     "id": "152528864",
     "created_at": "2026-12-31T14:31:36Z",
     "headline": "ExxonMobil Shares Rise Premarket Amid Reports of Potential U.S. Strikes Against Iran",
@@ -326,6 +255,118 @@
         "sentiment": -0.1,
         "confidence": 0.2,
         "reason": "Resale and buyback terms are a minor customer-relations negative, unlikely to move price."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152856395",
+    "created_at": "2027-01-01T00:02:08Z",
+    "headline": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "MSFT",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "Partner specialization is minor and mostly routine for Microsoft."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152856394",
+    "created_at": "2027-01-01T00:02:08Z",
+    "headline": "Microsoft AI Chief Outlines 2027 Technology Predictions",
+    "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [],
+    "scorer": "claude"
+  },
+  {
+    "id": "152798393",
+    "created_at": "2026-12-31T22:32:24Z",
+    "headline": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+    "url": "https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": 0.1,
+        "confidence": 0.2,
+        "reason": "Nvidia-backed startup's regulatory approval is tangential to Nvidia's business."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152797758",
+    "created_at": "2026-12-31T22:31:33Z",
+    "headline": "Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition",
+    "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AAPL",
+        "sentiment": -0.4,
+        "confidence": 0.5,
+        "reason": "Reported 30% higher DRAM costs will pressure Apple's hardware margins."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152761573",
+    "created_at": "2026-12-31T21:31:48Z",
+    "headline": "AWS to Increase Pricing for Reserved Nvidia B200 Capacity",
+    "url": "https://www.moomoo.com/stock/AMZN-US?from=share&stockId=201277&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "AMZN",
+        "sentiment": 0.2,
+        "confidence": 0.3,
+        "reason": "AWS price increase on scarce GPU capacity suggests pricing power."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152761569",
+    "created_at": "2026-12-31T21:31:25Z",
+    "headline": "Tesla 'Wall Connector 4' Appears in FCC Database",
+    "url": "https://teslant.com/en/news/eu-home-charger-rule-iso-15118-20-starts-1-january-2027-no-certificate-installers-stop-tesla-wall-connector-4-2026-12",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "TSLA",
+        "sentiment": 0.05,
+        "confidence": 0.1,
+        "reason": "FCC filing for a charger is minor and may not affect near-term results."
+      }
+    ],
+    "scorer": "claude"
+  },
+  {
+    "id": "152761568",
+    "created_at": "2026-12-31T21:31:24Z",
+    "headline": "Securities Class Action Lawsuit Filed Against NVIDIA Corporation",
+    "url": "https://www.reflector.com/news/national/nvda-class-action-notice-bragar-eagel-squire-p-c-announces-the-filing-of-a-class/article_7f087750-34ae-5d51-8656-f7fcd0d46561.html",
+    "source": "fiscal.ai",
+    "market_risk": 0.05,
+    "impacts": [
+      {
+        "ticker": "NVDA",
+        "sentiment": -0.15,
+        "confidence": 0.3,
+        "reason": "Securities class action adds legal overhang; such filings are often routine."
       }
     ],
     "scorer": "claude"

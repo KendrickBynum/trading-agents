@@ -1,9 +1,45 @@
 {
-  "time": "2026-12-31T20:35:23.311990+00:00",
-  "phase": "entry",
-  "halts": [],
+  "time": "2027-01-01T01:56:52.991977+00:00",
+  "phase": "closed",
+  "halts": [
+    "Market closed"
+  ],
   "alerts": [],
-  "last_actions": [],
+  "last_actions": [
+    {
+      "symbol": "ASML",
+      "side": "sell",
+      "qty": 1,
+      "notional": 1354.5,
+      "status": "order placed",
+      "order_id": "e78d3e00-cc32-4b66-94bf-096efbf67cff",
+      "book": "overnight",
+      "time": "2027-01-01T01:56:52.991977+00:00",
+      "reason": "exit"
+    },
+    {
+      "symbol": "LRCX",
+      "side": "sell",
+      "qty": 36,
+      "notional": 6186.96,
+      "status": "order placed",
+      "order_id": "52d43c59-7a5d-4a3e-baec-b9c92343bf5e",
+      "book": "overnight",
+      "time": "2027-01-01T01:56:52.991977+00:00",
+      "reason": "exit"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": 46,
+      "notional": 6184.7,
+      "status": "order placed",
+      "order_id": "4124cbd2-bdd6-4c1e-8492-23e0c7f81514",
+      "book": "overnight",
+      "time": "2027-01-01T01:56:52.991977+00:00",
+      "reason": "exit"
+    }
+  ],
   "picks": {
     "month": "2026-12",
     "symbols": [
