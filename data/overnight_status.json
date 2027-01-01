@@ -1,144 +1,110 @@
 {
-  "time": "2027-01-01T01:56:52.991977+00:00",
+  "time": "2027-01-01T14:35:22.771955+00:00",
   "phase": "closed",
   "halts": [
     "Market closed"
   ],
   "alerts": [],
-  "last_actions": [
-    {
-      "symbol": "ASML",
-      "side": "sell",
-      "qty": 1,
-      "notional": 1354.5,
-      "status": "order placed",
-      "order_id": "e78d3e00-cc32-4b66-94bf-096efbf67cff",
-      "book": "overnight",
-      "time": "2027-01-01T01:56:52.991977+00:00",
-      "reason": "exit"
-    },
-    {
-      "symbol": "LRCX",
-      "side": "sell",
-      "qty": 36,
-      "notional": 6186.96,
-      "status": "order placed",
-      "order_id": "52d43c59-7a5d-4a3e-baec-b9c92343bf5e",
-      "book": "overnight",
-      "time": "2027-01-01T01:56:52.991977+00:00",
-      "reason": "exit"
-    },
-    {
-      "symbol": "NVDA",
-      "side": "sell",
-      "qty": 46,
-      "notional": 6184.7,
-      "status": "order placed",
-      "order_id": "4124cbd2-bdd6-4c1e-8492-23e0c7f81514",
-      "book": "overnight",
-      "time": "2027-01-01T01:56:52.991977+00:00",
-      "reason": "exit"
-    }
-  ],
+  "last_actions": [],
   "picks": {
-    "month": "2026-12",
+    "month": "2027-01",
     "symbols": [
       "LRCX",
       "NVDA",
       "ASML",
       "META"
     ],
-    "chosen_at": "2026-12-28T14:35:40.681327+00:00",
+    "chosen_at": "2027-01-01T14:35:22.771955+00:00",
     "stats": {
       "SPY": {
-        "overnight": 0.1489,
-        "daytime": -0.053,
-        "overnight_net": 0.0924,
-        "edge": 0.1933
+        "overnight": 0.1448,
+        "daytime": -0.0699,
+        "overnight_net": 0.0885,
+        "edge": 0.2077
       },
       "QQQ": {
-        "overnight": 0.1313,
-        "daytime": -0.0276,
-        "overnight_net": 0.0757,
-        "edge": 0.1514
+        "overnight": 0.1281,
+        "daytime": -0.047,
+        "overnight_net": 0.0726,
+        "edge": 0.1686
       },
       "AAPL": {
-        "overnight": 0.0522,
-        "daytime": 0.2104,
-        "overnight_net": 0.0005,
-        "edge": -0.1401
+        "overnight": 0.0593,
+        "daytime": 0.1702,
+        "overnight_net": 0.0072,
+        "edge": -0.0996
       },
       "MSFT": {
-        "overnight": 0.1995,
-        "daytime": -0.1943,
-        "overnight_net": 0.1406,
-        "edge": 0.398
+        "overnight": 0.2122,
+        "daytime": -0.2197,
+        "overnight_net": 0.1526,
+        "edge": 0.4405
       },
       "NVDA": {
-        "overnight": 0.2813,
-        "daytime": -0.4127,
-        "overnight_net": 0.2183,
-        "edge": 0.78
+        "overnight": 0.2623,
+        "daytime": -0.4281,
+        "overnight_net": 0.2002,
+        "edge": 0.7917
       },
       "AMZN": {
-        "overnight": 0.1892,
-        "daytime": -0.0067,
-        "overnight_net": 0.1307,
-        "edge": 0.1799
+        "overnight": 0.1874,
+        "daytime": -0.0221,
+        "overnight_net": 0.1291,
+        "edge": 0.1941
       },
       "GOOGL": {
-        "overnight": -0.0024,
-        "daytime": -0.0635,
-        "overnight_net": -0.0514,
-        "edge": 0.0632
+        "overnight": -0.0172,
+        "daytime": -0.0857,
+        "overnight_net": -0.0655,
+        "edge": 0.0723
       },
       "META": {
-        "overnight": 0.3919,
-        "daytime": -0.2012,
-        "overnight_net": 0.3235,
-        "edge": 0.5553
+        "overnight": 0.3784,
+        "daytime": -0.2314,
+        "overnight_net": 0.3106,
+        "edge": 0.5841
       },
       "JPM": {
-        "overnight": 0.2851,
-        "daytime": -0.242,
-        "overnight_net": 0.222,
-        "edge": 0.528
+        "overnight": 0.2744,
+        "daytime": -0.245,
+        "overnight_net": 0.2117,
+        "edge": 0.5235
       },
       "XOM": {
-        "overnight": 0.1681,
-        "daytime": 0.1785,
-        "overnight_net": 0.1107,
-        "edge": -0.0089
+        "overnight": 0.1791,
+        "daytime": 0.1781,
+        "overnight_net": 0.1211,
+        "edge": 0.0009
       },
       "MU": {
-        "overnight": 0.9797,
-        "daytime": 0.3915,
-        "overnight_net": 0.8824,
-        "edge": 0.3526
+        "overnight": 0.8371,
+        "daytime": 0.2662,
+        "overnight_net": 0.7468,
+        "edge": 0.3722
       },
       "LRCX": {
-        "overnight": 0.9176,
-        "daytime": -0.4645,
-        "overnight_net": 0.8233,
-        "edge": 1.2756
+        "overnight": 0.8501,
+        "daytime": -0.4617,
+        "overnight_net": 0.7592,
+        "edge": 1.2345
       },
       "TSLA": {
-        "overnight": -0.1351,
-        "daytime": -0.0629,
-        "overnight_net": -0.1776,
-        "edge": -0.0802
+        "overnight": -0.1336,
+        "daytime": -0.0095,
+        "overnight_net": -0.1762,
+        "edge": -0.1338
       },
       "ASML": {
-        "overnight": 0.5406,
-        "daytime": -0.1738,
-        "overnight_net": 0.4649,
-        "edge": 0.6231
+        "overnight": 0.5306,
+        "daytime": -0.1704,
+        "overnight_net": 0.4554,
+        "edge": 0.6125
       },
       "AMD": {
-        "overnight": 0.2992,
-        "daytime": 0.7232,
-        "overnight_net": 0.2353,
-        "edge": -0.2824
+        "overnight": 0.2739,
+        "daytime": 0.7001,
+        "overnight_net": 0.2113,
+        "edge": -0.2886
       }
     }
   }
